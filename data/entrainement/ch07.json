@@ -1,0 +1,156 @@
+{
+ "quiz": [
+  {
+   "q": "Énergie cinétique d'un photoélectron :",
+   "choix": [
+    "$E_c = h\\nu + E_L$",
+    "$E_c = h\\nu - E_L - \\Phi$",
+    "$E_c = E_K - E_{L1} - E_{L2}$",
+    "$E_c = E_0 - E_L$"
+   ],
+   "bonne": 1,
+   "explication": "Slide 6."
+  },
+  {
+   "q": "Si on passe d'une source Al Kα à Mg Kα, les pics Auger :",
+   "choix": [
+    "se déplacent de 233 eV",
+    "restent à la même énergie cinétique",
+    "disparaissent",
+    "doublent"
+   ],
+   "bonne": 1,
+   "explication": "Slide 6."
+  },
+  {
+   "q": "Énergie de liaison du C 1s dans C=O :",
+   "choix": [
+    "285,0 eV",
+    "286,0 eV",
+    "288,0 eV",
+    "290,5 eV"
+   ],
+   "bonne": 2,
+   "explication": "Slide 9."
+  },
+  {
+   "q": "Rapport d'aires du doublet 2p1/2 : 2p3/2 :",
+   "choix": [
+    "1 : 1",
+    "1 : 2",
+    "2 : 3",
+    "3 : 4"
+   ],
+   "bonne": 1,
+   "explication": "Slide 10."
+  },
+  {
+   "q": "Le pic Ti 2p3/2 passe de 454,1 à 458,8 eV. Cause ?",
+   "choix": [
+    "doublet spin-orbite",
+    "oxydation en TiO₂",
+    "changement de source",
+    "charge de l'échantillon"
+   ],
+   "bonne": 1,
+   "explication": "Slide 11."
+  },
+  {
+   "q": "Profondeur d'information à θ = 30° si d = 3λ = 6 nm :",
+   "choix": [
+    "6 nm",
+    "3 nm",
+    "5,2 nm",
+    "1,5 nm"
+   ],
+   "bonne": 1,
+   "explication": "6 × sin 30° = 3 nm (slide 21)."
+  },
+  {
+   "q": "Pourquoi l'ultravide en XPS ?",
+   "choix": [
+    "pour refroidir l'échantillon",
+    "pour éviter la contamination de surface et allonger le libre parcours moyen",
+    "pour accélérer les X",
+    "pour ioniser l'échantillon"
+   ],
+   "bonne": 1,
+   "explication": "Slide 15."
+  },
+  {
+   "q": "Résolution latérale typique de l'XPS classique :",
+   "choix": [
+    "1 nm",
+    "1 µm à 1 mm",
+    "1 cm",
+    "0,1 nm"
+   ],
+   "bonne": 1,
+   "explication": "Chapitre 2 et slide 3."
+  },
+  {
+   "q": "Énergie d'un photon Al Kα :",
+   "choix": [
+    "1253,6 eV",
+    "1486,6 eV",
+    "8048 eV",
+    "17 479 eV"
+   ],
+   "bonne": 1,
+   "explication": "Valeur à connaître."
+  },
+  {
+   "q": "Dans le TD XPS, les pics à 759, 832 et 911 eV sont :",
+   "choix": [
+    "des photoélectrons Cu 2p",
+    "des électrons Auger Cu LMM",
+    "des pics de Ni",
+    "des pics satellites de la source"
+   ],
+   "bonne": 1,
+   "explication": "TD XPS."
+  }
+ ],
+ "cartes": [
+  {
+   "recto": "XPS : principe ?",
+   "verso": "Photons X → photoélectrons ; $E_c = h\\nu - E_L - \\Phi$."
+  },
+  {
+   "recto": "Al Kα et Mg Kα ?",
+   "verso": "1486,6 eV et 1253,6 eV (Δ = 233 eV)."
+  },
+  {
+   "recto": "Photoélectron ou Auger ?",
+   "verso": "Changer de source : le photoélectron bouge, l'Auger reste fixe."
+  },
+  {
+   "recto": "Déplacements C 1s ?",
+   "verso": "C-C 285,0 ; C-N 286,0 ; C-O 286,5 ; C-F 287,8 ; C=O 288,0 eV."
+  },
+  {
+   "recto": "Doublets spin-orbite ?",
+   "verso": "p 1 : 2 ; d 2 : 3 ; f 3 : 4 (rapport 2j + 1)."
+  },
+  {
+   "recto": "Ti métal / TiO₂ ?",
+   "verso": "454,1 / 458,8 eV (Δ ≈ 4,7 eV)."
+  },
+  {
+   "recto": "4 raisons de l'ultravide ?",
+   "verso": "Retirer les gaz adsorbés, éviter la contamination, éviter les arcs, allonger le libre parcours moyen."
+  },
+  {
+   "recto": "XPS résolue en angle ?",
+   "verso": "Profondeur = 3λ sin θ ; θ rasant = plus sensible à la surface."
+  },
+  {
+   "recto": "Analyseur XPS ?",
+   "verso": "Hémisphérique concentrique (CHA), ΔE/E₀ ≈ 10⁻⁴."
+  },
+  {
+   "recto": "TD XPS : élément ?",
+   "verso": "Cuivre (2s, 2p1/2, 2p3/2, 3s, 3p, 3d + Auger LMM)."
+  }
+ ]
+}

@@ -1,0 +1,550 @@
+{
+ "chapitre": "ch07",
+ "slides": {
+  "xps:1": {
+   "titre": "Page de titre : Spectrométrie de photoélectrons X (XPS)",
+   "explication": "Cours sur la **spectrométrie de photoélectrons X** (*X-ray Photoelectron Spectrometry*, XPS), M. Chérif. On éclaire l'échantillon avec des **rayons X** et on mesure l'**énergie des électrons éjectés**.",
+   "definitions": [
+    {
+     "terme": "XPS",
+     "def": "X-ray Photoelectron Spectroscopy : spectroscopie de photoélectrons induits par rayons X."
+    }
+   ],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "Effet photoélectrique et niveaux de cœur : [chapitre 1, slide 12](#/cours/ch01/9)."
+   ]
+  },
+  "xps:2": {
+   "titre": "C'est quoi la technique XPS ?",
+   "explication": "L'**XPS**, aussi appelée **ESCA** (*Electron Spectroscopy for Chemical Analysis*), est une technique très utilisée pour étudier la **composition chimique des surfaces**.\nElle a été **développée au milieu des années 1960 par Kai Siegbahn** (Université d'Uppsala, Suède).",
+   "definitions": [
+    {
+     "terme": "ESCA",
+     "def": "autre nom de l'XPS, qui insiste sur l'analyse de l'état chimique."
+    }
+   ],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "Notation de Siegbahn : [chapitre 3, slide 25](#/cours/ch03/12)."
+   ],
+   "ajout_ia": "K. Siegbahn a reçu le prix Nobel de physique 1981 pour ce travail. C'est le fils de Manne Siegbahn, celui de la « notation de Siegbahn » des raies X."
+  },
+  "xps:3": {
+   "titre": "Volume analysé en XPS : petite zone de détection",
+   "explication": "- Les **rayons X pénètrent ≈ 1 µm** : des électrons sont excités dans tout ce volume.\n- La **zone éclairée** par les X fait **≈ 1 × 1 cm²** : des électrons sont émis de toute cette zone.\n- Mais l'analyseur ne collecte les électrons que dans un **angle solide étroit**, sur une zone d'environ **1 mm²**, et seuls les électrons des **≈ 10 premiers nm** sortent sans perdre d'énergie.\nDonc : **résolution latérale médiocre (≈ mm)** mais **excellente sensibilité de surface (≈ 10 nm)**.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Confondre profondeur de pénétration des X (≈ 1 µm) et profondeur d'analyse (≈ 10 nm, limitée par la sortie des électrons)."
+   ],
+   "td": [],
+   "liens": [
+    "Tableau des résolutions : [chapitre 2, slide 14](#/cours/ch02/14)."
+   ],
+   "exemple": {
+    "enonce": "Pourquoi l'XPS ne peut-elle pas analyser une inclusion de 2 µm ?",
+    "etapes": [
+     "La zone analysée fait ≈ 1 mm² (1000 µm × 1000 µm).",
+     "L'inclusion représente (2/1000)² = 4·10⁻⁶ de la surface analysée."
+    ],
+    "resultat": "Son signal serait noyé : il faut une sonde fine (Auger ou EDX).",
+    "source": "ajout IA"
+   }
+  },
+  "xps:4": {
+   "titre": "Le processus photoélectrique",
+   "explication": "Un **photon X d'énergie hν** est absorbé par un électron de cœur (ici 1s, niveau K), qui est **éjecté** : c'est le **photoélectron**.\n- Les raies XPS se nomment d'après le **niveau** d'où vient l'électron : **1s, 2s, 2p**, etc.\n- Énergie cinétique : $E_c = h\\nu - E_i$, où $E_i$ est l'énergie de liaison du niveau.\n- Ensuite, l'atome se désexcite, souvent par **émission d'un électron Auger**.",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "E_c = h\\nu - E_i",
+     "symboles": [
+      "$E_c$ : énergie cinétique du photoélectron (eV)",
+      "hν : énergie du photon X (eV) ; Al Kα = 1486,6 eV ; Mg Kα = 1253,6 eV",
+      "$E_i$ : énergie de liaison du niveau (eV)"
+     ]
+    }
+   ],
+   "pieges": [
+    "Oublier que $E_c$ dépend de la source X (hν)."
+   ],
+   "td": [
+    "xps-ex1"
+   ],
+   "liens": [
+    "[Chapitre 3, slide 24](#/cours/ch03/11)."
+   ],
+   "exemple": {
+    "enonce": "Avec Al Kα (1486,6 eV), quelle est l'énergie cinétique d'un photoélectron Cu 2p3/2 ($E_i$ = 931 eV) ?",
+    "etapes": [
+     "$E_c$ = 1486,6 − 931 = 555,6 eV (travail de sortie négligé)."
+    ],
+    "resultat": "≈ 556 eV.",
+    "source": "ajout IA (préparation du TD XPS)"
+   }
+  },
+  "xps:5": {
+   "titre": "Processus de désexcitation Auger après photoémission",
+   "explication": "Après la photoémission, la lacune en K est comblée par un **électron L** (étape 1). L'énergie libérée éjecte un **électron Auger KLL**.\nÉnergie cinétique de l'électron Auger : $E_{KL_2L_3} = E(K) - E(L_2) - E(L_3)$.",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "E_{KL_2L_3} = E(K) - E(L_2) - E(L_3)",
+     "symboles": [
+      "énergies de liaison (eV)"
+     ]
+    }
+   ],
+   "pieges": [
+    "Croire que l'XPS ne produit que des photoélectrons."
+   ],
+   "td": [
+    "xps-ex1"
+   ],
+   "liens": [
+    "Effet Auger : [chapitre 6](#/cours/ch06)."
+   ],
+   "exemple": {
+    "enonce": "TD XPS, question 2 : pourquoi observe-t-on aussi des électrons Auger ?",
+    "etapes": [
+     "Chaque photoémission laisse une **lacune de cœur**.",
+     "L'atome se désexcite, très souvent par effet Auger (dominant pour les éléments légers et moyens, et pour les couches L du Cu).",
+     "L'analyseur mesure **tous** les électrons, quelle que soit leur origine."
+    ],
+    "resultat": "Photoélectrons et électrons Auger apparaissent dans le même spectre.",
+    "source": "TD XPS, question 2 (correction proposée par IA, à vérifier)"
+   }
+  },
+  "xps:6": {
+   "titre": "Échelle des énergies en XPS : photoélectrons et Auger",
+   "explication": "L'instrument mesure l'**énergie cinétique de tous les électrons collectés** : photoélectrons **et** électrons Auger.\n- Photoélectron : $E_c = h\\nu - E_i - \\Phi$ (Φ : travail de sortie du spectromètre). **La position des raies de photoélectrons dépend de l'énergie des photons X (hν).**\n- Électron Auger (ex. KL2L3) : $E = E(K) - E(L_2) - E(L_3)$. **La position des raies Auger ne dépend pas de hν.**\nNote du slide : si les spectres sont présentés en énergie cinétique, il faut connaître hν pour comparer des données obtenues avec une autre source. C'est pourquoi on trace souvent les spectres en **énergie de liaison** $E_i = h\\nu - E_c - \\Phi$.",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "E_c = h\\nu - E_i - \\Phi",
+     "symboles": [
+      "Φ : travail de sortie du spectromètre (≈ 4-5 eV)"
+     ]
+    },
+    {
+     "tex": "E_{Auger} = E_X - E_Y - E_Z \\quad (\\text{indépendant de } h\\nu)",
+     "symboles": [
+      "énergies de liaison (eV)"
+     ]
+    }
+   ],
+   "pieges": [
+    "Oublier Φ dans les calculs précis (décalage de quelques eV)."
+   ],
+   "td": [
+    "xps-ex1"
+   ],
+   "liens": [
+    "[Slide 22](#/cours/ch07/22)."
+   ],
+   "exemple": {
+    "enonce": "TD XPS, question 3 : comment distinguer photoélectrons et Auger sans connaître l'élément ?",
+    "etapes": [
+     "Changer de source : Al Kα (1486,6 eV) puis Mg Kα (1253,6 eV).",
+     "Les photoélectrons se déplacent de Δhν = 233,0 eV en énergie cinétique.",
+     "Les pics Auger restent à la même énergie cinétique."
+    ],
+    "resultat": "Les pics qui bougent de 233 eV sont des photoélectrons ; ceux qui ne bougent pas sont des Auger.",
+    "source": "TD XPS, question 3 (correction proposée par IA, à vérifier ; calcul Python)"
+   }
+  },
+  "xps:7": {
+   "titre": "Exemple d'un spectre XPS (alliage Cu-Ni) : vérifier les transitions",
+   "explication": "Spectre en **énergie de liaison** d'un échantillon contenant **Cu et Ni** : grands pics **Cu 2p** (≈ 931-951 eV) et **Ni 2p** (≈ 855-872 eV), groupes de pics **Cu LMM** et **Ni LMM** (Auger), et petits pics **Cu 3p** et **Ni 3p** (≈ 70 eV). Question du cours : **vérifier ces transitions**.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Lire un pic Auger comme une énergie de liaison réelle : sa position « en liaison » change si on change de source."
+   ],
+   "td": [
+    "xps-app"
+   ],
+   "liens": [
+    "[Slide 6](#/cours/ch07/6)."
+   ],
+   "exemple": {
+    "enonce": "Vérifier les positions.",
+    "etapes": [
+     "Table : Cu 2p3/2 = 931 eV ; Ni 2p3/2 = 855 eV → deux grands pics ✓.",
+     "Cu 3p = 74 eV ; Ni 3p = 68 eV → petits pics près de 70 eV ✓.",
+     "Les Auger sont placés sur l'échelle par $E_L$ apparente = hν − $E_c$(Auger) : avec Al Kα, Cu L3M45M45 (927 eV) apparaît vers 1486,6 − 927 ≈ 560 eV, Ni L3M45M45 (847 eV) vers ≈ 640 eV ; les autres LMM entre 600 et 800 eV."
+    ],
+    "resultat": "Positions cohérentes avec la figure (en supposant une source Al Kα, non précisée).",
+    "source": "Cours XPS slide 7 (réponse proposée par IA, à vérifier)"
+   }
+  },
+  "xps:8": {
+   "titre": "Détermination de l'énergie de liaison : état initial et état final",
+   "explication": "L'énergie de liaison mesurée dépend de la **configuration de l'état final** : après l'éjection du photoélectron (ici 1s), l'atome a une **lacune** et ses autres électrons se **réarrangent** (relaxation). L'énergie mesurée n'est donc pas exactement l'énergie de l'orbitale dans l'atome neutre.",
+   "definitions": [
+    {
+     "terme": "État initial",
+     "def": "atome avant la photoémission."
+    },
+    {
+     "terme": "État final",
+     "def": "ion avec une lacune de cœur, électrons relaxés."
+    },
+    {
+     "terme": "Relaxation",
+     "def": "réarrangement des électrons qui écrantent la lacune ; elle diminue l'énergie de liaison mesurée."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Croire que l'énergie de liaison mesurée est l'énergie de l'orbitale « figée » (théorème de Koopmans, ajout IA)."
+   ],
+   "td": [],
+   "liens": [
+    "Déplacements chimiques : [slide 9](#/cours/ch07/9)."
+   ]
+  },
+  "xps:9": {
+   "titre": "Déplacements chimiques : effet de l'électronégativité",
+   "explication": "L'énergie de liaison du C 1s **augmente** quand le carbone est lié à des atomes **plus électronégatifs** (ils lui retirent des électrons, les électrons de cœur sont plus liés) :\n- hydrocarbure C-H, C-C : **285,0 eV** ;\n- amine C-N : **286,0** ;\n- alcool, éther C-O-H, C-O-C : **286,5** ;\n- C-Cl : **286,5** ;\n- C-F : **287,8** ;\n- carbonyle C=O : **288,0 eV**.\nCe **déplacement chimique** permet d'identifier les **liaisons**, pas seulement les éléments.",
+   "definitions": [
+    {
+     "terme": "Déplacement chimique",
+     "def": "variation de l'énergie de liaison d'un niveau de cœur selon l'environnement chimique (quelques eV)."
+    },
+    {
+     "terme": "Électronégativité",
+     "def": "tendance d'un atome à attirer les électrons d'une liaison."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Croire que le déplacement dépend de l'élément voisin seulement : il dépend aussi du nombre de liaisons (C=O > C-O)."
+   ],
+   "td": [],
+   "liens": [
+    "Composite fibre de carbone : [slide 19](#/cours/ch07/19)."
+   ],
+   "exemple": {
+    "enonce": "Un spectre C 1s montre deux pics à 285,0 et 288,0 eV. Quels groupes ?",
+    "etapes": [
+     "285,0 eV : C-C / C-H.",
+     "288,0 eV : C=O (3 eV de plus : carbone lié à un O par double liaison)."
+    ],
+    "resultat": "Hydrocarbure et carbonyle.",
+    "source": "Cours XPS slide 9"
+   }
+  },
+  "xps:10": {
+   "titre": "Effets électroniques : doublets spin-orbite",
+   "explication": "Les niveaux avec **l ≥ 1** se dédoublent (couplage spin-orbite, j = l ± 1/2) :\n- **s** (l = 0, j = 1/2) : **un seul pic** (ex. C 1s) ;\n- **p** (l = 1, j = 1/2 et 3/2) : doublet, **rapport d'aires 1 : 2** (ex. Cu 2p1/2 et 2p3/2, écart **19,8 eV**) ;\n- **d** (l = 2, j = 3/2 et 5/2) : rapport **2 : 3** (ex. Ag 3d3/2 et 3d5/2, écart **6,0 eV**) ;\n- **f** (l = 3, j = 5/2 et 7/2) : rapport **3 : 4** (ex. Au 4f5/2 et 4f7/2, écart **3,65 eV**).",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "\\frac{A(j = l - 1/2)}{A(j = l + 1/2)} = \\frac{2(l-\\frac12)+1}{2(l+\\frac12)+1}",
+     "symboles": [
+      "A : aire du pic",
+      "rapport des dégénérescences 2j + 1"
+     ]
+    }
+   ],
+   "pieges": [
+    "Inverser les composantes : le pic de **plus grand j** (2p3/2) est le **plus intense** et à **plus basse énergie de liaison**."
+   ],
+   "td": [
+    "xps-ex2"
+   ],
+   "liens": [
+    "Niveaux j : [chapitre 1, slide 10](#/cours/ch01/7)."
+   ],
+   "exemple": {
+    "enonce": "Vérifier le rapport 3 : 4 pour Au 4f.",
+    "etapes": [
+     "4f5/2 : 2j + 1 = 6 électrons ; 4f7/2 : 2j + 1 = 8.",
+     "6/8 = 3/4."
+    ],
+    "resultat": "3 : 4 ✓.",
+    "source": "ajout IA (lien chapitre 1, slide 10)"
+   }
+  },
+  "xps:11": {
+   "titre": "Effets électroniques : Ti métal et oxyde de titane",
+   "explication": "Spectres Ti 2p : **Ti métal** : 2p3/2 = **454,1 eV** (écart Δ = 6,17 eV) ; **TiO₂** : 2p3/2 = **458,8 eV** (Δ = 5,54 eV). L'oxydation **déplace le pic de ≈ 4,7 eV** vers les plus grandes énergies de liaison.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Confondre déplacement chimique (métal → oxyde) et doublet spin-orbite (2p1/2 / 2p3/2)."
+   ],
+   "td": [],
+   "liens": [
+    "[Slide 21 : XPS résolue en angle](#/cours/ch07/21)."
+   ],
+   "exemple": {
+    "enonce": "Une surface de titane montre deux pics Ti 2p3/2 à 454,1 et 458,8 eV. Interprétation ?",
+    "etapes": [
+     "454,1 eV : Ti métallique.",
+     "458,8 eV : Ti⁴⁺ (TiO₂), déplacé de 4,7 eV.",
+     "On voit à la fois le métal et sa couche d'oxyde (assez fine pour laisser passer le signal du métal)."
+    ],
+    "resultat": "Couche d'oxyde TiO₂ de quelques nm sur Ti métal.",
+    "source": "ajout IA (valeurs du slide)"
+   }
+  },
+  "xps:12": {
+   "titre": "Sensibilités relatives des éléments",
+   "explication": "Courbe des **facteurs de sensibilité relative** de chaque élément (Li à Bi) : ils varient beaucoup (de ≈ 0,1 à ≈ 10) selon l'élément et le niveau utilisé. Pour quantifier, on divise l'aire de chaque pic par son facteur.",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "C_x = \\frac{I_x/S_x}{\\sum_i I_i/S_i}",
+     "symboles": [
+      "$C_x$ : fraction atomique",
+      "$I_x$ : aire du pic (après soustraction du fond)",
+      "$S_x$ : facteur de sensibilité relative",
+      "ajout IA (méthode usuelle)"
+     ]
+    }
+   ],
+   "pieges": [
+    "Comparer les aires brutes de deux éléments différents."
+   ],
+   "td": [],
+   "liens": [
+    "Quantification Auger : [chapitre 6, slide 16](#/cours/ch06/16)."
+   ],
+   "exemple": {
+    "enonce": "Aires : C 1s = 1000 (S = 0,25) ; O 1s = 1500 (S = 0,66). Composition ?",
+    "etapes": [
+     "C : 1000/0,25 = 4000 ; O : 1500/0,66 = 2273.",
+     "Total : 6273.",
+     "C = 63,8 % ; O = 36,2 %."
+    ],
+    "resultat": "≈ 64 % C, 36 % O (atomique).",
+    "source": "ajout IA (valeurs inventées ; calcul Python)"
+   }
+  },
+  "xps:13": {
+   "titre": "Instrumentation en spectrométrie de photoélectrons",
+   "explication": "Slide de transition : partie **instrumentation**.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "[Slide 14](#/cours/ch07/14)."
+   ]
+  },
+  "xps:14": {
+   "titre": "Instrumentation XPS : principe",
+   "explication": "L'analyse XPS demande d'irradier le solide **dans une chambre à ultravide poussé (UHV)** avec des **rayons X mous monoénergétiques**, puis d'**analyser l'énergie des électrons émis**.",
+   "definitions": [
+    {
+     "terme": "Rayons X mous",
+     "def": "X de faible énergie (≈ 1-2 keV) : Al Kα 1486,6 eV, Mg Kα 1253,6 eV."
+    },
+    {
+     "terme": "Monoénergétique",
+     "def": "une seule énergie (raie fine, souvent monochromatée)."
+    }
+   ],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "[Slide 15](#/cours/ch07/15)."
+   ]
+  },
+  "xps:15": {
+   "titre": "Pourquoi l'ultravide pour les analyses de surface ?",
+   "explication": "Degrés de vide (pression en Torr) : **primaire** (10² à 10⁻¹), **intermédiaire** (10⁻¹ à 10⁻⁴), **secondaire** (10⁻⁴ à 10⁻⁸), **UHV poussé** (10⁻⁸ à 10⁻¹¹).\nL'ultravide sert à :\n- **retirer les gaz adsorbés** par l'échantillon ;\n- **éviter l'adsorption de contaminants** ;\n- **empêcher les arcs** et les pannes de haute tension ;\n- **augmenter le libre parcours moyen** des électrons, des ions et des photons.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Croire qu'un vide secondaire suffit pour l'XPS."
+   ],
+   "td": [],
+   "liens": [
+    "Vide au MEB : [chapitre 4, slide 12](#/cours/ch04/12)."
+   ],
+   "exemple": {
+    "enonce": "À 10⁻⁶ Torr, une monocouche de gaz se forme en ≈ 1 s (ajout IA). Combien de temps à 10⁻¹⁰ Torr ?",
+    "etapes": [
+     "Le temps de formation est inversement proportionnel à la pression.",
+     "10⁻⁶/10⁻¹⁰ = 10⁴, donc ≈ 10⁴ s ≈ 3 h."
+    ],
+    "resultat": "≈ 3 heures : le temps de faire l'analyse sur une surface propre.",
+    "source": "ajout IA"
+   }
+  },
+  "xps:16": {
+   "titre": "Spectromètre de photoélectrons X : l'analyseur hémisphérique (CHA)",
+   "explication": "Chaîne de mesure : **source RX** → échantillon → **optique électronique** (lentilles d'analyse et d'ajustement de l'énergie) → **analyseur hémisphérique concentrique (CHA)** (sphère interne et externe, bouclier magnétique) → **détecteur sensible en position** (multiplicateur d'électrons à plaques multicanaux, encodeur à anode résistive) → ordinateur.\nSeuls les électrons d'une énergie donnée suivent la trajectoire entre les deux hémisphères. **Résolution relative en énergie** : $\\Delta E/E_0 \\approx 10^{-4}$.",
+   "definitions": [
+    {
+     "terme": "CHA",
+     "def": "Concentric Hemispherical Analyser : deux hémisphères à des potentiels différents."
+    },
+    {
+     "terme": "Galettes de microcanaux",
+     "def": "plaques qui multiplient chaque électron en une gerbe d'électrons détectable."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Confondre l'analyseur hémisphérique (XPS) et le CMA (souvent utilisé en Auger)."
+   ],
+   "td": [],
+   "liens": [
+    "CMA en Auger : [chapitre 6, slide 11](#/cours/ch06/11)."
+   ],
+   "exemple": {
+    "enonce": "Avec ΔE/E₀ = 10⁻⁴ et une énergie de passage $E_0$ = 1000 eV, quelle résolution ?",
+    "etapes": [
+     "ΔE = 10⁻⁴ × 1000 = 0,1 eV."
+    ],
+    "resultat": "0,1 eV : assez pour voir des déplacements chimiques de quelques dixièmes d'eV.",
+    "source": "ajout IA"
+   }
+  },
+  "xps:17": {
+   "titre": "Applications : exemples",
+   "explication": "Slide de transition : exemples d'applications de l'XPS.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "[Slide 18](#/cours/ch07/18)."
+   ]
+  },
+  "xps:18": {
+   "titre": "Application : pigment d'une momie égyptienne",
+   "explication": "Momie égyptienne (IIᵉ siècle après J.-C., musée de l'Université de l'Illinois). Le spectre large montre **O, C, N, Ca, Na, Cl** et **Pb**. Le spectre détaillé de **Pb 4f** (130-150 eV) se décompose en **Pb₃O₄** et **PbO₂**.\n**Conclusion** : le pigment du bandage est du **Pb₃O₄** (minium, rouge) **plutôt que du Fe₂O₃** (ocre rouge).",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Oublier que l'XPS est non destructive (intéressant pour les objets du patrimoine)."
+   ],
+   "td": [],
+   "liens": [
+    "[Slide 9](#/cours/ch07/9)."
+   ],
+   "exemple": {
+    "enonce": "Pourquoi une simple analyse élémentaire (EDX) ne suffirait-elle pas à distinguer Pb₃O₄ et PbO₂ ?",
+    "etapes": [
+     "Les deux contiennent Pb et O.",
+     "Seul l'état d'oxydation diffère (Pb²⁺/Pb⁴⁺ dans Pb₃O₄, Pb⁴⁺ dans PbO₂).",
+     "L'XPS voit cette différence par le déplacement chimique du Pb 4f."
+    ],
+    "resultat": "Il faut l'information chimique de l'XPS.",
+    "source": "ajout IA"
+   }
+  },
+  "xps:19": {
+   "titre": "Application : composite fibre de carbone-polymère",
+   "explication": "L'XPS identifie les **groupes fonctionnels** à la surface d'un composite à fibres de carbone tissées. Le pic **C 1s** est décomposé en **-C-C-** (≈ 285 eV), **-C-O** et **-C=O** (énergies plus élevées). La chimie de l'**interface fibre-polymère** influence les propriétés du composite (adhésion).",
+   "definitions": [],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "[Slide 9](#/cours/ch07/9)."
+   ],
+   "exemple": {
+    "enonce": "Dans quel ordre apparaissent C-C, C-O et C=O sur l'échelle d'énergie de liaison ?",
+    "etapes": [
+     "Table du slide 9 : C-C 285,0 ; C-O 286,5 ; C=O 288,0 eV.",
+     "Plus il y a de liaisons à l'oxygène, plus l'énergie est grande."
+    ],
+    "resultat": "C-C < C-O < C=O.",
+    "source": "Cours XPS slides 9 et 19"
+   }
+  },
+  "xps:20": {
+   "titre": "Application : profil en profondeur d'un collecteur solaire (a-SiC / SnO₂)",
+   "explication": "Un collecteur photovoltaïque est un empilement : oxyde conducteur **SnO₂** / **a-SiC de type p** / **a-Si**. On fait un **profil en profondeur** (décapage ionique + XPS) dans la région Sn 3d (480-500 eV).\nLe profil montre une **réduction de SnO₂ en Sn métallique à l'interface** pendant le dépôt (apparition du pic Sn à plus basse énergie de liaison). Cette réduction **diminue l'efficacité** du collecteur.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Oublier que le décapage ionique peut lui-même réduire certains oxydes (artefact, ajout IA)."
+   ],
+   "td": [],
+   "liens": [
+    "[Slide 11](#/cours/ch07/11)."
+   ],
+   "exemple": {
+    "enonce": "Pourquoi le pic de Sn métallique est-il à plus basse énergie de liaison que celui de SnO₂ ?",
+    "etapes": [
+     "Dans SnO₂, l'oxygène retire des électrons à l'étain (Sn⁴⁺).",
+     "Les électrons de cœur de Sn⁴⁺ sont plus liés.",
+     "Sn métallique (Sn⁰) : énergie de liaison plus faible."
+    ],
+    "resultat": "Sn⁰ < Sn⁴⁺ en énergie de liaison (même logique que Ti, slide 11).",
+    "source": "ajout IA"
+   }
+  },
+  "xps:21": {
+   "titre": "XPS résolue en angle",
+   "explication": "On change l'**angle d'émission θ** (mesuré par rapport à la **surface**) :\n- **θ = 15°** (rasant) : **plus sensible à la surface** ;\n- **θ = 90°** (normal) : **moins sensible à la surface**.\n**Profondeur d'information** = $d\\sin\\theta$, avec $d$ = profondeur d'échappement ≈ **3λ** (λ : libre parcours moyen inélastique).",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "z_{info} = d\\,\\sin\\theta \\qquad d \\approx 3\\lambda",
+     "symboles": [
+      "$z_{info}$ : profondeur d'information (nm)",
+      "θ : angle d'émission par rapport à la surface",
+      "λ : libre parcours moyen inélastique (nm)"
+     ]
+    }
+   ],
+   "pieges": [
+    "Mesurer θ par rapport à la normale (ici c'est par rapport à la surface)."
+   ],
+   "td": [],
+   "liens": [
+    "Règle des 3λ : [chapitre 6, slide 9](#/cours/ch06/9)."
+   ],
+   "exemple": {
+    "enonce": "λ = 2 nm. Profondeur d'information à θ = 90° et θ = 15° ?",
+    "etapes": [
+     "d = 3λ = 6 nm.",
+     "90° : 6 × sin 90° = 6 nm.",
+     "15° : 6 × sin 15° = 1,6 nm."
+    ],
+    "resultat": "6 nm et 1,6 nm : en inclinant, on sonde l'extrême surface.",
+    "source": "ajout IA (calcul Python)"
+   }
+  },
+  "xps:22": {
+   "titre": "De quel élément s'agit-il ? (source Al Kα)",
+   "explication": "Spectre en **énergie cinétique** (300-1500 eV) obtenu avec une source **Al Kα**. Question du cours, reprise dans le **TD XPS** : identifier l'élément.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Oublier que l'axe est en énergie **cinétique** : les grandes énergies de liaison sont à **gauche**."
+   ],
+   "td": [
+    "xps-ex2"
+   ],
+   "liens": [
+    "[TD XPS](#/td/xps-ex2)."
+   ],
+   "exemple": {
+    "enonce": "Identifier l'élément.",
+    "etapes": [
+     "Pics lus (±5 eV) : 382, 530, 545 (le plus intense), 759, 832, 911, 1353, 1398, 1469 eV.",
+     "$E_L$ ≈ 1486,6 − $E_c$ : 382 → 1105 (Cu 2s, 1096) ; 530 → 957 (Cu 2p1/2, 951) ; 545 → 942 (Cu 2p3/2, 931) ; 1353 → 134 (Cu 3s, 120) ; 1398 → 89 (Cu 3p, 74) ; 1469 → 18 (Cu 3d, valence).",
+     "759, 832, 911 eV : les trois **Auger Cu LMM** (calculés 783, 855, 927 eV).",
+     "Tous les pics sont ≈ 10-20 eV sous le calcul simple : décalage systématique (travail de sortie, étalonnage)."
+    ],
+    "resultat": "C'est le **cuivre**.",
+    "source": "TD XPS (correction proposée par IA, à vérifier ; calculs Python)"
+   }
+  }
+ }
+}

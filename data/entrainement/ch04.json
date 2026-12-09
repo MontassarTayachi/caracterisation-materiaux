@@ -1,0 +1,156 @@
+{
+ "quiz": [
+  {
+   "q": "Au MEB, le grandissement est fixé par :",
+   "choix": [
+    "la tension d'accélération",
+    "la taille de la zone balayée",
+    "le courant de sonde",
+    "le diaphragme"
+   ],
+   "bonne": 1,
+   "explication": "Slide 24 : la taille de la zone balayée définit le grandissement."
+  },
+  {
+   "q": "Quelle source a la plus grande brillance ?",
+   "choix": [
+    "Filament W",
+    "LaB₆",
+    "FEG",
+    "Toutes égales"
+   ],
+   "bonne": 2,
+   "explication": "Slide 18 : FEG 10⁸, LaB₆ 10⁶, W 10⁵."
+  },
+  {
+   "q": "Augmenter la distance de travail :",
+   "choix": [
+    "augmente la profondeur de champ et diminue la résolution",
+    "augmente la résolution",
+    "ne change rien",
+    "diminue la profondeur de champ"
+   ],
+   "bonne": 0,
+   "explication": "Slide 25."
+  },
+  {
+   "q": "Diminuer le courant de sonde :",
+   "choix": [
+    "image plus nette mais plus granuleuse",
+    "image moins nette",
+    "augmente la tension",
+    "augmente le grandissement"
+   ],
+   "bonne": 0,
+   "explication": "Slide 28."
+  },
+  {
+   "q": "Les électrons rétrodiffusés ont une section efficace proportionnelle à :",
+   "choix": [
+    "Z",
+    "Z²",
+    "1/Z",
+    "indépendante de Z"
+   ],
+   "bonne": 1,
+   "explication": "Slide 45 : ERD ∝ Z² ; ES ∝ Z."
+  },
+  {
+   "q": "Avec un détecteur ERD à 4 quadrants, la somme des 4 signaux donne :",
+   "choix": [
+    "un contraste topographique",
+    "un contraste de numéro atomique",
+    "un spectre X",
+    "une image de diffraction"
+   ],
+   "bonne": 1,
+   "explication": "Slide 43."
+  },
+  {
+   "q": "Le détecteur Everhart-Thornley utilise :",
+   "choix": [
+    "une diode Si(Li)",
+    "une grille + un scintillateur + un photomultiplicateur",
+    "un cristal LiF",
+    "un compteur proportionnel"
+   ],
+   "bonne": 1,
+   "explication": "Slides 37 et 46."
+  },
+  {
+   "q": "Pourquoi le bord d'un objet est-il brillant en image ES ?",
+   "choix": [
+    "Z plus élevé",
+    "Effet de bord : plus d'ES s'échappent",
+    "Charge électrique",
+    "Fluorescence X"
+   ],
+   "bonne": 1,
+   "explication": "Slide 48 : effet d'arête et de pointe."
+  },
+  {
+   "q": "Résolution maximale typique d'un MEB (slides 6 et 8) :",
+   "choix": [
+    "0,1 mm",
+    "0,2 µm",
+    "≈ 2 nm",
+    "0,01 nm"
+   ],
+   "bonne": 2,
+   "explication": "Jusqu'à 2 nm (1 nm pour les meilleurs)."
+  },
+  {
+   "q": "Au MEB, les ES ne peuvent pas être détectés par le détecteur à semi-conducteur car :",
+   "choix": [
+    "ils sont trop rapides",
+    "ils n'ont pas assez d'énergie pour traverser la couche inactive",
+    "ils sont chargés positivement",
+    "ils sont absorbés par le vide"
+   ],
+   "bonne": 1,
+   "explication": "Slide 47."
+  }
+ ],
+ "cartes": [
+  {
+   "recto": "Rôle des condenseurs, de l'objectif, des bobines de balayage ?",
+   "verso": "Réduire la sonde ; mise au point (z du crossover) ; balayer (définit le grandissement)."
+  },
+  {
+   "recto": "Tableau W / LaB₆ / FEG : brillance et taille de source ?",
+   "verso": "10⁵ / 10⁶ / 10⁸ ; 30-100 µm / 5-50 µm / < 5 nm (froid)."
+  },
+  {
+   "recto": "Effet de la tension sur l'image ?",
+   "verso": "Haute tension : meilleure résolution à fort grandissement ; basse tension : meilleurs détails de surface."
+  },
+  {
+   "recto": "Effet du courant de sonde ?",
+   "verso": "Petit courant : plus net, moins de dégâts, mais plus granuleux."
+  },
+  {
+   "recto": "Effet de la distance de travail ?",
+   "verso": "Grande WD : plus de profondeur de champ, moins de résolution (aberration sphérique)."
+  },
+  {
+   "recto": "ES : origine, énergie, information ?",
+   "verso": "Inélastiques, < 50 eV, surface (nm), topographie ; ∝ Z faible."
+  },
+  {
+   "recto": "ERD : origine, énergie, information ?",
+   "verso": "Élastiques (2θ > 90°), ≈ E₀, profondeur 0,1-0,5 µm, contraste de Z (∝ Z²) + inclinaison."
+  },
+  {
+   "recto": "Les 4 effets de contraste ES ?",
+   "verso": "Inclinaison, arêtes/pointes, ombrage, composition."
+  },
+  {
+   "recto": "4 quadrants : somme et différence ?",
+   "verso": "Somme : contraste de Z ; différence de 2 quadrants : relief."
+  },
+  {
+   "recto": "Résolution d'une image ES ?",
+   "verso": "≈ taille de la sonde électronique."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "exercices": [
+  {
+   "id": "aes-ex1",
+   "titre": "TD AES, questions 1 et 2 : principe et raies Auger des éléments légers",
+   "doc": "td_aes",
+   "pages": [
+    2,
+    3
+   ],
+   "corrige_prof": false,
+   "enonce_texte": "La figure 1 représente les raies Auger des éléments légers de Be au Na. On y observe de multiples pics associés aux multiples transitions Auger impliquées.\n1- Rappeler le principe de la technique de spectrométrie d'électrons Auger (AES). Écrire l'énergie correspondant à une transition XYY'.\n2- À quelles transitions correspondent les pics pour les différents éléments ?",
+   "alertes": [
+    "Positions des pics lues sur la figure 1 (spectres dérivés) : la précision est de quelques eV."
+   ],
+   "slides_lies": [
+    "[AES slide 2 : effet Auger](#/cours/ch06/2)",
+    "[AES slide 3 : nomenclature](#/cours/ch06/3)",
+    "[AES slide 8 : éléments légers](#/cours/ch06/8)",
+    "[AES slide 9 : sensibilité de surface](#/cours/ch06/9)"
+   ],
+   "questions": [
+    {
+     "num": "1",
+     "texte": "Principe de l'AES ; énergie d'une transition XYY'.",
+     "etapes": [
+      "Un faisceau d'électrons (3-10 keV) crée une **lacune** dans un niveau de cœur X d'un atome de la surface.",
+      "Un électron d'un niveau Y comble la lacune ; l'énergie libérée éjecte un électron d'un niveau Y' : c'est l'**électron Auger** (processus non radiatif, en compétition avec l'émission X : a + ω = 1).",
+      "Son énergie ne dépend que des niveaux de l'atome : elle **identifie l'élément**.",
+      "On mesure l'énergie des électrons émis avec un analyseur (CMA ou hémisphérique) sous ultravide ; on trace N(E) ou sa dérivée.",
+      "Seuls les électrons des ≈ 3λ premiers nm sortent sans perte : c'est une **analyse de surface** (≈ 1-3 nm).",
+      "Énergie : $E_{XYY'} = E_X - E_Y - E^*_{Y'}$ (− travail de sortie φ du spectromètre)."
+     ],
+     "resultat": "$E_{XYY'} = E_X - E_Y - E^*_{Y'}$."
+    },
+    {
+     "num": "2",
+     "texte": "Transitions correspondant aux pics des éléments Be à Na.",
+     "etapes": [
+      "Ces éléments n'ont que les couches K et L (plus 3s pour Na) : transitions **KLL**.",
+      "Calcul KL2,3L2,3 = $E_K - 2E_{L2,3}$ (table du Chap 2, slide 12) : B 188 − 10 = 178 ; C 284 − 14 = 270 ; N 399 − 18 = 381 ; O 532 − 14 = 518 ; F 686 − 18 = 668 ; Na 1072 − 62 = 1010 eV.",
+      "Pics principaux mesurés : Be 104 ; B 179 ; C 272 ; N 379 ; O 503 ; F 647 ; Na 990 eV : ce sont les **KL2,3L2,3** (le plus énergétique de chaque élément).",
+      "Les petits pics à plus basse énergie (N 360, 348 ; O 483, 468 ; F 621, 600 ; Na 962, 951, 923) sont **KL1L2,3** puis **KL1L1** (un niveau L1 plus profond est retranché).",
+      "Les valeurs mesurées sont 0 à 20 eV plus basses que le calcul simple : relaxation (niveaux E* d'un atome déjà ionisé), travail de sortie, état chimique.",
+      "Ajout IA : pour Be, B et C, les niveaux L forment la bande de valence : on note aussi ces transitions **KVV**. Pour Na, un électron 3s (couche M) peut participer (KL2,3M), d'où un pic supplémentaire (hypothèse)."
+     ],
+     "resultat": "Pic principal de chaque élément = KL2,3L2,3 ; petits pics = KL1L2,3 et KL1L1.",
+     "verif": "valeurs KL2,3L2,3 recalculées avec Python."
+    }
+   ]
+  },
+  {
+   "id": "aes-ex2",
+   "titre": "TD AES, question 3 : identifier des éléments par leurs transitions LMM",
+   "doc": "td_aes",
+   "pages": [
+    2,
+    4
+   ],
+   "corrige_prof": false,
+   "enonce_texte": "3- Identifier les éléments correspondant à la figure 2 sachant que les pics observés correspondent à des transitions Auger du type LMM.",
+   "alertes": [
+    "Positions lues sur la figure 2 (± 5 eV). Les énergies de liaison utilisées pour le calcul viennent de tables (X-ray Data Booklet, ajout IA) ; la table du cours donne des résultats voisins."
+   ],
+   "slides_lies": [
+    "[AES slide 13 : exemple et abaque](#/cours/ch06/13)",
+    "[AES slide 12 : procédure](#/cours/ch06/12)",
+    "[AES slide 4 : familles KLL, LMM, MNN](#/cours/ch06/4)"
+   ],
+   "questions": [
+    {
+     "num": "3",
+     "texte": "Identifier les éléments (transitions LMM).",
+     "etapes": [
+      "Lecture des minima : ≈ 488, 529, 598, 651, 703 et 848 eV (+ un pic vers 45 eV).",
+      "Calcul des trois transitions $L_3M_{2,3}M_{2,3}$, $L_3M_{2,3}M_{4,5}$, $L_3M_{4,5}M_{4,5}$ : **Cr** 489 / 530 / 571 ; **Fe** 598 / 648 / 698 ; **Ni** 719 / 783 / 847 eV (autres métaux : Ti 387-449 ; V 437-509 ; Mn 543-633 ; Co 659-773 ; Cu 783-927).",
+      "529 eV (et 488) → **chrome** ; 703 eV (et 598, 651) → **fer**, ses trois pics sont présents ; 848 eV → **nickel** (ses pics 719 et 783 sont faibles et masqués par ceux du fer).",
+      "Le pic vers 45 eV : transitions M2,3VV de ces métaux (ajout IA).",
+      "Le fer donne les pics les plus intenses : élément majoritaire.",
+      "Contrôle avec l'abaque du cours (slide 13) : la branche LMM passe par ces énergies pour Z = 24, 26, 28."
+     ],
+     "resultat": "Fe, Cr, Ni : surface d'un acier inoxydable.",
+     "verif": "énergies LMM calculées avec Python (écart ≤ 4 eV avec le tableau)."
+    }
+   ]
+  }
+ ]
+}

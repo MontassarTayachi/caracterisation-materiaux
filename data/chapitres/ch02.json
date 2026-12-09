@@ -1,0 +1,559 @@
+{
+ "chapitre": "ch02",
+ "slides": {
+  "cdm:1": {
+   "titre": "Page de titre du cours",
+   "explication": "Page de titre : cours de **Caractérisation des matériaux** de M. Chérif (Laboratoire des Sciences des Procédés et des Matériaux), Master 1 SGM, Université Paris 13.\nCe fichier (« partie 1 ») pose le vocabulaire commun à toutes les techniques vues ensuite.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "Ordre conseillé : ce chapitre, puis [Interactions rayonnement-matière (chapitre 3)](#/cours/ch03)."
+   ],
+   "ajout_ia": "Ce PDF est un **scan** : le texte n'est pas sélectionnable. Les explications ci-contre ont été rédigées à partir de la lecture des images."
+  },
+  "cdm:2": {
+   "titre": "1. Introduction : des instruments de caractérisation",
+   "explication": "Le slide montre deux **instruments de laboratoire** :\n- à gauche, un **goniomètre de diffraction des rayons X** (tube X, échantillon et détecteur sur un cercle) ;\n- à droite, un **microscope électronique à balayage** (« Stereoscan 440 ») avec sa colonne et ses écrans.\nCe sont deux grandes familles d'outils du cours : la **diffraction** (structure cristalline) et la **microscopie électronique** (image et analyse).",
+   "definitions": [],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "DRX : [chapitre 8](#/cours/ch08) ; MEB : [chapitre 4](#/cours/ch04)."
+   ],
+   "ajout_ia": "L'identification des appareils sur les photos est une interprétation (ajout IA) : le slide n'a pas de légende."
+  },
+  "cdm:3": {
+   "titre": "Plan du cours",
+   "explication": "Le plan du professeur :\n1. Introduction et rappels (atome, dualité onde-corpuscule).\n2. **Interactions rayonnement-matière** (électrons, photons).\n3. **Techniques d'observation** : MEB ; microscopies à champ proche.\n4. **Analyse élémentaire** : microanalyse X par sonde électronique (EPMA) ; analyse de surface : Auger, XPS (ESCA), SIMS.\n5. **Analyse structurale** : diffraction des rayons X (DRX).",
+   "definitions": [
+    {
+     "terme": "ESCA",
+     "def": "Electron Spectroscopy for Chemical Analysis : autre nom de l'XPS."
+    },
+    {
+     "terme": "SIMS",
+     "def": "Secondary Ion Mass Spectrometry : spectrométrie de masse des ions secondaires."
+    }
+   ],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "Correspondance avec le site : 1 → [ch. 1](#/cours/ch01) ; 2 → [ch. 3](#/cours/ch03) ; 3.1 → [ch. 4](#/cours/ch04) ; 4.1 → [ch. 5](#/cours/ch05) ; 4.2 → [ch. 6](#/cours/ch06) et [ch. 7](#/cours/ch07) ; 5 → [ch. 8](#/cours/ch08)."
+   ],
+   "alertes": [
+    "Les **microscopies à champ proche** (AFM, STM) et la **SIMS** sont annoncées dans le plan, mais **aucun support de cours ni TD du dossier ne les traite**. Si elles sont au programme de l'examen, demandez le support au professeur."
+   ]
+  },
+  "cdm:4": {
+   "titre": "Observations et/ou analyses : quelles informations ?",
+   "explication": "Au centre, la question : **que veut-on savoir sur le matériau ?** Cinq réponses :\n- **composition chimique** (spectre) → **techniques d'analyse** ;\n- **cristallographie, texture** (cliché de diffraction) → analyse ;\n- **topographie** (relief, rugosité) et **microstructure** (grains, phases) → **techniques d'observation** (images) ;\n- **caractérisation mécanique** : dureté, traction, fatigue, fluage, résilience, ténacité.\nOn distingue donc **analyser** (mesurer un spectre : *quoi ?*) et **observer** (faire une image : *où, quelle forme ?*).",
+   "definitions": [
+    {
+     "terme": "Texture",
+     "def": "orientation préférentielle des grains d'un polycristal."
+    },
+    {
+     "terme": "Microstructure",
+     "def": "organisation des grains, phases et défauts, visible au microscope."
+    },
+    {
+     "terme": "Topographie",
+     "def": "relief de la surface (rugosité, marches…)."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Croire que le MEB ne fait que des images : couplé à l'EDX, il fait aussi de l'analyse."
+   ],
+   "td": [],
+   "liens": [
+    "Le MEB donne la topographie et la microstructure ([chapitre 4](#/cours/ch04)) ; la DRX la cristallographie ([chapitre 8](#/cours/ch08))."
+   ],
+   "exemple": {
+    "enonce": "Pour chaque question, dire s'il faut une technique d'analyse ou d'observation : a) quelle est la taille des grains ? b) l'acier contient-il du chrome ? c) le fer est-il cubique centré ?",
+    "etapes": [
+     "a) taille des grains : **microstructure**, donc observation (MEB, microscope optique).",
+     "b) présence de Cr : **composition chimique**, donc analyse (EDX).",
+     "c) structure cristalline : **cristallographie**, donc analyse structurale (DRX)."
+    ],
+    "resultat": "a) observation ; b) analyse élémentaire ; c) analyse structurale.",
+    "source": "ajout IA"
+   }
+  },
+  "cdm:5": {
+   "titre": "1) Les différentes échelles",
+   "explication": "Une frise de tailles, du **mètre à l'ångström**, avec l'outil adapté à chaque échelle :\n- **macroscopie** (m à mm) : l'**œil** (ex. une turbine, une cassure) ;\n- **microstructure** (mm à µm) : **microscope optique**, puis **MEB** (microscopie électronique à balayage) ;\n- **nanoscopie / échelle atomique** (nm à Å) : **MET/TEM** (en transmission), **microscopies à champ proche** (AFM, STM) et sonde atomique.\nChaque outil a une **limite de résolution** : pour voir plus petit, il faut changer d'outil.",
+   "definitions": [
+    {
+     "terme": "MEB / SEM",
+     "def": "microscope électronique à balayage (image de surface)."
+    },
+    {
+     "terme": "MET / TEM",
+     "def": "microscope électronique en transmission (lame mince, résolution atomique)."
+    },
+    {
+     "terme": "AFM / STM",
+     "def": "microscopes à force atomique / à effet tunnel (une pointe balaie la surface)."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Placer le MEB à l'échelle atomique : il ne résout pas les atomes (résolution de quelques nm)."
+   ],
+   "td": [],
+   "liens": [
+    "La résolution est limitée par la longueur d'onde : électrons de 10 keV, λ = 0,012 nm ([chapitre 1, slide 19](#/cours/ch01/13))."
+   ],
+   "exemple": {
+    "enonce": "Quel instrument choisir pour voir des grains de 20 µm ? et des colonnes d'atomes espacées de 0,2 nm ?",
+    "etapes": [
+     "20 µm est bien au-dessus de 0,2 µm : un **microscope optique** suffit (ou le MEB).",
+     "0,2 nm est l'échelle atomique : il faut un **MET haute résolution** ou un STM."
+    ],
+    "resultat": "Optique (ou MEB) pour 20 µm ; MET ou STM pour 0,2 nm.",
+    "source": "ajout IA"
+   },
+   "ajout_ia": "Ordres de grandeur utiles : œil ≈ 0,1 mm ; microscope optique ≈ 0,2 µm (limité par la longueur d'onde de la lumière) ; MEB ≈ 1 à 10 nm ; MET ≈ 0,1 nm."
+  },
+  "cdm:6": {
+   "titre": "2) Les différentes techniques : analyse et observation",
+   "explication": "Deux grandes branches :\n- **Analyse** : **chimique** ou **propriétés physiques et mécaniques**. L'analyse chimique est soit **élémentaire** (quels éléments sont présents ?), soit de l'**environnement chimique** (liaisons, environnement des atomes, cristallographie). Ensemble, ce sont les **méthodes d'analyse chimique**.\n- **Observation** : **techniques d'imagerie**, de la surface ou en volume, en 2D ou en 3D : microscopies optiques, électroniques, à champ proche, tomographies…",
+   "definitions": [
+    {
+     "terme": "Analyse élémentaire",
+     "def": "identifier (et doser) les éléments chimiques : Fe, Cr, O…"
+    },
+    {
+     "terme": "Environnement chimique",
+     "def": "état de liaison d'un élément (ex. Fe métallique ou Fe dans Fe₂O₃)."
+    },
+    {
+     "terme": "Tomographie",
+     "def": "reconstruction 3D à partir de nombreuses images 2D."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Confondre « élémentaire » (quels atomes) et « environnement chimique » (comment ils sont liés)."
+   ],
+   "td": [],
+   "liens": [
+    "Déplacement chimique en XPS : [chapitre 7](#/cours/ch07)."
+   ],
+   "exemple": {
+    "enonce": "Une pièce d'acier rouille. Veut-on une analyse élémentaire ou de l'environnement chimique pour savoir si le fer est oxydé ?",
+    "etapes": [
+     "L'analyse élémentaire dirait seulement « Fe et O sont présents ».",
+     "Savoir si le fer est **lié à l'oxygène** (Fe³⁺) est une question d'**environnement chimique**.",
+     "L'XPS le fait grâce au déplacement chimique."
+    ],
+    "resultat": "Environnement chimique (par exemple par XPS).",
+    "source": "ajout IA (lien avec l'XPS)"
+   }
+  },
+  "cdm:7": {
+   "titre": "Méthodes d'analyse chimique : l'arbre de classement",
+   "explication": "Ce schéma est **à savoir refaire**. Les méthodes sont **chimiques** (réactions) ou **physiques** (interactions rayonnement-matière). Elles sont :\n- **en volume (globales)** : on analyse de mm³ à cm³ (chimie, fluorescence X, spectrométries d'émission/absorption, analyseurs de gaz) ; pour les **traces** (ppb à ppt) : ICP, absorption atomique ;\n- **localisées** :\n  - **ponctuelles** : microanalyse (**µm³** : EPMA, MEB-EDS, Auger) ; « nanoanalyse » (**nm³** : STEM, EELS) ; atomique (sonde atomique, STM-AFM) ;\n  - **en surface** (**1 à 10 nm**) : Auger, XPS, SIMS, HREELS ;\n  - **en profondeur** (profils de concentration) : SIMS, SDL, RBS.\nLes méthodes **non élémentaires** donnent l'environnement et la liaison chimique : infrarouge, Raman, RMN.",
+   "definitions": [
+    {
+     "terme": "EPMA",
+     "def": "Electron Probe Micro-Analysis : microsonde électronique (microanalyse X)."
+    },
+    {
+     "terme": "EELS",
+     "def": "Electron Energy Loss Spectroscopy : spectroscopie de pertes d'énergie des électrons (en MET/STEM)."
+    },
+    {
+     "terme": "RBS",
+     "def": "Rutherford Backscattering Spectrometry : rétrodiffusion d'ions (profils)."
+    },
+    {
+     "terme": "SDL",
+     "def": "Spectrométrie de Décharge Luminescente (profils en profondeur)."
+    },
+    {
+     "terme": "Profil de concentration",
+     "def": "composition mesurée en fonction de la profondeur."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Ranger l'EPMA dans les techniques de surface : elle analyse environ 1 µm³ (volume).",
+    "Oublier que l'Auger apparaît deux fois : microanalyse (ponctuelle) et surface."
+   ],
+   "td": [],
+   "liens": [
+    "EPMA : [chapitre 5](#/cours/ch05) ; Auger : [chapitre 6](#/cours/ch06) ; XPS : [chapitre 7](#/cours/ch07)."
+   ],
+   "exemple": {
+    "enonce": "Classer avec l'arbre : on veut la répartition de l'azote dans les 2 premiers µm d'un acier nitruré.",
+    "etapes": [
+     "On ne veut pas une moyenne : la méthode est **localisée**.",
+     "On veut l'évolution avec la profondeur : c'est un **profil de concentration**.",
+     "Méthodes du slide : SIMS, SDL, RBS."
+    ],
+    "resultat": "Analyse localisée en profondeur : SIMS ou SDL.",
+    "source": "ajout IA"
+   }
+  },
+  "cdm:8": {
+   "titre": "Les moyens : mesurer des spectres",
+   "explication": "Les techniques d'analyse physiques **mesurent presque toujours un spectre** : une distribution des signaux émis par l'échantillon.\n- **Spectre de raies** : rayonnements électromagnétiques (émission, ionisation, absorption), une suite discrète d'**énergies**. Exemples : spectre d'**émission X** (pics C K, O K, Mg K, Al K, Si K…) et spectre d'**absorption infrarouge** (en nombre d'onde, cm⁻¹).\n- **Spectre de masse** : émission d'ions par **pulvérisation**, une suite de **masses** atomiques ou moléculaires (exemple : polyméthylacrylate, pics à 15, 27, 29, 55, 59).\nLire un spectre = repérer la **position** d'un pic (qui identifie l'élément) et son **intensité** (qui donne la quantité).",
+   "definitions": [
+    {
+     "terme": "Spectre",
+     "def": "intensité mesurée en fonction de l'énergie, de la longueur d'onde ou de la masse."
+    },
+    {
+     "terme": "Pulvérisation",
+     "def": "arrachement d'atomes ou d'ions de la surface par un faisceau d'ions (principe de la SIMS)."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Confondre l'axe d'un spectre de raies (énergie) et celui d'un spectre de masse (masse/charge)."
+   ],
+   "td": [
+    "edx-ex1"
+   ],
+   "liens": [
+    "Identification de pics : [TD EDX](#/cours/ch05), [TD Auger](#/cours/ch06), [TD XPS](#/cours/ch07)."
+   ],
+   "exemple": {
+    "enonce": "Sur un spectre d'émission X, un pic apparaît à 1,74 keV. Quel élément ?",
+    "etapes": [
+     "La position du pic identifie l'élément (énergie caractéristique).",
+     "Table : Si Kα = 1,74 keV.",
+     "Sur le spectre du slide, le pic le plus haut est justement Si K."
+    ],
+    "resultat": "Silicium (raie Kα).",
+    "source": "ajout IA (valeur tabulée), lien TD EDX"
+   }
+  },
+  "cdm:9": {
+   "titre": "Terminologie : spectrographe, spectromètre, intensité, flux, comptage",
+   "explication": "- **Spectrographe** : enregistre le spectre sur un support (film).\n- **Spectromètre** : mesure directement le spectre (numériquement) et l'affiche sur un écran.\nOn détecte en général des **particules** (photons, ions, électrons), parfois une grandeur physique (courant tunnel).\nTrois grandeurs : **intensité I** (particules par seconde, en **cps**), **flux F = I/S** (cps/cm²), **comptage N = I·t** (nombre total pendant t).\nQue mesure-t-on ? Un **contenu A** (moles, grammes, cm³, atomes) dans un **contenant M**. Unités d'usage : mol/L (chimie en solution), cm³/100 g (gaz dans les métaux), atomes/cm³ (semi-conducteurs), **fraction de monocouche (1 monocouche = 10¹⁵ atomes/cm²)** en analyse de surface.",
+   "definitions": [
+    {
+     "terme": "cps",
+     "def": "coups par seconde."
+    },
+    {
+     "terme": "Monocouche",
+     "def": "une couche d'atomes en surface, environ 10¹⁵ atomes/cm²."
+    }
+   ],
+   "formules": [
+    {
+     "tex": "I = \\frac{N}{t} \\qquad F = \\frac{I}{S} \\qquad N = I\\,t",
+     "symboles": [
+      "I : intensité (cps)",
+      "N : nombre de coups (sans unité)",
+      "t : durée de mesure (s)",
+      "F : flux (cps/cm²)",
+      "S : surface (cm²)"
+     ]
+    }
+   ],
+   "pieges": [
+    "Confondre intensité (par seconde) et comptage (total).",
+    "Oublier que plus on compte longtemps, plus la mesure est précise (√N/N diminue)."
+   ],
+   "td": [],
+   "liens": [
+    "Mêmes grandeurs I et F au [chapitre 1, slide 17](#/cours/ch01/11)."
+   ],
+   "exemple": {
+    "enonce": "Un détecteur EDX reçoit 2000 cps pendant 60 s. Combien de coups au total ? Quelle est l'incertitude statistique relative (ajout IA : loi de Poisson, √N/N) ?",
+    "etapes": [
+     "N = I·t = 2000 × 60 = 120 000 coups.",
+     "√N = √120 000 ≈ 346.",
+     "√N/N = 346/120 000 ≈ 0,29 %."
+    ],
+    "resultat": "N = 1,2·10⁵ coups ; incertitude environ 0,3 %.",
+    "source": "ajout IA"
+   }
+  },
+  "cdm:10": {
+   "titre": "Concentration ou titre ? Préfixes ppm, ppb, ppt",
+   "explication": "1) **Concentration** : quantité **par unité de volume** (atomes/cm³ ou g/cm³). Atomique : $C_A^{atm} = n_A/V$ ; massique : $C_A = m_A/V$ (une masse volumique).\n2) **Titre** : **rapport sans dimension**. Atomique : $n_A/\\sum n_i$ ; massique : $m_A/\\sum m_i$.\nPréfixes : 1 = 100 % ; 10⁻² = 1 % ; 10⁻³ = 1 ‰ (millièmes, utilisé par les métallurgistes) ; 10⁻⁶ = **ppm** (1 µg/g) ; 10⁻⁹ = **ppb** (1 ng/g) ; 10⁻¹² = **ppt** (1 pg/g), la **limite actuelle des techniques analytiques**.\nPour se représenter 10⁻¹² : **3 ms dans la vie d'un centenaire**, ou **40 µm sur la circonférence de la Terre**.",
+   "definitions": [
+    {
+     "terme": "ppm",
+     "def": "partie par million, 10⁻⁶."
+    },
+    {
+     "terme": "ppb",
+     "def": "partie par milliard (billion), 10⁻⁹."
+    },
+    {
+     "terme": "ppt",
+     "def": "partie par billion (trillion), 10⁻¹²."
+    }
+   ],
+   "formules": [
+    {
+     "tex": "C_A^{atm} = \\frac{n_A}{V} \\qquad C_A = \\frac{m_A}{V}",
+     "symboles": [
+      "$n_A$ : nombre d'atomes de A",
+      "$m_A$ : masse de A (g)",
+      "V : volume (cm³)"
+     ]
+    },
+    {
+     "tex": "C_A^{atm} = \\frac{n_A}{\\sum_i n_i} \\qquad C_A = \\frac{m_A}{\\sum_i m_i}",
+     "symboles": [
+      "titres atomique et massique (sans unité)"
+     ]
+    }
+   ],
+   "pieges": [
+    "Confondre concentration (avec unité) et titre (sans unité).",
+    "Ne pas préciser % massique (wt %) ou % atomique (at %)."
+   ],
+   "td": [],
+   "liens": [
+    "Les limites de détection de chaque technique sont au [slide 14](#/cours/ch02/14)."
+   ],
+   "exemple": {
+    "enonce": "Acier inox Fe-18Cr-12Ni-1,5Mn (titres massiques, slide 16). Calculer le titre atomique du chrome.",
+    "etapes": [
+     "Pour 100 g : Fe 68,5 g ; Cr 18 g ; Ni 12 g ; Mn 1,5 g.",
+     "n = m/M : Fe 1,227 ; Cr 0,346 ; Ni 0,204 ; Mn 0,027 mol (total 1,805),",
+     "Titre atomique Cr = 0,346/1,805 = 19,2 %,"
+    ],
+    "resultat": "Cr ≈ 19,2 % at, (Fe 68,0 %, Ni 11,3 %, Mn 1,5 %) ; calcul vérifié avec Python,",
+    "source": "ajout IA (composition du slide 16)"
+   }
+  },
+  "cdm:11": {
+   "titre": "Exemple : la résolution de l'œil",
+   "explication": "La **résolution** est la plus petite distance entre deux points qu'on voit encore séparés. Pour l'œil, c'est un **angle** : environ **1 minute d'arc** (1/60 de degré).\nLa taille correspondante dépend de la distance : à 25 cm on sépare environ **0,1 mm**, à 1,25 m environ 0,5 mm, à 2,5 m environ 1 mm.\nConclusion du slide : cela correspond à environ **0,1 mm sur un écran d'observation**. C'est pourquoi le grandissement d'un microscope doit amener les détails à au moins 0,1 mm sur l'écran.",
+   "definitions": [
+    {
+     "terme": "Résolution angulaire",
+     "def": "plus petit angle α sous lequel deux points sont vus séparés."
+    },
+    {
+     "terme": "Minute d'arc",
+     "def": "1' = 1/60° ≈ 2,9·10⁻⁴ rad."
+    }
+   ],
+   "formules": [
+    {
+     "tex": "d \\approx L\\,\\tan\\alpha \\approx L\\,\\alpha",
+     "symboles": [
+      "d : plus petite distance séparée (m)",
+      "L : distance d'observation (m)",
+      "α : résolution angulaire (rad)"
+     ]
+    }
+   ],
+   "pieges": [
+    "Oublier de convertir les minutes d'arc en radians."
+   ],
+   "td": [],
+   "liens": [
+    "Grandissement et résolution au MEB : [chapitre 4](#/cours/ch04)."
+   ],
+   "exemple": {
+    "enonce": "Calculer la résolution de l'œil à 25 cm, puis le grandissement nécessaire pour voir des détails de 10 nm au MEB.",
+    "etapes": [
+     "α = 1' = (1/60)° = 2,91·10⁻⁴ rad.",
+     "d = 0,25 m × 2,91·10⁻⁴ = 7,3·10⁻⁵ m ≈ 0,07 mm (le slide arrondit à 0,1 mm).",
+     "Grandissement : 0,1 mm / 10 nm = 10⁻⁴ / 10⁻⁸ = 10 000."
+    ],
+    "resultat": "Environ 0,07 mm à 25 cm ; il faut un grandissement d'environ ×10 000.",
+    "source": "ajout IA (calcul vérifié avec Python)"
+   }
+  },
+  "cdm:12": {
+   "titre": "Résolution spatiale = volume d'où vient l'information",
+   "explication": "Pour les techniques à **balayage** ou à **faisceau fixe**, la **résolution spatiale** correspond au **volume de l'échantillon qui émet le signal utile**.\nElle a deux composantes, très variables d'une technique à l'autre (du nm au cm) :\n- **résolution latérale** : diamètre de la surface analysée ;\n- **résolution en profondeur** : épaisseur analysée.\nVolumes typiques : **fluorescence X ≈ cm³ ; microanalyse X ≈ µm³ ; STEM ≈ nm³**.\nLe schéma compare : la **microanalyse X** (une « boule » d'environ 1 µm sous la surface), la **spectrométrie Auger** (environ 10 nm de large, quelques nm de profondeur) et l'**XPS** (environ 100 µm de large, environ 10 nm de profondeur).",
+   "definitions": [
+    {
+     "terme": "Résolution latérale",
+     "def": "taille de la zone analysée dans le plan de la surface."
+    },
+    {
+     "terme": "Résolution en profondeur",
+     "def": "épaisseur d'où provient le signal."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Croire qu'une bonne résolution latérale implique une bonne résolution en profondeur : l'XPS a une mauvaise résolution latérale mais une excellente résolution en profondeur."
+   ],
+   "td": [],
+   "liens": [
+    "L'origine physique (poire d'interaction, libre parcours moyen) est au [chapitre 3](#/cours/ch03)."
+   ],
+   "exemple": {
+    "enonce": "On veut analyser une couche d'oxyde de 5 nm sur un métal. L'EDX (microanalyse X) convient-il ?",
+    "etapes": [
+     "L'EDX analyse un volume d'environ 1 µm de profondeur.",
+     "La couche de 5 nm ne représente que 5/1000 = 0,5 % du volume analysé : le signal du métal domine.",
+     "Il faut une technique de surface (Auger, XPS : quelques nm)."
+    ],
+    "resultat": "Non : utiliser l'Auger ou l'XPS.",
+    "source": "ajout IA"
+   }
+  },
+  "cdm:13": {
+   "titre": "Résolution latérale et en profondeur : comparaison des techniques",
+   "explication": "Graphique à deux axes : **résolution latérale** (horizontal, de 1 Å à quelques mm) et **résolution en profondeur** (vertical, de la monocouche à 1 mm). Chaque technique occupe une zone :\n- **STM-AFM** et microsonde atomique : quelques Å, en surface ;\n- **STEM** : environ 1 nm latéral, quelques dizaines de nm de profondeur ;\n- **SIMS** : environ 1 nm en profondeur, résolution latérale moyenne ;\n- **ESCA-XPS** : en surface (quelques nm), mais large latéralement (µm à mm) ;\n- **EPMA** : environ 1 µm dans les deux directions ;\n- **SDL** et **XRF** : profondeurs de 10 µm à 1 mm ;\n- **analyses chimiques** : globales (mm et plus).",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Lire l'axe vertical à l'envers : vers le bas, on va plus profond (moins « surface »)."
+   ],
+   "td": [],
+   "liens": [
+    "Les mêmes valeurs sont dans le tableau du [slide 14](#/cours/ch02/14)."
+   ],
+   "exemple": {
+    "enonce": "Lire le graphique : quelle technique combine la meilleure résolution latérale et une analyse sur environ 1 µm de profondeur ?",
+    "etapes": [
+     "Zone « 1 µm en profondeur » : EPMA.",
+     "Sa résolution latérale est d'environ 1 µm aussi."
+    ],
+    "resultat": "L'EPMA (microsonde), environ 1 µm³.",
+    "source": "ajout IA (lecture du graphique)"
+   }
+  },
+  "cdm:14": {
+   "titre": "Tableau comparatif des résolutions (à connaître)",
+   "explication": "Le tableau à apprendre :\n(concentration minimale ; résolution latérale ; résolution en profondeur ; Δc/c)\n- **XRF** : 10⁻⁶ ; 1 à 10 mm ; 1 mm ; 0,1 %\n- **EPMA** : 10⁻⁴ ; 1 µm ; 1 µm ; 1 %\n- **XPS** : 10⁻³ ; 1 µm à 1 mm ; **1 nm** ; 10 à 30 %\n- **AES** : 10⁻² ; 0,1 à 10 µm ; **1 nm** ; 10 à 30 %\n- **EELS** : 10⁻⁴ ; 1 à 20 nm ; 50 nm ; 5 à 30 %\n- **SIMS** : **10⁻⁸** ; 0,1 à 1 µm ; **1 nm** ; 10 à 50 %\nQuestion du cours : **classer ces techniques en techniques de surface et de volume** (annotations manuscrites « volume » à côté de XRF et EPMA sur le scan).",
+   "definitions": [
+    {
+     "terme": "Δc/c",
+     "def": "précision relative de la quantification (incertitude sur la concentration)."
+    },
+    {
+     "terme": "Conc. minimale",
+     "def": "limite de détection (titre le plus faible mesurable)."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Croire que l'XPS a une bonne résolution latérale.",
+    "Oublier que la SIMS est la plus sensible (10⁻⁸) mais la moins précise (Δc/c jusqu'à 50 %)."
+   ],
+   "td": [],
+   "liens": [
+    "EPMA : [chapitre 5](#/cours/ch05) ; AES : [chapitre 6](#/cours/ch06) ; XPS : [chapitre 7](#/cours/ch07)."
+   ],
+   "exemple": {
+    "enonce": "Question du slide : classer en surface et volume.",
+    "etapes": [
+     "**Surface** (profondeur ≈ 1 nm) : XPS, AES, SIMS : on y détecte des électrons ou des ions de basse énergie, qui ne sortent que des premières couches.",
+     "**Volume** : XRF (1 mm), EPMA (1 µm) : on détecte des photons X, qui traversent la matière.",
+     "**EELS** : traverse toute une lame mince (≈ 50 nm) : analyse en volume à l'échelle nanométrique."
+    ],
+    "resultat": "Surface : XPS, AES, SIMS. Volume : XRF, EPMA (et EELS sur lame mince).",
+    "source": "Cours CdM slide 14 (réponse proposée par IA, à vérifier)"
+   }
+  },
+  "cdm:15": {
+   "titre": "3) La résolution spectrale (ou énergétique)",
+   "explication": "La **résolution spectrale** est la capacité d'un système à **séparer deux rayonnements d'énergies très proches**.\nChaîne de mesure : **source** (atome, nuage électronique, noyau : émission X, radioactive, électronique) → **instrument** (spectromètre) → **observateur**.\n- La raie a une **largeur naturelle** (largeur à mi-hauteur) due au **principe d'incertitude** : la durée de vie τ d'un état excité ou ionisé limite la précision sur l'énergie. Avec τ ≈ 10⁻¹⁵ s, ΔE < 1 eV.\n- Le spectromètre ajoute sa **propre dispersion** qui **élargit la raie**. D'où un risque d'erreur d'identification.\nComparaison : **WDS (cristal monochromateur) ≈ 10 eV ; EDS (détecteur solide Si(Li)) ≈ 135 eV ; détecteur à scintillation ≈ 500 eV**. Sur la figure, Mn Kα et Mn Kβ sont bien séparés en WDS, mais s'élargissent beaucoup avec le Si(Li) et le scintillateur.",
+   "definitions": [
+    {
+     "terme": "Largeur à mi-hauteur (FWHM)",
+     "def": "largeur d'un pic mesurée à la moitié de sa hauteur maximale."
+    },
+    {
+     "terme": "WDS",
+     "def": "spectrométrie à dispersion de longueur d'onde (cristal + loi de Bragg)."
+    },
+    {
+     "terme": "EDS / EDX",
+     "def": "spectrométrie à dispersion d'énergie (détecteur semi-conducteur)."
+    }
+   ],
+   "formules": [
+    {
+     "tex": "\\tau\\,\\Delta E \\approx \\hbar = \\frac{h}{2\\pi} = 6{,}6\\cdot10^{-16}\\ \\text{eV·s}",
+     "symboles": [
+      "τ : durée de vie de l'état excité (s)",
+      "ΔE : largeur naturelle de la raie (eV)",
+      "ℏ : constante de Planck réduite"
+     ]
+    }
+   ],
+   "pieges": [
+    "Confondre résolution spectrale (en eV) et résolution spatiale (en m).",
+    "Croire que la largeur mesurée d'un pic EDX est celle de la raie : c'est surtout l'élargissement du détecteur."
+   ],
+   "td": [
+    "edx-ex1"
+   ],
+   "liens": [
+    "Résolution de l'EDS mesurée dans le [TD EDX, question 1](#/cours/ch05) ; WDS et loi de Bragg : [chapitre 5](#/cours/ch05)."
+   ],
+   "exemple": {
+    "enonce": "Largeur naturelle d'une raie si l'état ionisé vit τ = 10⁻¹⁵ s ?",
+    "etapes": [
+     "ΔE ≈ ℏ/τ = 6,6·10⁻¹⁶ eV·s / 10⁻¹⁵ s.",
+     "ΔE ≈ 0,66 eV."
+    ],
+    "resultat": "ΔE ≈ 0,7 eV < 1 eV : bien plus petit que la résolution de l'EDS (135 eV) ; c'est l'instrument qui limite.",
+    "source": "Cours CdM slide 15 (calcul vérifié avec Python)"
+   },
+   "alertes": [
+    "Le slide écrit « τ·ΔE < h/2π ». La relation d'incertitude s'écrit habituellement **τ·ΔE ≳ ℏ** (≥). L'idée du slide (largeur naturelle ΔE ≈ ℏ/τ ≈ 0,66 eV, donc < 1 eV) reste juste. Notation à confirmer avec le professeur."
+   ]
+  },
+  "cdm:16": {
+   "titre": "Exemple : analyse d'un acier inoxydable (Fe-18Cr-12Ni-1,5Mn), WDS contre EDS",
+   "explication": "Le même acier est analysé par deux spectromètres :\n- à gauche, **WDS** (dispersion de longueur d'onde, cristal **LiF**) : raies très fines, Fe Kα, Fe Kβ, Cr Kα, Ni Kα… et **Mn Kα séparée de Cr Kβ** ;\n- à droite, **EDS** (sélection d'énergie, détecteur solide **Si(Li)**) : pics larges ; **la séparation entre Mn Kα et Cr Kβ n'est pas possible** avec le détecteur solide.\nMorale : pour séparer des raies voisines, il faut une **bonne résolution spectrale** (WDS). L'EDS est plus rapide (tout le spectre d'un coup) mais moins résolu.",
+   "definitions": [
+    {
+     "terme": "LiF",
+     "def": "fluorure de lithium, cristal analyseur courant en WDS (d(200) = 2,013 Å)."
+    },
+    {
+     "terme": "Si(Li)",
+     "def": "diode silicium dopée au lithium : détecteur EDS classique."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Lire l'axe du spectre WDS comme une énergie croissante vers la droite : sur le spectre de gauche, la flèche indique que l'énergie augmente vers la **gauche** (axe en longueur d'onde)."
+   ],
+   "td": [
+    "edx-ex1"
+   ],
+   "liens": [
+    "Spectre EDS d'un acier inox (Cr, Fe, Ni) dans le [TD EDX](#/cours/ch05)."
+   ],
+   "exemple": {
+    "enonce": "Mn Kα = 5,899 keV et Cr Kβ = 5,947 keV. Peut-on les séparer en EDS (135 eV) ? en WDS (10 eV) ?",
+    "etapes": [
+     "Écart : 5947 − 5899 = 48 eV.",
+     "EDS : 48 eV < 135 eV : les deux pics se recouvrent.",
+     "WDS : 48 eV > 10 eV : séparés. Avec un cristal LiF (2d = 4,026 Å), les angles de Bragg θ diffèrent d'environ 0,3° (31,5° et 31,2°)."
+    ],
+    "resultat": "Séparables en WDS, pas en EDS : c'est ce que montre le slide.",
+    "source": "ajout IA (énergies tabulées ; calcul vérifié avec Python)"
+   }
+  },
+  "cdm:17": {
+   "titre": "Conclusion provisoire",
+   "explication": "Bien utiliser les techniques expérimentales demande :\n1. une bonne connaissance de la **structure des milieux analysés** (atome, cristal : [chapitre 1](#/cours/ch01)) ;\n2. une bonne connaissance des **interactions rayonnement-matière** ([chapitre 3](#/cours/ch03)) ;\n3. pour chaque technique, la connaissance de ses **performances, ses limites et ses domaines d'application** (chapitres 4 à 8).",
+   "definitions": [],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "[Accueil : plan et ordre conseillé](#/)."
+   ],
+   "ajout_ia": "C'est exactement l'ordre de révision conseillé sur la page d'accueil : 1 → 2 → 3 → techniques."
+  }
+ }
+}

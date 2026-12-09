@@ -1,0 +1,86 @@
+{
+ "essentiel": [
+  "Atome = noyau (Z protons + A − Z neutrons, environ 10 fm) + Z électrons (environ 1 Å).",
+  "Électrons rangés en couches K (n = 1), L (2), M (3)… ; au plus **2n²** électrons par couche.",
+  "4 nombres quantiques : n ; l (0 à n − 1 : s, p, d, f) ; $m_l$ (−l à +l) ; $m_s$ (±1/2). Avec le spin-orbite, les niveaux se notent K, L1, L2, L3, M1…M5.",
+  "Toute particule de quantité de mouvement p a une onde associée : $\\lambda = h/p = h/\\sqrt{2mE}$ (de Broglie).",
+  "Électron accéléré sous V : $\\lambda(\\text{nm}) \\approx 1{,}23/\\sqrt V$ ; au-delà d'environ 50 kV, il faut la correction relativiste."
+ ],
+ "definitions": [
+  {
+   "terme": "Z, A",
+   "def": "nombre de protons ; nombre de nucléons."
+  },
+  {
+   "terme": "n, l, $m_l$, $m_s$",
+   "def": "nombres quantiques principal, secondaire, magnétique, de spin."
+  },
+  {
+   "terme": "K, L1, L2, L3, M1…M5",
+   "def": "1s ; 2s ; 2p1/2 ; 2p3/2 ; 3s ; 3p1/2 ; 3p3/2 ; 3d3/2 ; 3d5/2."
+  },
+  {
+   "terme": "Énergie de liaison W",
+   "def": "énergie pour arracher un électron d'un niveau (table du Chap 2, slides 12-13)."
+  },
+  {
+   "terme": "Configuration du fer",
+   "def": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s²."
+  }
+ ],
+ "formules": [
+  {
+   "tex": "N_{max} = 2n^2 \\qquad j = l \\pm \\tfrac12 \\qquad N_{max}(j) = 2j+1",
+   "symboles": [
+    "n : couche ; l : sous-couche ; j : moment cinétique total"
+   ]
+  },
+  {
+   "tex": "\\lambda = \\frac{h}{mv} = \\frac{h}{\\sqrt{2mE}} \\qquad E = eV = \\tfrac12 mv^2",
+   "symboles": [
+    "λ (m) ; h = 6,62·10⁻³⁴ J·s ; m (kg) ; v (m/s) ; E (J) ; V (V)"
+   ]
+  },
+  {
+   "tex": "\\lambda(\\text{nm}) = \\frac{1{,}23}{\\sqrt V} \\quad;\\quad \\lambda(\\text{Å}) = \\frac{12{,}27}{\\sqrt{E(\\text{eV})}}",
+   "symboles": [
+    "électron non relativiste"
+   ]
+  },
+  {
+   "tex": "\\lambda = \\frac{h}{\\sqrt{2m_0E\\,(1+E/2m_0c^2)}} \\quad;\\quad \\lambda(\\text{nm}) = \\frac{1{,}23}{\\sqrt{V+10^{-6}V^2}}",
+   "symboles": [
+    "$m_0c^2$ = 511 keV ; correction relativiste"
+   ]
+  },
+  {
+   "tex": "E(\\text{eV}) = \\frac{12400}{\\lambda(\\text{Å})} = \\frac{1240}{\\lambda(\\text{nm})}",
+   "symboles": [
+    "photon uniquement"
+   ]
+  }
+ ],
+ "methode": [
+  "Identifier la particule (électron, ion ou photon) et l'énergie (régime relativiste ou non : v/c > 0,1, soit E ≳ 50 keV pour un électron).",
+  "Écrire E = eV, puis $v = \\sqrt{2E/m}$, puis $\\lambda = h/(mv)$.",
+  "Faire l'application numérique en unités SI, puis convertir (Å ou nm).",
+  "Si E ≳ 50 keV : multiplier λ par $(1 + E/2m_0c^2)^{-1/2}$ et commenter.",
+  "Pour une configuration : remplir 1s, 2s, 2p, 3s, 3p, 4s, 3d… et vérifier la somme = Z."
+ ],
+ "pieges": [
+  "Oublier de convertir l'énergie en joules (1 eV = 1,6·10⁻¹⁹ J).",
+  "Confondre nm et Å (facteur 10) ; utiliser 12400/λ(nm) au lieu de 1240/λ(nm).",
+  "Appliquer la formule classique à 1 MeV (on trouve v > c).",
+  "Écrire le fer en 3d⁸ (oubli de 4s²).",
+  "Confondre nombre d'orbitales (n²) et nombre d'états (2n²)."
+ ],
+ "a_apprendre": [
+  "Le tableau K, L, M du TD1 (orbitales et états).",
+  "La configuration du fer.",
+  "La correspondance des niveaux K = 1s, L1 = 2s, L2,3 = 2p, M1…M5.",
+  "λ = h/(mv) ; λ(nm) = 1,23/√V ; ordres de grandeur : 10 keV → 0,012 nm ; 100 keV → 0,0037 nm.",
+  "Le terme relativiste et quand l'utiliser.",
+  "Les constantes h, e, $m_e$, $m_ec^2$ = 511 keV."
+ ],
+ "sources": "Chap 2, slides 4-13 et 17-19 ; MEB, slides 4-5 ; TD1."
+}

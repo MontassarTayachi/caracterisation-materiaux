@@ -1,0 +1,75 @@
+{
+ "essentiel": [
+  "L'EPMA analyse les **éléments** grâce aux **photons X caractéristiques** émis sous le faisceau d'électrons (volume ≈ 1 µm³).",
+  "Raies : Kα1 = $W_K - W_{L3}$, Kα2 = $W_K - W_{L2}$, Kβ1 = $W_K - W_{M3}$ ; il faut $E_0 > W$ du niveau.",
+  "**Moseley** : $\\sqrt E = A(Z-B)$ ; Kα ≈ 10,2 (Z − 1)² eV.",
+  "**EDX** : diode Si(Li) (paires électron-trou), rapide, tous les éléments à la fois, ΔE ≈ 130-150 eV, limite 0,1-0,5 %.",
+  "**WDX** : cristal + loi de Bragg $n\\lambda = 2d\\sin\\theta$, ΔE ≈ 5-10 eV, limite < 0,01 %, lent (un élément à la fois)."
+ ],
+ "definitions": [
+  {
+   "terme": "Fond continu (Bremsstrahlung)",
+   "def": "rayonnement de freinage, de 0 à E₀."
+  },
+  {
+   "terme": "FWHM",
+   "def": "largeur à mi-hauteur : mesure la résolution."
+  },
+  {
+   "terme": "Process time",
+   "def": "long = résolution (quantitatif) ; court = vitesse (cartographie)."
+  },
+  {
+   "terme": "Cartographie X",
+   "def": "carte de répartition d'un élément."
+  }
+ ],
+ "formules": [
+  {
+   "tex": "E_{K\\alpha_1} = W_K - W_{L3}",
+   "symboles": [
+    "énergies de liaison (eV)"
+   ]
+  },
+  {
+   "tex": "\\sqrt{E} = A(Z-B)",
+   "symboles": [
+    "loi de Moseley"
+   ]
+  },
+  {
+   "tex": "n\\lambda = 2d\\sin\\theta \\qquad \\lambda(\\text{Å}) = 12{,}398/E(\\text{keV})",
+   "symboles": [
+    "WDX"
+   ]
+  },
+  {
+   "tex": "\\frac{C_A}{C_B} \\approx \\frac{I_A}{I_B}",
+   "symboles": [
+    "estimation grossière (sans corrections ZAF)"
+   ]
+  }
+ ],
+ "methode": [
+  "Identifier un spectre : 1) ignorer le pic zéro ; 2) partir du plus grand pic, chercher l'élément (table ou Moseley) ; 3) confirmer par son Kβ (≈ +10 %, ≈ 10 fois plus petit) ou ses raies L ; 4) passer aux pics restants.",
+  "Mesurer ΔE : largeur à mi-hauteur de pics non saturés.",
+  "Quantifier grossièrement : rapport d'intensités de raies comparables (Kα/Kα ou Kβ/Kβ), en évitant les pics saturés."
+ ],
+ "pieges": [
+  "Croire que l'EDX est une technique de surface.",
+  "Utiliser un pic saturé pour quantifier.",
+  "Confondre Kα et Kβ (Kβ est plus énergétique).",
+  "Oublier que l'EDX sépare mal les raies à < 130 eV l'une de l'autre (Mn Kα / Cr Kβ).",
+  "Utiliser Bragg avec E au lieu de λ."
+ ],
+ "a_apprendre": [
+  "Schéma ionisation → photon X / Auger.",
+  "Formules Kα1, Kα2, Kβ1.",
+  "Loi de Moseley.",
+  "Fond continu et raies caractéristiques.",
+  "Détecteur EDX (fenêtre, Si(Li), FET) et process time.",
+  "Principe du WDX (Bragg) et le tableau EDX/WDX.",
+  "La correction du TD EDX et l'application du cuivre."
+ ],
+ "sources": "EDX-MC 2020-2021, slides 1-21 (numérotation du PDF décalée d'un cran à partir de la page 17) ; TD EPMA par EDS."
+}

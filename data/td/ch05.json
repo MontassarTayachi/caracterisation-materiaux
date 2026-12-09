@@ -1,0 +1,94 @@
+{
+ "exercices": [
+  {
+   "id": "edx-app",
+   "titre": "Cours EDX, application : identifier un élément",
+   "doc": "edx",
+   "pages": [
+    15
+   ],
+   "corrige_prof": false,
+   "enonce_texte": "Identifier l'élément représenté par ce spectre de photons X émis par désexcitation radiative suite à une interaction avec un faisceau d'électrons (spectre EDX). Pics : Lα 929 eV ; Kα 8041 eV ; Kβ 8905 eV.",
+   "slides_lies": [
+    "[EDX slide 15](#/cours/ch05/15)",
+    "[EDX slide 4 : raies K](#/cours/ch05/4)",
+    "[Chap 2 slide 12 : table des énergies](#/cours/ch01/9)"
+   ],
+   "questions": [
+    {
+     "num": "1",
+     "texte": "Identifier l'élément.",
+     "etapes": [
+      "Chercher dans la table l'élément dont $W_K - W_{L3}$ ≈ 8041 eV : le cuivre (8979 − 932 = 8047 eV).",
+      "Vérifier Kβ : $W_K - W_{M3}$ ≈ 8979 − 75 = 8904 eV ≈ 8905 ✓.",
+      "Vérifier Lα : ≈ $W_{L3} - W_{M5}$ ≈ 930 eV ≈ 929 ✓.",
+      "Moseley : 10,2 × (29 − 1)² ≈ 8000 eV ✓."
+     ],
+     "resultat": "Cuivre (Z = 29).",
+     "verif": "différences d'énergies refaites avec Python."
+    }
+   ]
+  },
+  {
+   "id": "edx-ex1",
+   "titre": "TD EDX : analyse d'un matériau composite en EPMA par EDS",
+   "doc": "td_edx",
+   "pages": [
+    2,
+    3
+   ],
+   "corrige_prof": false,
+   "enonce_texte": "La figure est le spectre en énergie des photons X émis entre 0,4 et 10 keV lors du bombardement d'un matériau composite à matrice métallique par des électrons de 25 keV. On y observe neuf pics caractéristiques notés de A à I. Le sommet du pic B est tronqué par saturation de la chaîne de mesure, et le pic à très basse énergie est dû au bruit électronique.\n1- Évaluer la résolution en énergie ΔE du détecteur et montrer qu'elle dépend peu de l'énergie E des photons.\n2- En admettant qu'il s'agit a priori des raies K, identifier les éléments correspondant aux pics principaux A, B, D et E.\n3- Évaluer approximativement le rapport des concentrations atomiques respectives de ces éléments dans la région analysée.",
+   "alertes": [
+    "Les positions des pics ont été **lues à l'œil** sur la figure (incertitude ≈ ±0,05 keV). Vérifiez sur votre exemplaire imprimé, en particulier le pic A : vers 8,26 keV (Ni Kβ, attribution retenue) ou vers 8,04 keV (Cu Kα) ?"
+   ],
+   "slides_lies": [
+    "[EDX slide 12 : résolution](#/cours/ch05/12)",
+    "[EDX slide 4 : raies K](#/cours/ch05/4)",
+    "[EDX slide 11 : Moseley](#/cours/ch05/11)",
+    "[EDX slide 21 : EDX/WDX](#/cours/ch05/21)"
+   ],
+   "questions": [
+    {
+     "num": "1",
+     "texte": "Évaluer la résolution en énergie ΔE et montrer qu'elle dépend peu de E.",
+     "etapes": [
+      "Lecture des pics (≈ ±0,05 keV) : I ≈ 0,85 ; H ≈ 1,49 ; G ≈ 1,74 ; F ≈ 3,7 ; E ≈ 5,41 ; D ≈ 5,95 ; C ≈ 6,4 ; B ≈ 7,4 (saturé) ; A ≈ 8,2 keV.",
+      "Mesurer la **largeur à mi-hauteur** de pics fins non saturés : I (0,85 keV), E (5,4 keV), A (8,2 keV). On trouve ≈ 0,15 keV (entre 0,1 et 0,2 keV) pour chacun.",
+      "Donc **ΔE ≈ 150 eV**, conforme au cours (100-150 eV).",
+      "E est multiplié par ≈ 10 entre I et A, alors que ΔE reste presque le même : **ΔE dépend peu de E**. La résolution relative ΔE/E passe de ≈ 18 % (0,85 keV) à ≈ 2 % (8,2 keV).",
+      "Ajout IA : en réalité ΔE croît lentement, environ comme √E (statistique du nombre de paires électron-trou + bruit électronique)."
+     ],
+     "resultat": "ΔE ≈ 150 eV, à peu près constant sur 0,8-8 keV.",
+     "verif": "rapports ΔE/E calculés avec Python."
+    },
+    {
+     "num": "2",
+     "texte": "Identifier les éléments des pics A, B, D et E (raies K).",
+     "etapes": [
+      "E ≈ 5,41 keV = **Cr Kα** (Cr : 5989 − 574 = 5415 eV).",
+      "D ≈ 5,95 keV = **Cr Kβ** ; le rapport de hauteurs D/E ≈ 0,13 est le rapport Kβ/Kα attendu : même élément.",
+      "B ≈ 7,47 keV = **Ni Kα** (Ni : 8333 − 855 = 7478 eV).",
+      "A ≈ 8,26 keV = **Ni Kβ**.",
+      "Moseley confirme : Cr (Z = 24) ≈ 10,2 × 23² = 5,40 keV ; Ni (Z = 28) ≈ 10,2 × 27² = 7,44 keV.",
+      "Conclusion : matrice **alliage Ni-Cr**. Petits pics (hors question, proposition) : I = Ni Lα (0,85), H = Al Kα (1,49), G = Si Kα (1,74), C = Fe Kα (6,40), F ≈ Ca Kα (3,69, incertain). Al et Si viennent probablement du **renfort** du composite (hypothèse)."
+     ],
+     "resultat": "A = Ni Kβ ; B = Ni Kα ; D = Cr Kβ ; E = Cr Kα.",
+     "verif": "énergies calculées avec la table des énergies de liaison (Python)."
+    },
+    {
+     "num": "3",
+     "texte": "Évaluer le rapport des concentrations atomiques.",
+     "etapes": [
+      "B (Ni Kα) est saturé : on ne peut pas l'utiliser.",
+      "On compare les **Kβ**, non saturés : A (Ni Kβ) est environ **2 fois** plus haut que D (Cr Kβ).",
+      "En première approximation (mêmes sections efficaces, rendements de fluorescence et absorption négligés) : $C_{Ni}/C_{Cr} \\approx I_A/I_D \\approx 2$.",
+      "Vérification : I(Ni Kα) estimée = $I_A/0{,}13$ ≈ 2,2 × $I_E$ : même ordre de grandeur.",
+      "Soit environ **Ni 2/3 (67 %), Cr 1/3 (33 %)** en atomes. C'est un ordre de grandeur : une vraie analyse quantitative demande des **témoins** et des **corrections ZAF** (numéro atomique, absorption, fluorescence ; ajout IA)."
+     ],
+     "resultat": "Ni/Cr ≈ 2 (≈ 67 % Ni, 33 % Cr atomique), estimation grossière."
+    }
+   ]
+  }
+ ]
+}

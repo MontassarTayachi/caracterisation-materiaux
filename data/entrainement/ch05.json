@@ -1,0 +1,156 @@
+{
+ "quiz": [
+  {
+   "q": "Énergie de la raie Kα1 :",
+   "choix": [
+    "$W_K - W_{L2}$",
+    "$W_K - W_{L3}$",
+    "$W_K - W_{M3}$",
+    "$W_{L3} - W_{M5}$"
+   ],
+   "bonne": 1,
+   "explication": "Slide 4."
+  },
+  {
+   "q": "Selon Moseley, quelle grandeur varie linéairement avec Z ?",
+   "choix": [
+    "E",
+    "√E",
+    "E²",
+    "1/E"
+   ],
+   "bonne": 1,
+   "explication": "Slide 11 : $E^{1/2} = A(Z-B)$."
+  },
+  {
+   "q": "Résolution typique d'un détecteur EDX :",
+   "choix": [
+    "≈ 1 eV",
+    "≈ 10 eV",
+    "≈ 100-150 eV",
+    "≈ 1 keV"
+   ],
+   "bonne": 2,
+   "explication": "Slide 12."
+  },
+  {
+   "q": "Pour une cartographie rapide, on choisit un process time :",
+   "choix": [
+    "long",
+    "court",
+    "nul",
+    "indifférent"
+   ],
+   "bonne": 1,
+   "explication": "Slide 14."
+  },
+  {
+   "q": "Un spectre montre Kα = 8,04 keV, Kβ = 8,90 keV, Lα = 0,93 keV. Élément ?",
+   "choix": [
+    "Fe",
+    "Ni",
+    "Cu",
+    "Zn"
+   ],
+   "bonne": 2,
+   "explication": "Slide 15 : cuivre."
+  },
+  {
+   "q": "Le WDX trie les photons grâce à :",
+   "choix": [
+    "une diode Si(Li)",
+    "un cristal et la loi de Bragg",
+    "un champ magnétique",
+    "un scintillateur"
+   ],
+   "bonne": 1,
+   "explication": "Slide 19."
+  },
+  {
+   "q": "Limite de détection typique du WDX :",
+   "choix": [
+    "< 0,01 %",
+    "0,1-0,5 %",
+    "1 %",
+    "10 %"
+   ],
+   "bonne": 0,
+   "explication": "Slide 21."
+  },
+  {
+   "q": "Quel avantage a l'EDX sur le WDX ?",
+   "choix": [
+    "meilleure résolution",
+    "détection parallèle de tous les éléments",
+    "meilleure limite de détection",
+    "quantification plus simple"
+   ],
+   "bonne": 1,
+   "explication": "Slide 21."
+  },
+  {
+   "q": "Dans le TD EDX, D/E ≈ 0,13 suggère que :",
+   "choix": [
+    "D et E sont deux éléments différents",
+    "D est le Kβ du même élément que E (Kα)",
+    "D est un pic de bruit",
+    "E est saturé"
+   ],
+   "bonne": 1,
+   "explication": "Rapport Kβ/Kα typique."
+  },
+  {
+   "q": "Le fond continu d'un spectre X s'étend :",
+   "choix": [
+    "de 0 à E₀",
+    "uniquement autour des pics",
+    "au-delà de E₀",
+    "de E₀ à 2E₀"
+   ],
+   "bonne": 0,
+   "explication": "Bremsstrahlung, slides 5 et 7."
+  }
+ ],
+ "cartes": [
+  {
+   "recto": "EDX et WDX : significations ?",
+   "verso": "Energy / Wavelength Dispersive X-ray (dispersion d'énergie / de longueur d'onde)."
+  },
+  {
+   "recto": "Kα1, Kα2, Kβ1 ?",
+   "verso": "$W_K - W_{L3}$ ; $W_K - W_{L2}$ ; $W_K - W_{M3}$."
+  },
+  {
+   "recto": "Loi de Moseley ?",
+   "verso": "$\\sqrt{E} = A(Z-B)$ ; Kα ≈ 10,2 (Z − 1)² eV."
+  },
+  {
+   "recto": "Composants du détecteur EDX ?",
+   "verso": "Collimateur, fenêtre (Be ou organique), diode Si(Li) ou Ge (paires e-trou), transistor à effet de champ."
+  },
+  {
+   "recto": "Process time long / court ?",
+   "verso": "Long : bonne résolution, quantitatif. Court : comptage rapide, mapping."
+  },
+  {
+   "recto": "Résolution EDX / WDX ?",
+   "verso": "≈ 130-150 eV / ≈ 5-10 eV."
+  },
+  {
+   "recto": "Limite de détection EDX / WDX ?",
+   "verso": "0,1-0,5 % / < 0,01 %."
+  },
+  {
+   "recto": "Principe du WDX ?",
+   "verso": "Cristal monochromateur, loi de Bragg nλ = 2d sin θ, compteur ; plusieurs cristaux pour couvrir les λ."
+  },
+  {
+   "recto": "TD EDX : A, B, D, E ?",
+   "verso": "A Ni Kβ ; B Ni Kα ; D Cr Kβ ; E Cr Kα ; Ni/Cr ≈ 2."
+  },
+  {
+   "recto": "Élément avec Kα 8041, Kβ 8905, Lα 929 eV ?",
+   "verso": "Cuivre."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "essentiel": [
+  "Le MEB balaie une **sonde d'électrons** (1 nm-1 µm, 1-30 kV) et forme l'image point par point avec les signaux émis.",
+  "**Grandissement** = taille de l'écran / taille de la zone balayée (10 à 200 000) ; **résolution** ≈ taille de sonde (jusqu'à 1-2 nm).",
+  "Sources : **W** (bon marché, faible brillance), **LaB₆**, **FEG** (brillance ×1000, meilleure résolution).",
+  "**ES** : < 50 eV, surface, **topographie** (inclinaison, arêtes, ombrage) ; détecteur Everhart-Thornley.",
+  "**ERD** : ≈ E₀, élastiques, **contraste de Z** (∝ Z²) + inclinaison ; détecteur à 4 quadrants (somme = Z, différence = relief)."
+ ],
+ "definitions": [
+  {
+   "terme": "Crossover",
+   "def": "plus petite section du faisceau à la sortie du canon."
+  },
+  {
+   "terme": "Wehnelt",
+   "def": "électrode qui focalise les électrons du filament."
+  },
+  {
+   "terme": "Distance de travail (WD)",
+   "def": "distance objectif-échantillon ; grande WD = plus de profondeur de champ, moins de résolution."
+  },
+  {
+   "terme": "Brillance",
+   "def": "courant par unité de surface et d'angle solide ; W 10⁵, LaB₆ 10⁶, FEG 10⁸."
+  },
+  {
+   "terme": "Poire d'interaction",
+   "def": "volume où les électrons perdent leur énergie (fraction de µm à quelques µm), dépend de Z et de V."
+  }
+ ],
+ "formules": [
+  {
+   "tex": "\\lambda = \\frac{h}{mv} \\qquad v = \\sqrt{2E/m}",
+   "symboles": [
+    "10 keV : 0,123 Å ; 100 keV : 0,039 Å (non relativiste)"
+   ]
+  },
+  {
+   "tex": "G = L_{\\text{écran}}/L_{\\text{balayée}}",
+   "symboles": [
+    "×200 000 : 1 cm écran = 50 nm"
+   ]
+  },
+  {
+   "tex": "\\delta \\approx \\delta_0/\\cos\\theta",
+   "symboles": [
+    "rendement ES selon l'inclinaison (ajout IA)"
+   ]
+  }
+ ],
+ "methode": [
+  "Commenter une image MEB : 1) identifier le mode (ES ou ERD) ; 2) dire d'où vient le contraste (relief : inclinaison, arêtes, ombrage ; ou Z) ; 3) décrire ce qu'on voit (grains, phases, défauts) avec l'échelle ; 4) proposer un complément (EDX).",
+  "Régler le MEB : fort grandissement → haute tension, petit courant ; détails de surface → basse tension ; grand relief → grande WD."
+ ],
+ "pieges": [
+  "Grandissement ≠ résolution.",
+  "ES = relief, ERD = Z (pas l'inverse).",
+  "La poire est plus **petite** quand Z est **grand** (le slide 33 dit l'inverse : à vérifier).",
+  "Zone sombre en ES = peut-être seulement à l'ombre.",
+  "Isolants : effet de charge, métalliser."
+ ],
+ "a_apprendre": [
+  "Schéma de la colonne : canon, condenseurs, diaphragme, bobines de balayage, objectif, détecteurs.",
+  "Le tableau des filaments (slide 18).",
+  "Effets de la tension, du courant et de la WD (slides 25-28).",
+  "Tableau ES / ERD (slide 45) et les détecteurs (ET, semi-conducteur 4 quadrants).",
+  "Les 4 effets de contraste ES (slide 48).",
+  "Commenter les 6 images du TD MEB."
+ ],
+ "sources": "Présentation-MEB (M. Chérif), slides 1-48 ; TD MEB."
+}

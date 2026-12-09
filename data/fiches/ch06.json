@@ -1,0 +1,67 @@
+{
+ "essentiel": [
+  "L'**électron Auger** est éjecté quand l'énergie d'une transition (lacune X comblée par Y) est donnée à un électron Y' : $E = E_X - E_Y - E^*_{Y'}$.",
+  "L'énergie Auger ne dépend **pas** du faisceau : elle identifie l'élément ; l'Auger domine pour les **éléments légers** (a + ω = 1).",
+  "Familles : **KLL** (légers), **LMM** (Z moyens, ex. Fe, Cr, Ni), **MNN** (lourds).",
+  "Technique de **surface** : 95 % du signal vient de **3λ** (quelques nm) ; ultravide obligatoire.",
+  "Spectre **dérivé** dN(E)/dE : on lit le **minimum** ; quantification par hauteur pic à pic ou aire, avec témoins ou facteurs de sensibilité."
+ ],
+ "definitions": [
+  {
+   "terme": "KL1L2",
+   "def": "lacune en K, comblée par L1, électron Auger éjecté de L2."
+  },
+  {
+   "terme": "Libre parcours moyen λ",
+   "def": "distance moyenne sans perte d'énergie (≈ 0,5-2 nm)."
+  },
+  {
+   "terme": "CMA / HSA",
+   "def": "analyseurs en énergie (miroirs cylindriques / hémisphérique)."
+  },
+  {
+   "terme": "SAM",
+   "def": "microscopie Auger à balayage : cartes chimiques de surface."
+  }
+ ],
+ "formules": [
+  {
+   "tex": "E_{XYY'} = E_X - E_Y - E^*_{Y'}",
+   "symboles": [
+    "énergies de liaison (eV) ; * : atome déjà ionisé"
+   ]
+  },
+  {
+   "tex": "I_{out} = I_0 e^{-d/\\lambda} \\qquad 1 - e^{-3} = 95\\,\\%",
+   "symboles": [
+    "profondeur d'analyse ≈ 3λ"
+   ]
+  },
+  {
+   "tex": "\\frac{N_x^u}{N_x^s} = \\frac{I_x^u\\,\\lambda^s(1+R_B^s)}{I_x^s\\,\\lambda^u(1+R_B^u)}",
+   "symboles": [
+    "quantification par témoin"
+   ]
+  }
+ ],
+ "methode": [
+  "Identifier : lire les minima du spectre dérivé ; choisir la famille (KLL, LMM, MNN) selon la zone d'énergie ; calculer $E_X - E_Y - E_{Y'}$ avec la table ou utiliser l'abaque ; confirmer avec tous les pics de l'élément.",
+  "Les valeurs mesurées sont 0-20 eV plus basses que le calcul simple (relaxation, travail de sortie)."
+ ],
+ "pieges": [
+  "Croire que l'énergie Auger dépend de E₀.",
+  "Lire le maximum au lieu du minimum du spectre dérivé.",
+  "Oublier que l'analyse ne concerne que quelques nm (contamination C, O).",
+  "Slide 6 : le terme retranché pour Si KL1L2 est $E_{L2}$ (≈ 100 eV), et L1 → K est interdit pour l'émission X (à vérifier)."
+ ],
+ "a_apprendre": [
+  "Les 4 étapes de l'effet Auger et la formule $E_X - E_Y - E^*_{Y'}$.",
+  "Nomenclature KL1L2.",
+  "Facteurs : section d'ionisation, rendement Auger, rétrodiffusion.",
+  "Spectre direct et dérivé.",
+  "La règle des 3λ (95 %).",
+  "Procédure d'identification et l'exemple Cr/Fe/Ni.",
+  "Avantages et inconvénients des témoins."
+ ],
+ "sources": "Spectromètrie Auger (AES), slides 1-17 ; TD de spectrométrie d'électrons Auger."
+}

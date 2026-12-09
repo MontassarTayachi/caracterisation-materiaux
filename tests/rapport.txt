@@ -1,0 +1,13 @@
+VÉRIFICATION DU SITE
+====================
+
+Résumé :
+  - 187/187 slides expliqués ; 18 slides portent une alerte (erreur ou passage à vérifier).
+  - 28 questions de TD et 13 questions d'examen blanc contrôlées ; 279 liens internes contrôlés.
+  - Aucun sujet d'examen du professeur : seul l'examen blanc (ajout IA) est proposé.
+
+CE QUI MANQUE (0) :
+  Rien : tout est présent.
+
+À VÉRIFIER (0) :
+  Rien.

@@ -1,0 +1,156 @@
+{
+ "quiz": [
+  {
+   "q": "Laquelle est une technique d'analyse de **surface** ?",
+   "choix": [
+    "EPMA",
+    "XRF",
+    "XPS",
+    "Analyse chimique globale"
+   ],
+   "bonne": 2,
+   "explication": "XPS : résolution en profondeur ≈ 1 nm (slide 14)."
+  },
+  {
+   "q": "Que vaut 1 ppm ?",
+   "choix": [
+    "10⁻³",
+    "10⁻⁶",
+    "10⁻⁹",
+    "10⁻¹²"
+   ],
+   "bonne": 1,
+   "explication": "ppm = 10⁻⁶ = 1 µg/g (slide 10)."
+  },
+  {
+   "q": "Quelle technique a la plus faible limite de détection (10⁻⁸) ?",
+   "choix": [
+    "AES",
+    "XPS",
+    "EPMA",
+    "SIMS"
+   ],
+   "bonne": 3,
+   "explication": "SIMS : 10⁻⁸ (slide 14)."
+  },
+  {
+   "q": "Résolution spectrale typique d'un détecteur EDS Si(Li) :",
+   "choix": [
+    "1 eV",
+    "10 eV",
+    "135 eV",
+    "500 eV"
+   ],
+   "bonne": 2,
+   "explication": "WDS 10 eV ; EDS 135 eV ; scintillateur 500 eV (slide 15)."
+  },
+  {
+   "q": "Le flux F est :",
+   "choix": [
+    "un nombre de coups total",
+    "une intensité par unité de surface",
+    "une énergie par seconde",
+    "un nombre de particules par volume"
+   ],
+   "bonne": 1,
+   "explication": "F = I/S en cps/cm² (slide 9)."
+  },
+  {
+   "q": "Un titre massique est :",
+   "choix": [
+    "une masse par volume (g/cm³)",
+    "un rapport de masses sans dimension",
+    "un nombre d'atomes par cm³",
+    "une masse molaire"
+   ],
+   "bonne": 1,
+   "explication": "Titre = rapport sans dimension (slide 10)."
+  },
+  {
+   "q": "Volume typique analysé en microanalyse X (EPMA) :",
+   "choix": [
+    "1 nm³",
+    "1 µm³",
+    "1 mm³",
+    "1 cm³"
+   ],
+   "bonne": 1,
+   "explication": "Fluorescence X ≈ cm³ ; microanalyse X ≈ µm³ ; STEM ≈ nm³ (slide 12)."
+  },
+  {
+   "q": "Pourquoi l'EDS ne sépare-t-il pas Mn Kα et Cr Kβ ?",
+   "choix": [
+    "Les raies n'existent pas",
+    "Leur écart (≈ 50 eV) est plus petit que sa résolution (≈ 135 eV)",
+    "Le Mn n'émet pas de rayons X",
+    "Le WDS est moins résolu"
+   ],
+   "bonne": 1,
+   "explication": "Slide 16 : seul le WDS (≈ 10 eV) les sépare."
+  },
+  {
+   "q": "Résolution angulaire de l'œil :",
+   "choix": [
+    "1 degré",
+    "1 minute d'arc",
+    "1 seconde d'arc",
+    "1 radian"
+   ],
+   "bonne": 1,
+   "explication": "1' → ≈ 0,1 mm à 25 cm (slide 11)."
+  },
+  {
+   "q": "Une monocouche correspond à environ :",
+   "choix": [
+    "10⁸ atomes/cm²",
+    "10¹⁵ atomes/cm²",
+    "10²³ atomes/cm²",
+    "10¹⁵ atomes/cm³"
+   ],
+   "bonne": 1,
+   "explication": "Slide 9 : 1 monocouche ≈ 10¹⁵ atomes/cm²."
+  }
+ ],
+ "cartes": [
+  {
+   "recto": "Classer XRF, EPMA, XPS, AES, SIMS en surface/volume",
+   "verso": "Surface : XPS, AES, SIMS (≈ 1 nm). Volume : XRF (1 mm), EPMA (1 µm)."
+  },
+  {
+   "recto": "Limites de détection XRF, EPMA, XPS, AES, EELS, SIMS",
+   "verso": "10⁻⁶ ; 10⁻⁴ ; 10⁻³ ; 10⁻² ; 10⁻⁴ ; 10⁻⁸."
+  },
+  {
+   "recto": "Résolution latérale de l'XPS ?",
+   "verso": "1 µm à 1 mm (médiocre) ; en profondeur 1 nm (excellente)."
+  },
+  {
+   "recto": "Intensité, flux, comptage ?",
+   "verso": "I = N/t (cps) ; F = I/S (cps/cm²) ; N = I·t."
+  },
+  {
+   "recto": "Concentration ou titre ?",
+   "verso": "Concentration : par volume (atomes/cm³, g/cm³). Titre : rapport sans dimension."
+  },
+  {
+   "recto": "ppm, ppb, ppt ?",
+   "verso": "10⁻⁶ (µg/g), 10⁻⁹ (ng/g), 10⁻¹² (pg/g)."
+  },
+  {
+   "recto": "Résolutions spectrales WDS, EDS, scintillateur ?",
+   "verso": "≈ 10 eV ; ≈ 135 eV ; ≈ 500 eV."
+  },
+  {
+   "recto": "Largeur naturelle d'une raie ?",
+   "verso": "ΔE ≈ ℏ/τ ; τ ≈ 10⁻¹⁵ s → ΔE < 1 eV."
+  },
+  {
+   "recto": "Volumes analysés : XRF, microanalyse X, STEM ?",
+   "verso": "cm³ ; µm³ ; nm³."
+  },
+  {
+   "recto": "Les 3 conditions d'une bonne utilisation des techniques ?",
+   "verso": "Connaître la structure des milieux, les interactions rayonnement-matière, et les performances/limites de chaque technique."
+  }
+ ]
+}

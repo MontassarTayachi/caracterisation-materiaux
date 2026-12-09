@@ -1,0 +1,72 @@
+{
+ "essentiel": [
+  "Caractériser = savoir **quoi** (composition), **comment c'est lié** (environnement chimique, cristallographie) et **à quoi ça ressemble** (topographie, microstructure).",
+  "Analyse **globale** (mm³-cm³) ou **localisée** : ponctuelle (µm³, nm³), en surface (1-10 nm), en profondeur (profils).",
+  "Les techniques physiques mesurent un **spectre** : la position d'un pic identifie, son intensité quantifie.",
+  "**Résolution spatiale** = volume d'où vient le signal (latérale et en profondeur) ; surface : XPS, AES, SIMS ; volume : XRF, EPMA.",
+  "**Résolution spectrale** : WDS ≈ 10 eV < EDS ≈ 135 eV < scintillateur ≈ 500 eV."
+ ],
+ "definitions": [
+  {
+   "terme": "Intensité, flux, comptage",
+   "def": "I (cps), F = I/S (cps/cm²), N = I·t (coups)."
+  },
+  {
+   "terme": "Concentration / titre",
+   "def": "par unité de volume (avec unité) / rapport sans dimension."
+  },
+  {
+   "terme": "ppm, ppb, ppt",
+   "def": "10⁻⁶, 10⁻⁹, 10⁻¹² (ppt = limite actuelle)."
+  },
+  {
+   "terme": "Monocouche",
+   "def": "≈ 10¹⁵ atomes/cm²."
+  },
+  {
+   "terme": "Résolution spectrale",
+   "def": "capacité à séparer deux raies d'énergies voisines."
+  }
+ ],
+ "formules": [
+  {
+   "tex": "I = N/t \\qquad F = I/S",
+   "symboles": [
+    "I en cps ; F en cps/cm² ; N en coups ; t en s ; S en cm²"
+   ]
+  },
+  {
+   "tex": "C_A = \\frac{m_A}{\\sum m_i} \\qquad C_A^{atm} = \\frac{n_A}{\\sum n_i}",
+   "symboles": [
+    "titres massique et atomique"
+   ]
+  },
+  {
+   "tex": "\\tau\\,\\Delta E \\approx \\hbar",
+   "symboles": [
+    "largeur naturelle d'une raie ; ℏ = 6,6·10⁻¹⁶ eV·s"
+   ]
+  }
+ ],
+ "methode": [
+  "Que cherche-t-on : éléments, liaisons, structure cristalline, image ?",
+  "Où : surface (nm), volume (µm), point précis, profil ?",
+  "Combien : majeur (> 1 %), mineur, trace (ppm) ?",
+  "Comparer au tableau du slide 14 et choisir (ex. oxyde de surface → XPS ; inclusion de 2 µm → MEB-EDX ; traces de dopant → SIMS ; phase → DRX)."
+ ],
+ "pieges": [
+  "Confondre concentration et titre ; massique et atomique.",
+  "Croire que l'XPS a une bonne résolution latérale.",
+  "Mélanger résolution spatiale (m) et spectrale (eV).",
+  "Oublier que l'EELS se fait sur lame mince.",
+  "Oublier que l'AFM/STM et la SIMS ne sont pas couverts par les supports du dossier."
+ ],
+ "a_apprendre": [
+  "L'arbre des méthodes d'analyse (slide 7).",
+  "Le tableau comparatif XRF, EPMA, XPS, AES, EELS, SIMS (slide 14) et le classement surface/volume.",
+  "I, F, N ; concentration et titre ; ppm, ppb, ppt.",
+  "La résolution de l'œil (1', ≈ 0,1 mm).",
+  "WDS 10 eV, EDS 135 eV, scintillateur 500 eV ; l'exemple Mn Kα / Cr Kβ."
+ ],
+ "sources": "Cours_CdM_partie1, slides 1-17 (scan) ; Chap 2, slide 17."
+}

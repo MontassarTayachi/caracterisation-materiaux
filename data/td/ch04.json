@@ -1,0 +1,116 @@
+{
+ "exercices": [
+  {
+   "id": "meb-ex1",
+   "titre": "TD MEB, question 1 : les modes d'imagerie",
+   "doc": "td_meb",
+   "pages": [
+    1
+   ],
+   "corrige_prof": false,
+   "enonce_texte": "1- Rappeler et commenter les différents modes d'imagerie au microscope électronique à balayage.",
+   "slides_lies": [
+    "[MEB slide 45 : modes d'imagerie](#/cours/ch04/45)",
+    "[MEB slide 46 : détecteur ET](#/cours/ch04/46)",
+    "[MEB slide 33 : poire](#/cours/ch04/33)",
+    "[Chap 2 slides 26-28](#/cours/ch03/13)"
+   ],
+   "questions": [
+    {
+     "num": "1",
+     "texte": "Rappeler et commenter les différents modes d'imagerie au MEB.",
+     "etapes": [
+      "**Électrons secondaires (ES)** : arrachés aux atomes de l'échantillon par chocs inélastiques ; énergie < 50 eV (le plus souvent quelques eV) ; ne sortent que des premiers nm → **contraste topographique** (inclinaison, arêtes, ombrage), résolution ≈ taille de sonde (quelques nm), signal intense ; peu sensibles à Z (∝ Z). Détecteur : Everhart-Thornley (grille positive).",
+      "**Électrons rétrodiffusés (ERD)** : électrons primaires renvoyés élastiquement (2θ > 90°) ; énergie ≈ E₀ ; viennent de 0,1-0,5 µm → **contraste de numéro atomique** (∝ Z² : phases lourdes claires) + contraste d'inclinaison ; résolution moins bonne ; signal plus faible. Détecteur : semi-conducteur à 4 quadrants (somme = Z, différence = relief).",
+      "Autres signaux exploitables (ajout IA) : **électrons diffractés** (EBSD : orientation des grains), **électrons absorbés** (courant d'échantillon), **rayons X** (cartographie EDX, chapitre 5), **cathodoluminescence**.",
+      "Choix : relief → ES ; composition → ERD (4 quadrants) puis confirmation par EDX."
+     ],
+     "resultat": "ES = topographie à haute résolution ; ERD = contraste chimique (Z) et d'inclinaison."
+    }
+   ]
+  },
+  {
+   "id": "meb-ex2",
+   "titre": "TD MEB, question 2 : commenter des images MEB",
+   "doc": "td_meb",
+   "pages": [
+    1,
+    2
+   ],
+   "corrige_prof": false,
+   "enonce_texte": "2- Commenter les images suivantes obtenues par microscopie électronique à balayage, en illustrant les différents types de contraste : globule métallique ; clivage de galène PbS ; grain de lin ; pores à la surface de fracture d'une rétinite (roche volcanique), images (a) et (b) ; 2 plaques (l'une de Cu et l'autre de Ti) soudées par explosion ; image d'une section plane de quartzite polycristalline obtenue par diffraction des électrons.",
+   "alertes": [
+    "L'énoncé ne précise pas le mode (ES ou ERD) des images (a) et (b) de la rétinite : l'attribution proposée est une interprétation."
+   ],
+   "slides_lies": [
+    "[MEB slide 48 : effets de contraste](#/cours/ch04/48)",
+    "[MEB slide 40 : contraste atomique](#/cours/ch04/40)",
+    "[MEB slides 43-44 : quadrants](#/cours/ch04/43)"
+   ],
+   "questions": [
+    {
+     "num": "a",
+     "texte": "Globule métallique (barre 20 µm).",
+     "etapes": [
+      "Mode probable : **ES** (contraste topographique).",
+      "Bord du globule très brillant : **effet de bord** (les ES s'échappent aussi par le côté) ; centre, face au faisceau, plus sombre : **effet d'inclinaison** (incidence normale = émission minimale).",
+      "Grande **profondeur de champ** : le globule et le fond rugueux sont nets en même temps."
+     ],
+     "resultat": "Contraste topographique (inclinaison + bord)."
+    },
+    {
+     "num": "b",
+     "texte": "Clivage de galène PbS (barre 10 µm).",
+     "etapes": [
+      "Mode probable : **ES**.",
+      "Composition uniforme (PbS partout) : le contraste vient seulement du relief.",
+      "Les faces de clivage (cubiques) ont des gris différents selon leur **inclinaison** et leur orientation vers le détecteur (**ombrage**) ; les arêtes des marches sont brillantes (**effet d'arête**)."
+     ],
+     "resultat": "Contraste topographique : inclinaison, arêtes, ombrage."
+    },
+    {
+     "num": "c",
+     "texte": "Grain de lin (barre 20 µm).",
+     "etapes": [
+      "Mode probable : **ES**.",
+      "Petites bosses régulières brillantes à leur sommet : **effet de pointe**.",
+      "Relief en 3D bien lisible grâce à la profondeur de champ."
+     ],
+     "resultat": "Contraste topographique (effet de pointe)."
+    },
+    {
+     "num": "d",
+     "texte": "Pores à la surface de fracture d'une rétinite, images (a) et (b).",
+     "etapes": [
+      "(a) : nombreux détails fins, bords de pores brillants → **ES** (topographie, haute résolution).",
+      "(b) : même zone plus « plate », pores très sombres, ombrage marqué → probablement **ERD** (ou détecteur ET en mode rétrodiffusé : ombres franches, moins de détails fins car signal venant de plus profond).",
+      "À vérifier avec le professeur : l'énoncé ne précise pas les modes."
+     ],
+     "resultat": "(a) ES ; (b) probablement ERD."
+    },
+    {
+     "num": "e",
+     "texte": "Deux plaques Cu et Ti soudées par explosion (barre 100 µm).",
+     "etapes": [
+      "Mode probable : **ERD** (contraste de Z).",
+      "Cu (Z = 29, η ≈ 0,30) apparaît **clair** ; Ti (Z = 22, η ≈ 0,25) **plus sombre** (η par la formule de Reuter, ajout IA, vérifié avec Python).",
+      "On voit l'**interface ondulée** et les tourbillons de mélange typiques du soudage par explosion."
+     ],
+     "resultat": "Contraste chimique : Cu clair, Ti sombre.",
+     "verif": "η(Cu) > η(Ti) calculé avec Python."
+    },
+    {
+     "num": "f",
+     "texte": "Section plane de quartzite polycristalline (diffraction des électrons).",
+     "etapes": [
+      "Tout est du quartz (SiO₂, même Z) : pas de contraste chimique.",
+      "Contraste d'**orientation cristalline** (diffraction/canalisation des électrons, EBSD) : chaque grain a son propre niveau de gris selon son orientation.",
+      "On mesure ainsi la **taille et la forme des grains** (microstructure).",
+      "Cette notion n'est pas détaillée dans les slides fournis (ajout IA)."
+     ],
+     "resultat": "Contraste d'orientation cristalline (grains)."
+    }
+   ]
+  }
+ ]
+}

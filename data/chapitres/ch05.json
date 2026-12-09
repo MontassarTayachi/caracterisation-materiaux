@@ -1,0 +1,520 @@
+{
+ "chapitre": "ch05",
+ "slides": {
+  "edx:1": {
+   "titre": "Page de titre : Microanalyse à la Sonde Électronique (EPMA)",
+   "explication": "Cours de **microanalyse X par sonde électronique** (EPMA), M. Chérif, LSPM, Université Paris 13. On utilise les **rayons X** émis par l'échantillon sous le faisceau d'électrons (MEB ou microsonde) pour savoir **quels éléments** il contient et **en quelle quantité**.",
+   "definitions": [
+    {
+     "terme": "EPMA",
+     "def": "Electron Probe Micro-Analysis : microanalyse par sonde électronique."
+    }
+   ],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "Origine des rayons X : [chapitre 3, slide 24](#/cours/ch03/11)."
+   ]
+  },
+  "edx:2": {
+   "titre": "EPMA : deux techniques, EDX et WDX",
+   "explication": "L'EPMA est une **analyse chimique élémentaire** qui utilise les **rayons X caractéristiques** issus de la **désexcitation radiative** des atomes après l'interaction électrons-matériau. Deux façons de mesurer ces X :\n- **EDX** (*Energy Dispersive X-ray*) : microanalyse en **dispersion d'énergie** (un détecteur mesure directement l'énergie de chaque photon) ;\n- **WDX** (*Wavelength Dispersive X-ray*) : microanalyse en **dispersion de longueur d'onde** (un cristal trie les photons selon λ, loi de Bragg).\nL'image rappelle la poire d'interaction : les X caractéristiques viennent d'environ 1 µm.",
+   "definitions": [
+    {
+     "terme": "Désexcitation radiative",
+     "def": "retour à l'état stable avec émission d'un photon X."
+    },
+    {
+     "terme": "EDS / EDX",
+     "def": "les deux sigles désignent la même technique."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Croire que l'EDX est une technique de surface."
+   ],
+   "td": [],
+   "liens": [
+    "Tableau des résolutions : [chapitre 2, slide 14](#/cours/ch02/14)."
+   ],
+   "exemple": {
+    "enonce": "Pourquoi l'EPMA analyse-t-elle un volume d'environ 1 µm³ et non la seule surface ?",
+    "etapes": [
+     "Les X caractéristiques sont produits dans presque toute la poire (≈ 1 µm).",
+     "Les photons X traversent la matière et sortent de cette profondeur."
+    ],
+    "resultat": "Le signal vient de toute la poire : analyse de volume (≈ 1 µm³).",
+    "source": "ajout IA (lien chapitre 2)"
+   }
+  },
+  "edx:3": {
+   "titre": "Les émissions caractéristiques : électrons Auger et rayons X",
+   "explication": "Rappel : un électron incident ($E_0$) ionise la couche K (il cède ΔE > $E_K$). Le trou est comblé et l'atome se désexcite :\n- par **transition radiative** (probabilité **$\\omega_j$**) → **photon X** d'énergie $E_K - E_{L3}$ par exemple ;\n- par **transition Auger** (probabilité **$a_j$**) → **électron Auger** d'énergie $E_K - E_{L1} - E_{L2}$ par exemple.\nL'EPMA exploite la **première voie** (photons X) ; la spectrométrie Auger exploite la seconde.",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "\\omega_j + a_j = 1",
+     "symboles": [
+      "$\\omega_j$ : rendement de fluorescence du niveau j",
+      "$a_j$ : rendement Auger"
+     ]
+    }
+   ],
+   "pieges": [
+    "Oublier que l'Auger domine pour les éléments légers."
+   ],
+   "td": [
+    "aes-ex1"
+   ],
+   "liens": [
+    "[Chapitre 3, slide 24](#/cours/ch03/11) ; Auger : [chapitre 6](#/cours/ch06)."
+   ],
+   "exemple": {
+    "enonce": "Pour le carbone, $\\omega_K$ ≈ 0,003 ; pour le cuivre, $\\omega_K$ ≈ 0,44 (valeurs tabulées, ajout IA). Pourquoi l'EDX détecte-t-il mal le carbone ?",
+    "etapes": [
+     "Carbone : sur 1000 ionisations K, seulement ≈ 3 donnent un photon X ; le reste donne des électrons Auger.",
+     "Cuivre : ≈ 440 sur 1000 donnent un photon X.",
+     "De plus, les X du carbone (0,28 keV) sont très absorbés (fenêtre du détecteur, échantillon)."
+    ],
+    "resultat": "Rendement de fluorescence très faible et forte absorption : le carbone est difficile à doser en EDX.",
+    "source": "ajout IA"
+   }
+  },
+  "edx:4": {
+   "titre": "Raies Kα1, Kα2, Kβ1 : énergies",
+   "explication": "Un électron incident d'énergie **$E_0 > W_K$** crée une **lacune** en K. La lacune est **comblée par réarrangement** des électrons :\n- **Kα1** : $E_1 = W_K - W_{L3}$ (électron venant de L3) ;\n- **Kα2** : $E_2 = W_K - W_{L2}$ (venant de L2) ;\n- **Kβ1** : $E_3 = W_K - W_{M3}$ (venant de M3).\nOn place dans le microscope un **détecteur de photons X** qui mesure **leur énergie et leur nombre pour chaque énergie** : c'est le spectre.",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "E_{K\\alpha_1} = W_K - W_{L3} \\quad E_{K\\alpha_2} = W_K - W_{L2} \\quad E_{K\\beta_1} = W_K - W_{M3}",
+     "symboles": [
+      "W : énergies de liaison des niveaux (eV)",
+      "E : énergie du photon émis (eV)"
+     ]
+    }
+   ],
+   "pieges": [
+    "Oublier la condition $E_0 > W_K$ : sans elle, pas de raie K."
+   ],
+   "td": [
+    "edx-ex1"
+   ],
+   "liens": [
+    "[Chapitre 1, slide 12 (table)](#/cours/ch01/9)."
+   ],
+   "exemple": {
+    "enonce": "Calculer Cr Kα1 et Ni Kα1 avec les énergies de liaison (Cr : $W_K$ = 5989, $W_{L3}$ = 574 eV ; Ni : 8333 et 855 eV).",
+    "etapes": [
+     "Cr : 5989 − 574 = 5415 eV.",
+     "Ni : 8333 − 855 = 7478 eV."
+    ],
+    "resultat": "Cr Kα ≈ 5,41 keV ; Ni Kα ≈ 7,48 keV (pics E et B du TD).",
+    "source": "ajout IA (préparation du TD EDX ; vérifié avec Python)"
+   }
+  },
+  "edx:5": {
+   "titre": "Spectre X : raies caractéristiques et fond continu",
+   "explication": "Le spectre X contient deux composantes :\n- le **fond continu** (**rayonnement de freinage**), dû aux **interactions électron-noyau** ;\n- le **spectre caractéristique** (les pics), dû aux **interactions électron-électron** : **transfert d'un électron entre le niveau ionisé et un niveau supérieur donneur**.\n**Toutes les transitions ne sont pas autorisées** (diagramme des niveaux K, L, M, N avec les transitions α, β, γ…).",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Attribuer un pic au fond continu : le fond n'a pas de pics."
+   ],
+   "td": [],
+   "liens": [
+    "[Chapitre 3, slide 23](#/cours/ch03/10)."
+   ],
+   "exemple": {
+    "enonce": "Pourquoi le fond continu gêne-t-il la détection des éléments à faible teneur ?",
+    "etapes": [
+     "Un élément peu abondant donne un petit pic.",
+     "Ce pic se superpose au fond continu ; s'il est plus petit que les fluctuations du fond, on ne le voit pas."
+    ],
+    "resultat": "Le fond fixe la limite de détection (≈ 0,1 % en EDX).",
+    "source": "ajout IA"
+   }
+  },
+  "edx:6": {
+   "titre": "Notation de Siegbahn des raies d'émission X",
+   "explication": "Même tableau qu'au chapitre 3 : nom des raies K et L selon la transition (Kα1 = L3 → K, Kα2 = L2 → K, Kβ1 = M3 → K, Lα1 = M5 → L3, Lβ1 = M4 → L2…). Les transitions interdites sont en tirets.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [],
+   "td": [
+    "edx-ex1"
+   ],
+   "liens": [
+    "Explication détaillée : [chapitre 3, slide 25](#/cours/ch03/12)."
+   ]
+  },
+  "edx:7": {
+   "titre": "Rayons X du fond continu : Bremsstrahlung",
+   "explication": "Animation (« Contin~1.mov », non disponible ici) : un électron qui passe près d'un noyau est **freiné et dévié** ; l'énergie perdue part sous forme d'un **photon X d'énergie quelconque** (de 0 à $E_0$). C'est le **Bremsstrahlung** (« rayonnement de freinage » en allemand).",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "I(E) \\propto Z\\,\\frac{E_0 - E}{E}",
+     "symboles": [
+      "I : intensité du fond à l'énergie E",
+      "Z : numéro atomique",
+      "$E_0$ : énergie des électrons incidents",
+      "loi de Kramers, ajout IA"
+     ]
+    }
+   ],
+   "pieges": [
+    "Croire que le fond continu dépasse $E_0$."
+   ],
+   "td": [],
+   "liens": [
+    "[Slide 12](#/cours/ch05/12)."
+   ],
+   "ajout_ia": "L'intensité du fond continu augmente avec Z (loi de Kramers : I ∝ Z (E₀ − E)/E)."
+  },
+  "edx:8": {
+   "titre": "Rayons X caractéristiques : raies K",
+   "explication": "Animation (« K.mov », non disponible ici) : un électron de la couche **K** est éjecté, puis un électron de L (ou M) vient combler le trou : émission d'un photon **K** (Kα ou Kβ).",
+   "definitions": [],
+   "formules": [],
+   "pieges": [],
+   "td": [
+    "edx-ex1"
+   ],
+   "liens": [
+    "[Slide 4](#/cours/ch05/4)."
+   ]
+  },
+  "edx:9": {
+   "titre": "Rayons X caractéristiques : raies L",
+   "explication": "Animation (« L.mov », non disponible ici) : le trou est créé en couche **L** et comblé par un électron de M ou N : émission d'un photon **L** (Lα, Lβ…), moins énergétique que les raies K du même élément.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "[Slide 15](#/cours/ch05/15)."
+   ],
+   "exemple": {
+    "enonce": "Pour le cuivre, comparer Kα et Lα.",
+    "etapes": [
+     "Cu Kα ≈ 8,04 keV.",
+     "Cu Lα ≈ 0,93 keV (slide 15)."
+    ],
+    "resultat": "Lα est environ 9 fois moins énergétique que Kα.",
+    "source": "Cours EDX slide 15"
+   }
+  },
+  "edx:10": {
+   "titre": "Rayons X caractéristiques : raies M",
+   "explication": "Animation (« M.mov », non disponible ici) : trou en couche **M** comblé par un électron de N : raies **M**, de faible énergie, utiles pour les éléments **lourds** (Au, Pb, W…).",
+   "definitions": [],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "Énergies des éléments lourds : [chapitre 1, slide 13](#/cours/ch01/10)."
+   ],
+   "ajout_ia": "Exemple : au MEB à 20 kV, l'or (W_K = 80,7 keV) s'analyse par sa raie Mα (≈ 2,12 keV) ou Lα (≈ 9,71 keV)."
+  },
+  "edx:11": {
+   "titre": "Énergie des rayons X : loi de Moseley",
+   "explication": "**Loi de Moseley** : la racine de l'énergie d'une raie varie **linéairement avec Z** : $E^{1/2} = A\\,(Z - B)$, où A et B sont des constantes (une par série K, L, M).\nLe graphique (λ en fonction du numéro atomique) montre trois droites K, L, M : plus Z augmente, plus λ diminue (E augmente).\nRappel : $E = hc/\\lambda$.",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "\\sqrt{E} = A\\,(Z - B) \\qquad E = \\frac{hc}{\\lambda}",
+     "symboles": [
+      "E : énergie de la raie (eV)",
+      "Z : numéro atomique",
+      "A, B : constantes de la série",
+      "λ : longueur d'onde"
+     ]
+    }
+   ],
+   "pieges": [
+    "Écrire E proportionnel à Z (c'est √E qui est linéaire en Z)."
+   ],
+   "td": [
+    "edx-ex1"
+   ],
+   "liens": [
+    "Schéma de Moseley dans les fiches de révision."
+   ],
+   "exemple": {
+    "enonce": "Avec $E_{K\\alpha} \\approx 10{,}2\\,(Z-1)^2$ eV, estimer Fe Kα (Z = 26) et Cr Kα (Z = 24).",
+    "etapes": [
+     "Fe : 10,2 × 25² = 10,2 × 625 = 6375 eV (tabulé : 6404 eV).",
+     "Cr : 10,2 × 23² = 10,2 × 529 = 5396 eV (tabulé : 5415 eV)."
+    ],
+    "resultat": "≈ 6,38 keV et 5,40 keV : écart < 0,5 %.",
+    "source": "ajout IA (vérifié avec Python)"
+   },
+   "ajout_ia": "Pour les raies Kα : A ≈ 3,19 eV^1/2 et B ≈ 1, soit $E_{K\\alpha} \\approx 10{,}2\\,(Z-1)^2$ eV. La loi de Moseley a permis de classer les éléments par Z (1913)."
+  },
+  "edx:12": {
+   "titre": "Spectre en énergie : lecture d'un spectre EDX",
+   "explication": "Un **spectre RX typique en énergie** (spectre dispersif) montre :\n- un **pic zéro** (bruit électronique, sans signification) ;\n- des **raies L** à basse énergie ;\n- des **raies K** (Kα, Kβ) ;\n- le **Bremsstrahlung** (fond continu).\n**Résolution en énergie** = **largeur à mi-hauteur (FWHM)** d'une raie : **ΔE ≈ 100 à 150 eV**.",
+   "definitions": [
+    {
+     "terme": "FWHM",
+     "def": "Full Width at Half Maximum : largeur d'un pic à la moitié de sa hauteur."
+    },
+    {
+     "terme": "Pic zéro",
+     "def": "pic de bruit à 0 keV, à ignorer."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Mesurer la largeur à la base du pic au lieu de la mi-hauteur.",
+    "Utiliser le pic saturé B (sommet tronqué)."
+   ],
+   "td": [
+    "edx-ex1"
+   ],
+   "liens": [
+    "Résolutions EDS/WDS : [chapitre 2, slide 15](#/cours/ch02/15)."
+   ],
+   "exemple": {
+    "enonce": "TD EDX, question 1 : comment évaluer ΔE sur le spectre ?",
+    "etapes": [
+     "Choisir des pics fins non saturés (I, E, A).",
+     "Mesurer la hauteur maximale, tracer la mi-hauteur, mesurer la largeur à cet endroit.",
+     "On trouve ≈ 0,15 keV pour tous ces pics."
+    ],
+    "resultat": "ΔE ≈ 150 eV, presque indépendant de E.",
+    "source": "TD EDX, question 1 (correction proposée par IA, à vérifier)"
+   }
+  },
+  "edx:13": {
+   "titre": "Le détecteur EDX",
+   "explication": "Le détecteur comprend : un **collimateur**, une **fenêtre** (en **béryllium** ou **organique**), une **diode Si(Li) ou Ge**, et un **transistor FE** (à effet de champ).\n- **La diode** est une **jonction p-n** : chaque photon X y crée des **paires électron-trou** ; leur nombre est proportionnel à l'énergie du photon.\n- **Le transistor FE** **convertit cette charge en tension**.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Oublier que la fenêtre de Be absorbe les X de faible énergie (éléments légers mal détectés)."
+   ],
+   "td": [],
+   "liens": [
+    "[Slide 14](#/cours/ch05/14)."
+   ],
+   "exemple": {
+    "enonce": "Combien de paires électron-trou crée un photon Fe Kα (6404 eV) dans le silicium (3,8 eV par paire) ?",
+    "etapes": [
+     "N = 6404 / 3,8 = 1685 paires."
+    ],
+    "resultat": "≈ 1700 paires ; la fluctuation de ce nombre élargit le pic (d'où ΔE ≈ 130-150 eV).",
+    "source": "ajout IA (vérifié avec Python)"
+   },
+   "alertes": [
+    "Le slide développe « FE Transistor » en « Field Emission Transistor ». Il s'agit d'un **FET (Field Effect Transistor)**, transistor à effet de champ."
+   ],
+   "ajout_ia": "Dans le silicium, il faut ≈ 3,8 eV pour créer une paire. Un photon Fe Kα (6404 eV) crée donc ≈ 1700 paires. La diode est refroidie (azote liquide ou effet Peltier) pour réduire le bruit. Les détecteurs modernes sont souvent des SDD (Silicon Drift Detector)."
+  },
+  "edx:14": {
+   "titre": "Processeur d'impulsions et temps de traitement",
+   "explication": "Le **processeur d'impulsions** **mesure l'énergie** de chaque photon X, **enlève le bruit** et **discrimine les événements individuels**.\nLe **process time** est le temps de comptage d'un événement :\n- **temps long** : **bonne résolution**, **faible vitesse de comptage** → pour l'**analyse quantitative** ;\n- **temps court** : **faible résolution**, **grande vitesse de comptage** → pour la **cartographie (mapping)**.",
+   "definitions": [
+    {
+     "terme": "Temps mort",
+     "def": "temps pendant lequel le détecteur traite un photon et ne peut pas en compter un autre (ajout IA)."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Inverser : temps court = cartographie rapide, pas analyse précise."
+   ],
+   "td": [],
+   "liens": [
+    "Cartographie : [slide 17](#/cours/ch05/17)."
+   ],
+   "exemple": {
+    "enonce": "On veut doser précisément 2 % de Mn dans un acier. Process time long ou court ?",
+    "etapes": [
+     "Il faut séparer au mieux les pics et bien mesurer leur aire.",
+     "Analyse quantitative → temps long."
+    ],
+    "resultat": "Process time long.",
+    "source": "ajout IA"
+   }
+  },
+  "edx:15": {
+   "titre": "Application : identifier l'élément d'un spectre EDX",
+   "explication": "Exercice du cours : identifier l'élément d'un spectre qui montre **Lα à 929 eV**, **Kα à 8041 eV** et **Kβ à 8905 eV**, plus le fond continu (et une coupure à basse énergie due à l'**absorption par la fenêtre**).",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Ne regarder qu'un seul pic : la cohérence Kα/Kβ/Lα confirme l'identification."
+   ],
+   "td": [
+    "edx-app",
+    "edx-ex1"
+   ],
+   "liens": [
+    "[Chapitre 1, slide 12 (table)](#/cours/ch01/9)."
+   ],
+   "exemple": {
+    "enonce": "Identifier l'élément.",
+    "etapes": [
+     "Kα = 8041 eV : dans la table, le cuivre a $W_K$ = 8979 eV et $W_{L3}$ = 932 eV, donc Kα ≈ 8979 − 932 = 8047 eV.",
+     "Kβ = 8905 eV ≈ $W_K - W_{M3}$ = 8979 − 75 = 8904 eV.",
+     "Lα = 929 eV ≈ $W_{L3} - W_{M5}$ ≈ 932 − 2 = 930 eV.",
+     "Moseley : 10,2 × (29 − 1)² = 7997 eV, cohérent."
+    ],
+    "resultat": "C'est le **cuivre** (Z = 29).",
+    "source": "Cours EDX slide 15 (réponse proposée par IA, à vérifier)"
+   }
+  },
+  "edx:16": {
+   "titre": "Exemple : alliage CoCr (Stellite) pour prothèse dentaire",
+   "explication": "**Stellite** : famille d'alliages de **cobalt**, **amagnétiques** et **résistants à la corrosion** (ici une prothèse dentaire).\nLe spectre EDS identifie **Co, Cr, Mo, W, Ga, Fe**. Le tableau compare les **concentrations massiques** du fabricant et les **moyennes EDS** :\nCo 59,0 / 62,5 ; Cr 25,5 / 25,3 ; Mo 5,5 / 4,2 ; W 5,0 / 4,4 ; Ga 3,2 / 2,7 ; Nb, Fe, B, Si < 1.\nL'EDS retrouve bien la composition, à quelques % près.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Oublier que B (bore) est très difficile à doser en EDX (élément très léger)."
+   ],
+   "td": [],
+   "liens": [
+    "Cartographie du même alliage : [slide 18](#/cours/ch05/18)."
+   ],
+   "exemple": {
+    "enonce": "Calculer l'écart relatif sur le cobalt et sur le molybdène.",
+    "etapes": [
+     "Co : (62,5 − 59,0)/59,0 = +5,9 %.",
+     "Mo : (4,2 − 5,5)/5,5 = −24 %."
+    ],
+    "resultat": "Bon accord pour les éléments majeurs, plus d'écart pour les mineurs (Δc/c plus grand).",
+    "source": "ajout IA (d'après le tableau du slide)"
+   }
+  },
+  "edx:17": {
+   "titre": "Imagerie par EDS : cartographie élémentaire d'une fonte",
+   "explication": "(Slide numéroté 18 dans le PDF : la numérotation saute de 16 à 18.)\nExemple : une **fonte** (alliage fer-carbone avec plus de 2 % de C ; fonte grise + un peu de Si). On balaie la zone et on compte, en chaque point, les X de chaque élément : **carte C**, **carte Si**, **carte Fe**, à côté de l'image MEB.\nLes **nodules de graphite** (taches noires en MEB) sont **riches en C** (rouge sur la carte C) et **pauvres en Fe** (noirs sur la carte Fe) ; Si est réparti dans la matrice.",
+   "definitions": [
+    {
+     "terme": "Cartographie X",
+     "def": "image de la répartition d'un élément, obtenue en balayant le faisceau et en comptant ses photons X en chaque point."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Interpréter une carte X comme une mesure quantitative précise : c'est surtout qualitatif."
+   ],
+   "td": [],
+   "liens": [
+    "Process time court pour le mapping : [slide 14](#/cours/ch05/14)."
+   ],
+   "exemple": {
+    "enonce": "Sur la carte Fe, les nodules sont noirs. Pourquoi ?",
+    "etapes": [
+     "Les nodules sont du graphite (carbone presque pur).",
+     "Ils ne contiennent pas de fer, donc aucun photon Fe Kα n'en sort."
+    ],
+    "resultat": "Absence de fer dans les nodules de graphite.",
+    "source": "ajout IA"
+   }
+  },
+  "edx:18": {
+   "titre": "Cartographie de l'alliage CoCr",
+   "explication": "(Slide numéroté 19 dans le PDF.) Cartes élémentaires de l'alliage CoCr : **Co, Cr, Mo, W, Ga, Fe**. D'après la légende (thèse d'A.-S. Vaillant-Corroy), les **espaces interdendritiques** sont **plus riches en W et Mo**, mais **plus pauvres en Co et Cr**.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "Contraste dendritique en électrons rétrodiffusés : [chapitre 3, slide 26](#/cours/ch03/13)."
+   ],
+   "exemple": {
+    "enonce": "Pourquoi W et Mo se concentrent-ils entre les dendrites ?",
+    "etapes": [
+     "Pendant la solidification, les dendrites se forment d'abord avec une composition proche de Co-Cr.",
+     "Les éléments lourds rejetés par le solide s'accumulent dans le liquide restant, qui se solidifie en dernier entre les dendrites (ségrégation)."
+    ],
+    "resultat": "Ségrégation de solidification.",
+    "source": "ajout IA"
+   }
+  },
+  "edx:19": {
+   "titre": "WDX : spectrométrie à dispersion de longueur d'onde",
+   "explication": "(Slide numéroté 20 dans le PDF.) Les RX émis par l'échantillon **frappent un cristal monochromateur** orienté de façon qu'un plan choisi soit parallèle à sa surface. Pour une distance réticulaire **d** et une longueur d'onde **λ** données, il existe un **angle θ** où les RX sont fortement diffractés (**loi de Bragg**) : $n\\lambda = 2d\\sin\\theta$.\nOn mesure l'**intensité des RX en fonction de l'angle** avec un **compteur**. Le cristal et le compteur tournent pour balayer les λ.",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "n\\,\\lambda = 2\\,d\\,\\sin\\theta",
+     "symboles": [
+      "λ : longueur d'onde du photon (Å)",
+      "d : distance réticulaire du cristal (Å)",
+      "θ : angle de Bragg",
+      "n : ordre"
+     ]
+    }
+   ],
+   "pieges": [
+    "Oublier de convertir l'énergie en longueur d'onde avant d'appliquer Bragg."
+   ],
+   "td": [],
+   "liens": [
+    "Loi de Bragg : [chapitre 3, slide 34](#/cours/ch03/21) ; DRX : [chapitre 8](#/cours/ch08)."
+   ],
+   "exemple": {
+    "enonce": "Cristal LiF (200), 2d = 4,027 Å. À quel angle θ détecte-t-on Fe Kα (6,404 keV) ?",
+    "etapes": [
+     "λ = 12,398/6,404 = 1,936 Å.",
+     "sin θ = λ/(2d) = 1,936/4,027 = 0,4808.",
+     "θ = 28,7°."
+    ],
+    "resultat": "θ ≈ 28,7°.",
+    "source": "ajout IA (vérifié avec Python)"
+   }
+  },
+  "edx:20": {
+   "titre": "WDX : domaine de longueurs d'onde et plusieurs cristaux",
+   "explication": "(Slide numéroté 21 dans le PDF.) **Pour une valeur de d donnée**, on ne mesure qu'un **intervalle limité de λ** (car sin θ ≤ 1 et les angles accessibles sont limités). **Pour élargir cet intervalle, on utilise plusieurs cristaux** de d différents.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Croire qu'un seul cristal couvre tous les éléments."
+   ],
+   "td": [],
+   "liens": [
+    "[Slide 21](#/cours/ch05/21)."
+   ],
+   "exemple": {
+    "enonce": "Peut-on mesurer O Kα (0,525 keV, λ = 23,6 Å) avec un cristal LiF (2d = 4,03 Å) ?",
+    "etapes": [
+     "Il faudrait sin θ = λ/(2d) = 23,6/4,03 = 5,9 > 1.",
+     "Impossible."
+    ],
+    "resultat": "Non : il faut un cristal de grand d (multicouche, TAP…).",
+    "source": "ajout IA"
+   },
+   "ajout_ia": "Cristaux courants : LiF (2d ≈ 4,03 Å, éléments lourds), PET (2d ≈ 8,74 Å), TAP (2d ≈ 25,8 Å, éléments légers), multicouches pour B, C, N, O."
+  },
+  "edx:21": {
+   "titre": "Comparaison EDX-WDX (tableau à connaître)",
+   "explication": "(Slide numéroté 22 dans le PDF.)\n- **Efficacité de collecte** : WDX **faible** (angle solide ≈ 0,001 sr) ; EDX **élevée** (0,005-0,1 sr, détecteur proche de l'échantillon).\n- **Courant de faisceau** : WDX **élevé** (≥ 10⁻⁸ A) ; EDX **faible** (jusqu'à 10⁻¹⁰ A).\n- **Résolution** : WDX **bonne** (≈ **5-10 eV**) ; EDX **dépend de l'énergie**, typiquement **< 133 eV** à Mn Kα (5,9 keV).\n- **Limite de détection** : WDX **< 0,01 %** (quelques ppm possibles) ; EDX **0,1-0,5 %**.\n- **Vitesse** : WDX **lent** (un élément à la fois par cristal : détection **série**) ; EDX **rapide** (tous les éléments en même temps : détection **parallèle**).\n- **Analyse quantitative** : WDX **facile** (pic moins le fond) ; EDX **complexe** (déconvolution des pics, soustraction du fond).",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Dire que le WDX est plus rapide.",
+    "Oublier que le WDX demande un fort courant (dégâts possibles sur l'échantillon)."
+   ],
+   "td": [
+    "edx-ex1"
+   ],
+   "liens": [
+    "Exemple Mn Kα / Cr Kβ : [chapitre 2, slide 16](#/cours/ch02/16)."
+   ],
+   "exemple": {
+    "enonce": "Choisir EDX ou WDX : a) identifier rapidement les phases d'une inclusion inconnue ; b) doser 200 ppm de Nb dans un acier.",
+    "etapes": [
+     "a) On ne sait pas quels éléments chercher : il faut tout le spectre vite → **EDX**.",
+     "b) 200 ppm = 0,02 % < limite EDX (0,1 %) → **WDX** (limite < 0,01 %)."
+    ],
+    "resultat": "a) EDX ; b) WDX.",
+    "source": "ajout IA"
+   }
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "quiz": [
+  {
+   "q": "Combien d'électrons au maximum dans la couche M (n = 3) ?",
+   "choix": [
+    "8",
+    "9",
+    "18",
+    "32"
+   ],
+   "bonne": 2,
+   "explication": "2n² = 2 × 9 = 18 (Chap 2, slide 9). 9 est le nombre d'orbitales."
+  },
+  {
+   "q": "Pour l = 2, quelles sont les valeurs de $m_l$ ?",
+   "choix": [
+    "0, 1, 2",
+    "−2, −1, 0, +1, +2",
+    "−1/2, +1/2",
+    "1, 2, 3"
+   ],
+   "bonne": 1,
+   "explication": "$m_l$ va de −l à +l : 2l + 1 = 5 valeurs (slide 8)."
+  },
+  {
+   "q": "Configuration électronique du fer (Z = 26) :",
+   "choix": [
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s²",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4p⁶",
+    "1s² 2s² 2p⁸ 3s² 3p⁶ 3d⁶"
+   ],
+   "bonne": 1,
+   "explication": "Slide 9 : 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s² (2 + 8 + 14 + 2 = 26)."
+  },
+  {
+   "q": "Le niveau L3 correspond à :",
+   "choix": [
+    "2s1/2",
+    "2p1/2",
+    "2p3/2",
+    "3p3/2"
+   ],
+   "bonne": 2,
+   "explication": "L1 = 2s, L2 = 2p1/2, L3 = 2p3/2 (slide 10)."
+  },
+  {
+   "q": "Longueur d'onde d'un électron accéléré sous 10 kV (non relativiste) :",
+   "choix": [
+    "0,123 nm",
+    "0,0123 nm",
+    "1,23 nm",
+    "0,00123 nm"
+   ],
+   "bonne": 1,
+   "explication": "λ(nm) = 1,23/√10 000 = 1,23/100 = 0,0123 nm (slide 19)."
+  },
+  {
+   "q": "Quand doit-on utiliser la correction relativiste pour un électron ?",
+   "choix": [
+    "Toujours",
+    "Jamais en microscopie",
+    "Au-delà d'environ 50 keV (écart > quelques %)",
+    "Seulement pour les ions"
+   ],
+   "bonne": 2,
+   "explication": "Écart Δv/v : 1 % à 10 keV, 6 % à 50 keV, 12 % à 100 keV (slide 19)."
+  },
+  {
+   "q": "Le terme de correction relativiste de λ vaut :",
+   "choix": [
+    "$(1 + E/2m_0c^2)^{-1/2}$",
+    "$(1 - v/c)$",
+    "$1 + E/m_0c^2$",
+    "$\\sqrt{1 + v^2/c^2}$"
+   ],
+   "bonne": 0,
+   "explication": "λ = h/√(2m₀E) × (1 + E/2m₀c²)^(−1/2) (TD1, question 3)."
+  },
+  {
+   "q": "Énergie d'un photon de longueur d'onde 1 nm :",
+   "choix": [
+    "12 400 eV",
+    "1240 eV",
+    "124 eV",
+    "12,4 eV"
+   ],
+   "bonne": 1,
+   "explication": "E(eV) = 1240/λ(nm) = 1240 eV. Attention, le slide 18 écrit 12400/λ(nm), ce qui est valable pour λ en Å."
+  },
+  {
+   "q": "Taille d'un noyau comparée à celle d'un atome :",
+   "choix": [
+    "environ 10 fois plus petit",
+    "environ 100 fois plus petit",
+    "environ 10 000 fois plus petit",
+    "même taille"
+   ],
+   "bonne": 2,
+   "explication": "Noyau environ 10 fm = 10⁻¹⁴ m, atome environ 10⁻¹⁰ m : facteur 10⁴ (slide 6)."
+  },
+  {
+   "q": "À même énergie (10 keV), comparé à un électron, un ion Ar⁺ a une longueur d'onde :",
+   "choix": [
+    "plus grande",
+    "identique",
+    "environ 270 fois plus petite",
+    "environ 73 000 fois plus petite"
+   ],
+   "bonne": 2,
+   "explication": "λ = h/√(2mE) varie en 1/√m : √(73 000) ≈ 270 (TD1, question 4)."
+  }
+ ],
+ "cartes": [
+  {
+   "recto": "Nombre maximal d'électrons dans la couche n ?",
+   "verso": "$2n^2$ (K : 2 ; L : 8 ; M : 18)."
+  },
+  {
+   "recto": "Valeurs possibles de l pour n donné ?",
+   "verso": "0 à n − 1 (s, p, d, f)."
+  },
+  {
+   "recto": "Configuration du fer (Z = 26) ?",
+   "verso": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s²."
+  },
+  {
+   "recto": "Que désignent L1, L2, L3 ?",
+   "verso": "2s1/2, 2p1/2, 2p3/2."
+  },
+  {
+   "recto": "Relation de de Broglie ?",
+   "verso": "$\\lambda = h/(mv) = h/\\sqrt{2mE}$."
+  },
+  {
+   "recto": "λ d'un électron sous V volts (non relativiste) ?",
+   "verso": "$\\lambda(\\text{nm}) = 1{,}23/\\sqrt V$."
+  },
+  {
+   "recto": "λ relativiste (formule du slide 19) ?",
+   "verso": "$\\lambda(\\text{nm}) = 1{,}23/\\sqrt{V + 10^{-6}V^2}$."
+  },
+  {
+   "recto": "Énergie de masse de l'électron ?",
+   "verso": "$m_ec^2$ = 511 keV."
+  },
+  {
+   "recto": "Énergie d'un photon en fonction de λ ?",
+   "verso": "E(eV) = 12400/λ(Å) = 1240/λ(nm)."
+  },
+  {
+   "recto": "Raie Kα1 du fer à partir de la table du cours ?",
+   "verso": "$W_K - W_{L3}$ = 7114 − 710 = 6404 eV ≈ 6,40 keV."
+  }
+ ]
+}

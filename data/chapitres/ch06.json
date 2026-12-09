@@ -1,0 +1,479 @@
+{
+ "chapitre": "ch06",
+ "slides": {
+  "aes:1": {
+   "titre": "Page de titre : Spectrométrie des électrons Auger (AES)",
+   "explication": "Cours sur la **spectrométrie des électrons Auger** (*Auger Electron Spectroscopy*, AES), M. Chérif, Master 1 SGM & INST2. C'est une technique d'**analyse élémentaire de surface** (quelques nm).",
+   "definitions": [
+    {
+     "terme": "AES",
+     "def": "Auger Electron Spectroscopy : analyse de la surface par l'énergie des électrons Auger."
+    }
+   ],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "Origine des électrons Auger : [chapitre 3, slide 24](#/cours/ch03/11)."
+   ]
+  },
+  "aes:2": {
+   "titre": "L'effet Auger dans les atomes libres",
+   "explication": "Les 4 étapes :\n1. **Création d'une lacune** dans un niveau (K, L) par des électrons, des photons X ou des ions incidents.\n2. La lacune est **comblée** par un **second électron** venant d'un niveau d'énergie **supérieur**.\n3. L'énergie libérée sert soit à **émettre un photon X** (cas dominant pour **Z > 30**), soit à **éjecter un 3ᵉ électron** : l'**électron Auger**, par un processus **non radiatif**.\n4. Résultat final : un atome **doublement ionisé** et **2 électrons émis** (celui du niveau K et l'électron Auger).\nLe spectre N(E) en haut à gauche montre les petits pics Auger (agrandis ×10) entre les secondaires et le pic élastique ; la courbe dérivée dN(E)/dE les fait mieux ressortir.",
+   "definitions": [
+    {
+     "terme": "Processus non radiatif",
+     "def": "désexcitation sans émission de photon."
+    },
+    {
+     "terme": "Atome doublement ionisé",
+     "def": "atome qui a perdu deux électrons (le premier éjecté et l'électron Auger)."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Croire que l'énergie de l'électron Auger dépend de l'énergie du faisceau : non, elle ne dépend que des niveaux de l'atome.",
+    "Oublier que l'AES ne détecte ni H ni He (il faut au moins 3 électrons, ajout IA)."
+   ],
+   "td": [
+    "aes-ex1"
+   ],
+   "liens": [
+    "[Chapitre 3, slide 24](#/cours/ch03/11)."
+   ],
+   "exemple": {
+    "enonce": "Pourquoi l'AES convient-elle mieux aux éléments légers que l'EDX ?",
+    "etapes": [
+     "Pour Z faible, le rendement Auger a est proche de 1 et le rendement de fluorescence ω très petit.",
+     "Presque toutes les ionisations donnent un électron Auger."
+    ],
+    "resultat": "Beaucoup plus de signal Auger que de signal X pour les éléments légers.",
+    "source": "ajout IA"
+   }
+  },
+  "aes:3": {
+   "titre": "Nomenclature des transitions Auger",
+   "explication": "Une transition Auger se nomme avec **3 lettres** qui désignent les **3 niveaux impliqués** : par exemple **KL1L2** :\n- **K** : niveau où se trouve la lacune initiale ;\n- **L1** : niveau d'où vient l'électron qui comble la lacune ;\n- **L2** : niveau d'où est éjecté l'électron Auger.\nÉnergie cinétique : $E_c = E_K - E_{L1} - E^*_{L2}$. Les niveaux impliqués sont **généralement différents de ceux de l'atome neutre**, à cause des lacunes (d'où l'étoile).",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "E_c(XYZ) = E_X - E_Y - E^*_Z",
+     "symboles": [
+      "$E_c$ : énergie cinétique de l'électron Auger (eV)",
+      "$E_X$ : énergie de liaison du niveau de la lacune initiale",
+      "$E_Y$ : niveau de l'électron qui comble la lacune",
+      "$E^*_Z$ : niveau de l'électron éjecté, dans l'atome déjà ionisé (un peu plus lié)"
+     ]
+    }
+   ],
+   "pieges": [
+    "Confondre l'ordre des lettres.",
+    "Croire que l'énergie Auger est la même que celle d'un photon X : la formule a un terme de plus."
+   ],
+   "td": [
+    "aes-ex1"
+   ],
+   "liens": [
+    "Notation des niveaux : [chapitre 1, slide 10](#/cours/ch01/7)."
+   ],
+   "exemple": {
+    "enonce": "TD AES, question 1 : écrire l'énergie d'une transition XYY'.",
+    "etapes": [
+     "La lacune est en X, comblée par un électron de Y, l'électron Auger part de Y'.",
+     "$E_{XYY'} = E_X - E_Y - E^*_{Y'}$.",
+     "En pratique, on retranche aussi le travail de sortie φ du spectromètre (quelques eV) : les valeurs mesurées sont un peu plus basses."
+    ],
+    "resultat": "$E_{XYY'} = E_X - E_Y - E^*_{Y'}$ (− φ).",
+    "source": "TD AES, question 1 (correction proposée par IA, à vérifier)"
+   }
+  },
+  "aes:4": {
+   "titre": "Facteurs influençant les pics Auger : 1. la section efficace d'ionisation",
+   "explication": "Les courbes donnent la **sensibilité relative** de chaque élément (Z = 3 à 92) pour un faisceau de **3 keV** et de **10 keV**. On voit trois familles de transitions selon Z :\n- **KLL** pour les éléments légers (Z faible) ;\n- **LMM** pour les éléments moyens ;\n- **MNN** pour les éléments lourds.\nLa sensibilité dépend de la probabilité d'ioniser le niveau initial, qui dépend de l'énergie du faisceau.",
+   "definitions": [
+    {
+     "terme": "Section efficace d'ionisation",
+     "def": "probabilité qu'un électron incident ionise un niveau donné."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Chercher un pic KLL pour le fer : il serait vers 5,6 keV, avec une sensibilité très faible."
+   ],
+   "td": [
+    "aes-ex2"
+   ],
+   "liens": [
+    "[Slide 13 : abaque des énergies](#/cours/ch06/13)."
+   ],
+   "exemple": {
+    "enonce": "Quelle famille de transitions utiliser pour Fe (Z = 26) et pour Au (Z = 79) ?",
+    "etapes": [
+     "Fe : métal de transition, Z moyen → **LMM** (≈ 600-700 eV).",
+     "Au : lourd → **MNN** (≈ 2 keV)."
+    ],
+    "resultat": "Fe : LMM ; Au : MNN.",
+    "source": "ajout IA (lecture des courbes)"
+   },
+   "ajout_ia": "Règle pratique : l'ionisation est la plus efficace quand l'énergie incidente vaut environ 3 à 5 fois l'énergie de liaison du niveau. C'est pourquoi on utilise des faisceaux de 3 à 10 keV en AES."
+  },
+  "aes:5": {
+   "titre": "Facteurs influençant les pics Auger : 2. le rendement Auger ; 3. la rétrodiffusion",
+   "explication": "**2. Rendement Auger** : il y a **compétition entre le processus Auger et la fluorescence X**. La courbe montre que le rendement Auger KLL est proche de 1 pour Z faible et chute quand Z augmente, tandis que la fluorescence monte. La **probabilité d'avoir des électrons Auger augmente quand les différences d'énergie entre les niveaux impliqués diminuent** (d'où LMM puis MNN pour les éléments lourds).\n**3. Rétrodiffusion** : les électrons rétrodiffusés ont encore assez d'énergie pour ioniser des atomes près de la surface : ils **augmentent** le signal Auger (facteur $1 + R_B$, voir slide 17).",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "a + \\omega = 1",
+     "symboles": [
+      "a : rendement Auger",
+      "ω : rendement de fluorescence"
+     ]
+    }
+   ],
+   "pieges": [
+    "Oublier que pour les éléments lourds on utilise des transitions LMM ou MNN, où le rendement Auger reste élevé."
+   ],
+   "td": [],
+   "liens": [
+    "Formule quantitative : [slide 17](#/cours/ch06/17)."
+   ],
+   "exemple": {
+    "enonce": "Pour le niveau K, les courbes se croisent vers Z ≈ 32. Que se passe-t-il pour Z = 13 (Al) et Z = 50 (Sn) ?",
+    "etapes": [
+     "Al (Z = 13) : a_K ≈ 0,96 : surtout des électrons Auger.",
+     "Sn (Z = 50) : ω_K ≈ 0,85 : surtout des photons X (valeurs ajout IA)."
+    ],
+    "resultat": "Al : Auger dominant ; Sn : X dominant pour la couche K.",
+    "source": "ajout IA (lecture de la courbe)"
+   }
+  },
+  "aes:6": {
+   "titre": "Spectre d'électrons Auger : 1. spectre direct N(E)",
+   "explication": "Dans le **spectre direct** N(E), les **petits pics Auger** sont posés sur un **fond important** (électrons secondaires et diffusés) : ils sont **difficiles à traiter** et ne deviennent visibles qu'après un **grossissement ×10**.\n**Exemple du cours** : la transition **KL1L2 du silicium** est vers **1600 eV**. La différence entre les niveaux L1 et K vaut 1690 eV ; on retire ensuite environ 90 eV, d'où ≈ 1690 − 90 = 1600 eV. Après la désexcitation L1 → K, on peut émettre un photon X ou un électron Auger.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Lire un pic Auger sans agrandir : il se confond avec le fond."
+   ],
+   "td": [
+    "aes-ex1"
+   ],
+   "liens": [
+    "Spectre dérivé : [slide 7](#/cours/ch06/7)."
+   ],
+   "exemple": {
+    "enonce": "Calculer l'énergie KL1L2 du silicium avec la table du cours.",
+    "etapes": [
+     "$E_c = E_K - E_{L1} - E_{L2}$.",
+     "= 1839 − 149 − 100 = 1590 eV."
+    ],
+    "resultat": "≈ 1590 eV ≈ 1600 eV (valeur du slide).",
+    "source": "Cours AES slide 6 (vérification ajout IA, Python)"
+   },
+   "alertes": [
+    "Deux points du slide sont à vérifier. 1) Le terme à retirer est l'**énergie de liaison du niveau L2** (≈ 100 eV), pas « la différence entre L1 et L2 » (≈ 49 eV). Avec la table du cours (Si : K = 1839, L1 = 149, L2 = 100 eV) : 1839 − 149 − 100 = **1590 eV** ≈ 1600 eV. 2) La transition **L1 → K** est **interdite** pour l'émission X (Δl = 0) : le photon Kα vient de L2,3 → K. À confirmer avec le professeur."
+   ]
+  },
+  "aes:7": {
+   "titre": "Spectre d'électrons Auger : 2. spectre dérivé",
+   "explication": "On trace la **dérivée** $dN(E)/dE$ ou $d[E\\cdot N(E)]/dE$ en fonction de $E_c$. La dérivée **supprime le fond qui varie lentement** et **fait ressortir les pics** (chaque pic devient une oscillation positif/négatif).\nC'est **la forme la plus utilisée** pour les spectres Auger. On repère un élément par la position du **minimum (saut négatif)**.",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "\\frac{d\\,N(E)}{dE} \\quad\\text{ou}\\quad \\frac{d\\,[E\\,N(E)]}{dE}",
+     "symboles": [
+      "N(E) : nombre d'électrons d'énergie E",
+      "E : énergie cinétique (eV)"
+     ]
+    }
+   ],
+   "pieges": [
+    "Lire le maximum au lieu du minimum."
+   ],
+   "td": [
+    "aes-ex1",
+    "aes-ex2"
+   ],
+   "liens": [
+    "[Slide 12 : identification](#/cours/ch06/12)."
+   ],
+   "exemple": {
+    "enonce": "Sur un spectre dérivé, un élément donne un maximum à 495 eV et un minimum à 503 eV. Quelle énergie lire ?",
+    "etapes": [
+     "Convention : on lit le **minimum** (saut négatif).",
+     "Énergie = 503 eV : c'est le pic KLL de l'oxygène (figure 1 du TD)."
+    ],
+    "resultat": "503 eV : oxygène.",
+    "source": "TD AES, figure 1"
+   },
+   "ajout_ia": "Pourquoi ça marche : le fond change doucement (petite dérivée) ; un pic change vite (grande dérivée). La dérivée « aplatit » le fond et amplifie les pics."
+  },
+  "aes:8": {
+   "titre": "Spectres Auger d'éléments légers (Be à Na)",
+   "explication": "Spectres dérivés des éléments **Be, B, C, N, O, F, Na** (l'échelle verticale diffère selon l'élément). Positions principales : Be 104 ; B 179 ; C 272 ; N 379 (et 348, 360) ; O 503 (et 468, 483) ; F 647 (et 600, 621) ; Na 990 (et 923, 951, 962) eV.\nC'est **la figure 1 du TD AES**.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Chercher des transitions LMM pour ces éléments : ils n'ont pas de couche M remplie (sauf Na, 3s¹)."
+   ],
+   "td": [
+    "aes-ex1"
+   ],
+   "liens": [
+    "[TD AES](#/td/aes-ex1)."
+   ],
+   "exemple": {
+    "enonce": "TD AES, question 2 : à quelle transition correspond le grand pic de l'oxygène (503 eV) ?",
+    "etapes": [
+     "O n'a que les couches K et L : transitions **KLL**.",
+     "Table : O $E_K$ = 532 eV, $E_{L2,3}$ ≈ 7 eV.",
+     "KL2,3L2,3 = 532 − 7 − 7 = 518 eV ; mesuré 503 eV (≈ 15 eV plus bas : relaxation, travail de sortie)."
+    ],
+    "resultat": "Pic principal = KL2,3L2,3 ; les petits pics plus bas = KL1L2,3 et KL1L1.",
+    "source": "TD AES, question 2 (correction proposée par IA, à vérifier)"
+   }
+  },
+  "aes:9": {
+   "titre": "Sensibilité de surface de la spectrométrie Auger",
+   "explication": "- Les électrons émis dans le solide **s'échappent dans le vide seulement s'ils ne subissent pas de diffusion inélastique**.\n- Les électrons **diffusés** perdent de l'énergie : ils tombent dans la « **queue** » du spectre, vers les basses énergies, avec les secondaires.\n- Beaucoup d'électrons perdent **toute** leur énergie dans le solide.\n- Donc **seuls les électrons Auger venant de la région de surface** (sans diffusion inélastique) sont collectés.\nLoi d'atténuation : $I_{out} = I_0\\,e^{-d/\\lambda}$. **95 % des électrons** qui quittent la surface viennent d'une couche d'épaisseur **3λ** (λ = **libre parcours moyen** des électrons).\nLe spectre du palladium (pic MNN sur un fond) illustre la petite taille des pics Auger.",
+   "definitions": [
+    {
+     "terme": "Libre parcours moyen inélastique λ",
+     "def": "distance moyenne parcourue par un électron sans perdre d'énergie (≈ 0,5 à 2 nm pour 50-2000 eV)."
+    },
+    {
+     "terme": "Profondeur d'échappement",
+     "def": "≈ 3λ : épaisseur d'où viennent 95 % des électrons détectés."
+    }
+   ],
+   "formules": [
+    {
+     "tex": "I_{out} = I_0\\,e^{-d/\\lambda} \\qquad \\frac{\\int_0^{3\\lambda} e^{-x/\\lambda}dx}{\\int_0^{\\infty} e^{-x/\\lambda}dx} = 1 - e^{-3} = 0{,}95",
+     "symboles": [
+      "$I_0$ : intensité émise à la profondeur d",
+      "d : profondeur (nm)",
+      "λ : libre parcours moyen (nm)"
+     ]
+    }
+   ],
+   "pieges": [
+    "Confondre la profondeur d'analyse (≈ 3λ, quelques nm) et la profondeur de pénétration du faisceau (≈ µm)."
+   ],
+   "td": [
+    "aes-ex1"
+   ],
+   "liens": [
+    "Résolutions : [chapitre 3, slide 30](#/cours/ch03/17)."
+   ],
+   "exemple": {
+    "enonce": "λ = 1,5 nm pour des électrons de 500 eV. D'où viennent 95 % du signal ? Une couche d'oxyde de 10 nm cache-t-elle le métal ?",
+    "etapes": [
+     "3λ = 3 × 1,5 = 4,5 nm.",
+     "10 nm > 4,5 nm : le signal du métal est atténué de $e^{-10/1,5}$ ≈ 0,1 %."
+    ],
+    "resultat": "95 % du signal vient des 4,5 premiers nm (≈ 15-20 couches atomiques) ; le métal est invisible sous 10 nm d'oxyde : il faut décaper aux ions.",
+    "source": "ajout IA (vérifié avec Python)"
+   }
+  },
+  "aes:10": {
+   "titre": "Arrangement expérimental",
+   "explication": "Schéma d'un appareil Auger : la **sonde électronique** (colonne avec lentille objectif) frappe l'échantillon (porte-échantillon mobile x, y, z, inclinaison, rotation). Autour : l'**analyseur hémisphérique (HSA)** avec sa lentille d'entrée, un **canon à ions** (pour décaper la surface), un **détecteur d'électrons secondaires** (image) et un **détecteur EDS**.",
+   "definitions": [
+    {
+     "terme": "HSA",
+     "def": "Hemispherical Sector Analyser : analyseur en énergie à deux hémisphères."
+    },
+    {
+     "terme": "Profil en profondeur",
+     "def": "alternance décapage ionique + analyse, pour suivre la composition avec la profondeur."
+    }
+   ],
+   "formules": [],
+   "pieges": [],
+   "td": [],
+   "liens": [
+    "[Slide 11](#/cours/ch06/11)."
+   ],
+   "ajout_ia": "Le canon à ions (argon) permet de faire un **profil en profondeur** : on décape couche par couche et on analyse à chaque étape."
+  },
+  "aes:11": {
+   "titre": "Instrumentation",
+   "explication": "Un spectromètre Auger comprend : une **chambre à ultravide**, une **unité d'introduction des échantillons**, l'**électronique**, un **ordinateur et un logiciel**.\nLe schéma montre le **canon à électrons**, l'**analyseur à miroirs cylindriques (CMA)** qui trie les électrons selon leur énergie, le **détecteur d'électrons**, et un **faisceau d'ions** pour le décapage.",
+   "definitions": [
+    {
+     "terme": "CMA",
+     "def": "Cylindrical Mirror Analyser : deux cylindres coaxiaux ; seuls les électrons d'une énergie donnée passent jusqu'au détecteur."
+    }
+   ],
+   "formules": [],
+   "pieges": [
+    "Oublier l'ultravide : une surface contaminée (C, O) donne un spectre faux."
+   ],
+   "td": [],
+   "liens": [
+    "[Slide 10](#/cours/ch06/10)."
+   ],
+   "ajout_ia": "Pourquoi l'ultravide (≈ 10⁻¹⁰ mbar) : la technique analyse quelques nm ; à 10⁻⁶ mbar, une monocouche de gaz se dépose en ≈ 1 s et masquerait la surface."
+  },
+  "aes:12": {
+   "titre": "Analyse qualitative : procédure d'identification",
+   "explication": "1. Repérer les **positions des principaux pics** Auger.\n2. Les **comparer** aux valeurs du **recueil de spectres Auger** ou aux **tableaux de témoins** : on identifie les principaux éléments.\n3. **Étiqueter** l'élément et la transition sur le spectre (près du **saut négatif** du spectre dérivé).\n4. **Recommencer** pour les pics non identifiés.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "S'arrêter au premier pic : un élément a souvent plusieurs pics (3 pour les LMM)."
+   ],
+   "td": [
+    "aes-ex2"
+   ],
+   "liens": [
+    "[Slide 13](#/cours/ch06/13)."
+   ],
+   "exemple": {
+    "enonce": "Un spectre dérivé montre des minima à 272 et 503 eV. Éléments ?",
+    "etapes": [
+     "272 eV = C KLL (figure 1 du TD).",
+     "503 eV = O KLL.",
+     "Contamination de surface typique (carbone + oxygène)."
+    ],
+    "resultat": "Carbone et oxygène.",
+    "source": "ajout IA (valeurs de la figure 1 du TD)"
+   }
+  },
+  "aes:13": {
+   "titre": "Analyse qualitative : exemple et abaque des énergies Auger",
+   "explication": "À gauche, un spectre dérivé avec trois pics marqués : **529 eV**, **703 eV** et **848 eV** (et d'autres plus petits). Consigne : **identifier les éléments sachant que les pics sont des transitions LMM** (fait en TD).\nÀ droite, l'**abaque** : énergie des électrons Auger (keV, en abscisse) en fonction du **numéro atomique** (en ordonnée), pour les familles **KLL**, **LMM** et **MNN**. Les gros points marquent les transitions les plus intenses.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Confondre les axes de l'abaque (ici Z en ordonnée)."
+   ],
+   "td": [
+    "aes-ex2"
+   ],
+   "liens": [
+    "[TD AES, question 3](#/td/aes-ex2)."
+   ],
+   "exemple": {
+    "enonce": "Identifier les pics 529, 703 et 848 eV (LMM).",
+    "etapes": [
+     "Calcul $E_{L3} - E_M - E_M$ (énergies de liaison tabulées) : Cr : 489 / 530 / 571 ; Fe : 598 / 648 / 698 ; Ni : 719 / 783 / 847 eV.",
+     "529 eV → **Cr** ; 703 eV → **Fe** ; 848 eV → **Ni**.",
+     "Sur l'abaque, la ligne LMM coupe ces énergies vers Z = 24, 26 et 28."
+    ],
+    "resultat": "Cr, Fe, Ni : un acier inoxydable.",
+    "source": "TD AES, question 3 (correction proposée par IA, à vérifier ; calculs Python)"
+   }
+  },
+  "aes:14": {
+   "titre": "Information sur la composition chimique (environnement)",
+   "explication": "- La **forme du pic** et les **énergies des maxima** contiennent des informations sur la **nature de l'environnement** (liaisons chimiques), à cause des **effets de relaxation** pendant le processus Auger.\n- Un **modèle théorique complet est difficile**.\n- En pratique, on **compare** avec des spectres de **témoins**.\nExemples : Al métallique et Al oxydé (LMM et KLL) ; C graphite et carbure de W (KLL) ; Si et SiO₂ (LMM et KLL) : les pics se déplacent et changent de forme.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Croire que l'AES ne donne que la liste des éléments : la forme des pics renseigne aussi sur l'état chimique (mais l'XPS le fait plus facilement)."
+   ],
+   "td": [],
+   "liens": [
+    "Déplacement chimique en XPS : [chapitre 7](#/cours/ch07)."
+   ],
+   "exemple": {
+    "enonce": "Le pic Si LMM passe de ≈ 92 eV (Si pur) à ≈ 76 eV (SiO₂) (valeurs ajout IA). Que conclure ?",
+    "etapes": [
+     "L'environnement chimique modifie les niveaux impliqués.",
+     "Un décalage de ≈ 16 eV et un changement de forme signalent l'oxydation."
+    ],
+    "resultat": "Le silicium de surface est oxydé (SiO₂).",
+    "source": "ajout IA"
+   }
+  },
+  "aes:15": {
+   "titre": "Imagerie par électrons Auger (SAM)",
+   "explication": "La **microscopie Auger à balayage (SAM)** : on balaie le faisceau et on enregistre en chaque point l'intensité d'un pic Auger → **carte chimique de surface**.\nExemple : surface d'**oxyde d'aluminium**, **sans et avec contamination au fluor**. Image MEB ; cartes SAM : rouge = Al, bleu = F, magenta = Al + F, vert = O. On voit où le fluor s'est fixé.",
+   "definitions": [],
+   "formules": [],
+   "pieges": [
+    "Confondre SAM (Auger, surface) et cartographie X (EDX, volume)."
+   ],
+   "td": [],
+   "liens": [
+    "Cartographie EDX : [chapitre 5, slide 17](#/cours/ch05/17)."
+   ],
+   "exemple": {
+    "enonce": "Pourquoi utiliser la SAM plutôt que la cartographie EDX pour une contamination de quelques nm ?",
+    "etapes": [
+     "L'EDX analyse ≈ 1 µm de profondeur : une couche de 2 nm de fluor donnerait un signal noyé.",
+     "La SAM ne voit que les ≈ 3 premiers nm : le fluor de surface ressort fortement."
+    ],
+    "resultat": "La SAM est sensible à la surface.",
+    "source": "ajout IA"
+   }
+  },
+  "aes:16": {
+   "titre": "Analyse quantitative : hauteur pic à pic ou aire",
+   "explication": "Deux façons de mesurer l'intensité d'un élément :\n1. **Hauteur pic à pic** sur le spectre **dérivé** $d[E\\,N(E)]/dE$.\n2. **Aire sous le pic** sur le spectre **direct** N(E), **après soustraction du fond**.",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "C_x = \\frac{I_x/S_x}{\\sum_i I_i/S_i}",
+     "symboles": [
+      "$C_x$ : fraction atomique de l'élément x",
+      "$I_x$ : intensité (pic à pic ou aire)",
+      "$S_x$ : facteur de sensibilité relative (tabulé)",
+      "ajout IA"
+     ]
+    }
+   ],
+   "pieges": [
+    "Comparer directement des intensités d'éléments différents sans facteurs de sensibilité."
+   ],
+   "td": [],
+   "liens": [
+    "[Slide 17](#/cours/ch06/17)."
+   ],
+   "exemple": {
+    "enonce": "Pics Fe (I = 30, S = 0,20) et Cr (I = 12, S = 0,30). Composition ?",
+    "etapes": [
+     "Fe : 30/0,20 = 150 ; Cr : 12/0,30 = 40.",
+     "Somme : 190.",
+     "C_Fe = 150/190 = 79 % ; C_Cr = 40/190 = 21 %."
+    ],
+    "resultat": "≈ 79 % Fe, 21 % Cr (atomique).",
+    "source": "ajout IA (valeurs inventées pour l'exemple)"
+   },
+   "ajout_ia": "Méthode simple des facteurs de sensibilité (ajout IA) : $C_x = \\dfrac{I_x/S_x}{\\sum_i I_i/S_i}$, où $S_i$ est le facteur de sensibilité tabulé de l'élément i."
+  },
+  "aes:17": {
+   "titre": "Analyse quantitative avec des échantillons « témoins »",
+   "explication": "On compare l'intensité de l'élément x dans l'échantillon inconnu (u) et dans un **témoin** (s) de composition connue :\n$\\dfrac{N_x^u}{N_x^s} = \\dfrac{I_x^u\\,\\lambda^s\\,(1+R_B^s)}{I_x^s\\,\\lambda^u\\,(1+R_B^u)}$.\n**Avantages** : inutile de connaître des grandeurs « obscures » : section efficace d'ionisation $\\sigma_i$, rendement Auger, rétrodiffusion, profondeur d'échappement.\n**Désavantages** : il faut **préparer des témoins** ; valable seulement pour des échantillons **homogènes** ; **précision assez faible**.",
+   "definitions": [],
+   "formules": [
+    {
+     "tex": "\\frac{N_x^u}{N_x^s} = \\frac{I_x^u\\,\\lambda^s\\,(1+R_B^s)}{I_x^s\\,\\lambda^u\\,(1+R_B^u)}",
+     "symboles": [
+      "N : concentration de x (u = inconnu, s = témoin)",
+      "I : intensité Auger mesurée",
+      "λ : libre parcours moyen dans chaque matrice",
+      "$R_B$ : facteur de rétrodiffusion"
+     ]
+    }
+   ],
+   "pieges": [
+    "Oublier que les corrections λ et $R_B$ dépendent de la matrice."
+   ],
+   "td": [],
+   "liens": [
+    "Précision Δc/c de l'AES : 10-30 % ([chapitre 2, slide 14](#/cours/ch02/14))."
+   ],
+   "exemple": {
+    "enonce": "Le pic Ni mesuré sur l'inconnu vaut 0,40 fois celui d'un témoin de Ni pur ; on suppose λ et $R_B$ identiques. Concentration ?",
+    "etapes": [
+     "Avec λ et R_B égaux, $N^u/N^s = I^u/I^s$ = 0,40.",
+     "Le témoin est du Ni pur (100 %)."
+    ],
+    "resultat": "≈ 40 % de Ni (précision faible).",
+    "source": "ajout IA"
+   }
+  }
+ }
+}

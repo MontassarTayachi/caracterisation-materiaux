@@ -1,0 +1,75 @@
+{
+ "essentiel": [
+  "XPS (ESCA) : des **rayons X mous** (Al Kα 1486,6 eV ; Mg Kα 1253,6 eV) éjectent des **photoélectrons** ; $E_c = h\\nu - E_L - \\Phi$.",
+  "**Surface** : profondeur ≈ 3λ (quelques nm) ; résolution latérale médiocre (≈ mm) ; ultravide.",
+  "Les photoélectrons se déplacent avec hν, les **Auger** non (distinction en changeant de source : Δ = 233 eV).",
+  "**Déplacement chimique** : l'énergie de liaison augmente avec l'oxydation / l'électronégativité des voisins (C-C 285 → C=O 288 eV ; Ti 454 → TiO₂ 459 eV).",
+  "Doublets spin-orbite : p 1 : 2, d 2 : 3, f 3 : 4 ; XPS résolue en angle : profondeur = 3λ sin θ."
+ ],
+ "definitions": [
+  {
+   "terme": "Énergie de liaison",
+   "def": "énergie d'un niveau de cœur, déterminée par l'état final."
+  },
+  {
+   "terme": "Déplacement chimique",
+   "def": "variation de l'énergie de liaison selon l'environnement."
+  },
+  {
+   "terme": "CHA",
+   "def": "analyseur hémisphérique, ΔE/E₀ ≈ 10⁻⁴."
+  },
+  {
+   "terme": "UHV",
+   "def": "ultravide 10⁻⁸-10⁻¹¹ Torr."
+  }
+ ],
+ "formules": [
+  {
+   "tex": "E_c = h\\nu - E_L - \\Phi",
+   "symboles": [
+    "photoélectron"
+   ]
+  },
+  {
+   "tex": "E_{KL_2L_3} = E_K - E_{L2} - E_{L3}",
+   "symboles": [
+    "Auger, indépendant de hν"
+   ]
+  },
+  {
+   "tex": "z = 3\\lambda\\sin\\theta",
+   "symboles": [
+    "XPS résolue en angle (θ depuis la surface)"
+   ]
+  },
+  {
+   "tex": "C_x = \\frac{I_x/S_x}{\\sum I_i/S_i}",
+   "symboles": [
+    "quantification (ajout IA)"
+   ]
+  }
+ ],
+ "methode": [
+  "Identifier un spectre XPS : 1) convertir $E_c$ en $E_L$ = hν − $E_c$ ; 2) chercher le pic le plus intense dans la table ; 3) confirmer par les autres niveaux (2s, 3s, 3p) et le doublet (rapport, écart) ; 4) repérer les Auger (larges, fixes en $E_c$).",
+  "Étudier l'état chimique : comparer la position du pic à celle de l'élément pur ; un déplacement vers les grandes $E_L$ indique une oxydation."
+ ],
+ "pieges": [
+  "Axe en énergie cinétique ou de liaison : vérifier !",
+  "Croire que les Auger se déplacent avec la source.",
+  "Confondre doublet spin-orbite et déplacement chimique.",
+  "Croire que l'XPS a une bonne résolution latérale.",
+  "θ mesuré depuis la surface en XPS résolue en angle."
+ ],
+ "a_apprendre": [
+  "Définition XPS/ESCA, Siegbahn.",
+  "$E_c = h\\nu - E_L - \\Phi$ et la formule Auger.",
+  "Distinguer photoélectrons et Auger.",
+  "Table des déplacements du C 1s.",
+  "Doublets et rapports d'aires.",
+  "Ultravide : 4 raisons.",
+  "XPS résolue en angle.",
+  "Correction du TD (cuivre)."
+ ],
+ "sources": "Spectrométrie de photoélectrons X, slides 1-22 ; TD de spectrométrie de photoélectrons."
+}

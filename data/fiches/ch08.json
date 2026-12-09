@@ -1,0 +1,84 @@
+{
+ "essentiel": [
+  "Un cristal = réseau + motif ; 7 systèmes, 14 réseaux de Bravais ; plans repérés par les indices de Miller (hkl).",
+  "**Loi de Bragg** $n\\lambda = 2d_{hkl}\\sin\\theta$ ; cubique : $d_{hkl} = a/\\sqrt{h^2+k^2+l^2}$.",
+  "**Position** des pics → $d_{hkl}$ → phases (fiches JCPDS) et paramètre de maille ; **intensités** → phases, texture.",
+  "**Largeur** des pics → taille des cristallites (**Scherrer** $L = K\\lambda/\\beta\\cos\\theta$) et microdéformations ; corriger la largeur instrumentale.",
+  "**Williamson-Hall** : β cos θ = 4ε sin θ + Kλ/L (pente → ε ; ordonnée → L) ; Rietveld (MAUD) pour l'affinement complet."
+ ],
+ "definitions": [
+  {
+   "terme": "Indices de Miller",
+   "def": "inverses des intersections du plan avec les axes, rendus entiers."
+  },
+  {
+   "terme": "$d_{hkl}$",
+   "def": "distance entre deux plans voisins de la famille (hkl)."
+  },
+  {
+   "terme": "Fiche JCPDS / ASTM",
+   "def": "liste de référence des d et intensités d'une phase."
+  },
+  {
+   "terme": "Cristallite",
+   "def": "domaine cristallin cohérent (≤ grain)."
+  },
+  {
+   "terme": "Largeur intégrale",
+   "def": "aire / I_max, plus rigoureuse que la FWHM."
+  }
+ ],
+ "formules": [
+  {
+   "tex": "n\\lambda = 2d\\sin\\theta",
+   "symboles": [
+    "Cu Kα : λ = 1,5405 Å"
+   ]
+  },
+  {
+   "tex": "d_{hkl} = \\frac{a}{\\sqrt{h^2+k^2+l^2}}",
+   "symboles": [
+    "cubique"
+   ]
+  },
+  {
+   "tex": "L = \\frac{K\\lambda}{\\beta\\cos\\theta}",
+   "symboles": [
+    "K ≈ 0,9 ; β en rad"
+   ]
+  },
+  {
+   "tex": "\\beta_{ech} = \\sqrt{\\beta_{exp}^2 - \\beta_{inst}^2}\\ \\text{ou}\\ \\beta_{exp} - \\beta_{inst}",
+   "symboles": [
+    "Gauss / Lorentz"
+   ]
+  },
+  {
+   "tex": "\\beta\\cos\\theta = 4\\varepsilon\\sin\\theta + K\\lambda/L",
+   "symboles": [
+    "Williamson-Hall"
+   ]
+  }
+ ],
+ "methode": [
+  "Indexer : 2θ → θ → d (Bragg) → comparer à la fiche (ou à $d = a/\\sqrt{h^2+k^2+l^2}$ avec les extinctions) → (hkl) → a = d√(h²+k²+l²) pour chaque pic → moyenne.",
+  "Taille : mesurer β, retirer β_inst, convertir en rad, appliquer Scherrer avec θ (pas 2θ) ; si plusieurs pics, faire Williamson-Hall."
+ ],
+ "pieges": [
+  "θ et 2θ.",
+  "β en degrés au lieu de radians.",
+  "Oublier la correction instrumentale.",
+  "Oublier les extinctions CFC (h, k, l de même parité) / CC (h + k + l pair).",
+  "Comparer des 2θ obtenus avec des λ différentes (comparer les d)."
+ ],
+ "a_apprendre": [
+  "Réseau, motif, maille ; 7 systèmes, 14 réseaux de Bravais.",
+  "Indices de Miller (exercice (634)).",
+  "Formule $d_{hkl}$ cubique (et savoir lire les autres).",
+  "Démonstration de la loi de Bragg.",
+  "Identification avec une fiche JCPDS ; exercice de l'aluminium.",
+  "Cristallin / amorphe ; élargissement par les défauts.",
+  "Scherrer, corrections gaussienne/lorentzienne, Williamson-Hall, Rietveld."
+ ],
+ "sources": "RX-MC 2024-2025, slides 1-28."
+}

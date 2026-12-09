@@ -1,0 +1,11 @@
+{
+ "_note": "Schémas dessinés avec Python (ajout IA) à partir des formules et valeurs du cours.",
+ "ch01": [{"img": "images/schemas/de_broglie_lambda_E.png", "legende": "Longueur d'onde de l'électron en fonction de l'énergie, avec et sans correction relativiste (Chap 2, slides 18-19)."}],
+ "ch02": [{"img": "images/schemas/resolutions_techniques.png", "legende": "Résolution latérale et en profondeur des techniques (CdM partie 1, slides 13-14)."}],
+ "ch03": [{"img": "images/schemas/ionisation_X_Auger_XPS.png", "legende": "Une ionisation de cœur, trois techniques : photon X (EDX/WDX), électron Auger (AES), photoélectron (XPS)."},
+          {"img": "images/schemas/profondeur_des_signaux.png", "legende": "Profondeur d'où vient chaque signal : Auger et ES (nm), ERD (0,1-0,5 µm), X (≈ 1 µm) (Chap 2, slide 29)."}],
+ "ch05": [{"img": "images/schemas/moseley.png", "legende": "Loi de Moseley : énergie Kα en fonction de Z (EDX, slide 11)."}],
+ "ch07": [{"img": "images/schemas/xps_photoelectrons_vs_auger.png", "legende": "XPS : les photoélectrons se déplacent avec hν, les pics Auger non (XPS, slides 5-6)."}],
+ "ch08": [{"img": "images/schemas/loi_de_bragg.png", "legende": "Loi de Bragg : 2d sin θ = nλ (DRX, slide 12)."},
+          {"img": "images/schemas/williamson_hall_exemple.png", "legende": "Méthode de Williamson-Hall : ordonnée à l'origine → taille, pente → microdéformations (DRX, slides 25-26)."}]
+}

@@ -1,0 +1,116 @@
+{
+ "exercices": [
+  {
+   "id": "xps-app",
+   "titre": "Cours XPS, slide 7 : vérifier les transitions d'un spectre Cu-Ni",
+   "doc": "xps",
+   "pages": [
+    7
+   ],
+   "corrige_prof": false,
+   "enonce_texte": "Exemple d'un spectre XPS (en énergie de liaison) montrant Cu 2p, Ni 2p, Cu LMM, Ni LMM, Cu 3p et Ni 3p. Q : vérifier ces transitions.",
+   "alertes": [
+    "La source X n'est pas indiquée sur le slide : la correction suppose Al Kα."
+   ],
+   "slides_lies": [
+    "[XPS slide 7](#/cours/ch07/7)",
+    "[XPS slide 6 : échelle des énergies](#/cours/ch07/6)"
+   ],
+   "questions": [
+    {
+     "num": "1",
+     "texte": "Vérifier les transitions.",
+     "etapes": [
+      "Photoélectrons (énergie de liaison tabulée) : Cu 2p3/2 = 931 eV, Ni 2p3/2 = 855 eV (grands pics) ; Cu 3p = 74 eV, Ni 3p = 68 eV (petits pics vers 70 eV).",
+      "Auger : position apparente $E_L$ = hν − $E_c$(Auger). Avec Al Kα : Cu L3M45M45 (927 eV) → ≈ 560 eV ; Ni L3M45M45 (847 eV) → ≈ 640 eV ; les autres LMM entre 600 et 800 eV.",
+      "Ces positions correspondent à celles de la figure."
+     ],
+     "resultat": "Transitions cohérentes avec la figure.",
+     "verif": "soustractions faites avec Python."
+    }
+   ]
+  },
+  {
+   "id": "xps-ex1",
+   "titre": "TD XPS, questions 1 à 3 : principe, Auger et photoélectrons",
+   "doc": "td_xps",
+   "pages": [
+    2
+   ],
+   "corrige_prof": false,
+   "enonce_texte": "Le spectre de photoélectrons ci-dessous est celui du cuivre pris en utilisant comme source d'excitation la raie Kα d'une cible d'Al. On y observe de nombreux pics associés soit à des photoélectrons soit à des électrons Auger.\n1- Rappeler le principe des techniques de spectrométrie de photoélectrons (XPS) et Auger (AES). Comment s'expriment les énergies ?\n2- Pourquoi observons-nous aussi bien des photoélectrons que des électrons Auger ?\n3- Comment pouvons-nous a priori les distinguer si on ignore la nature de l'élément ?",
+   "slides_lies": [
+    "[XPS slide 4 : photoélectrique](#/cours/ch07/4)",
+    "[XPS slide 5 : Auger](#/cours/ch07/5)",
+    "[XPS slide 6 : échelle des énergies](#/cours/ch07/6)",
+    "[AES slide 3](#/cours/ch06/3)"
+   ],
+   "questions": [
+    {
+     "num": "1",
+     "texte": "Principe de l'XPS et de l'AES ; expression des énergies.",
+     "etapes": [
+      "**XPS** : sonde = photons X d'énergie hν (Al Kα 1486,6 eV) ; un électron de cœur est éjecté (photoélectron) ; $E_c = h\\nu - E_L - \\Phi$.",
+      "**AES** : sonde = électrons (ou X) ; après ionisation, un électron Auger est émis ; $E_{XYY'} = E_X - E_Y - E^*_{Y'}$.",
+      "Dans les deux cas : analyse en énergie des électrons émis, technique de surface (quelques nm), ultravide."
+     ],
+     "resultat": "$E_c(\\text{XPS}) = h\\nu - E_L - \\Phi$ ; $E(\\text{Auger}) = E_X - E_Y - E^*_{Y'}$."
+    },
+    {
+     "num": "2",
+     "texte": "Pourquoi voit-on photoélectrons et électrons Auger ?",
+     "etapes": [
+      "Chaque photoémission laisse une lacune de cœur.",
+      "L'atome se désexcite, très souvent par effet Auger (dominant pour Z faible/moyen et pour les couches L du cuivre).",
+      "L'analyseur compte tous les électrons, quelle que soit leur origine."
+     ],
+     "resultat": "Les deux familles sont émises et détectées."
+    },
+    {
+     "num": "3",
+     "texte": "Comment les distinguer sans connaître l'élément ?",
+     "etapes": [
+      "Changer de source X : Al Kα (1486,6 eV) puis Mg Kα (1253,6 eV).",
+      "Les photoélectrons se déplacent de Δhν = 233,0 eV en énergie cinétique ; les Auger restent fixes.",
+      "Indice supplémentaire (ajout IA) : les pics Auger sont plus larges et groupés (multiplets LMM) ; les photoélectrons sont fins et forment des doublets de rapport connu (2p : 1 : 2)."
+     ],
+     "resultat": "Les pics qui bougent avec hν sont des photoélectrons.",
+     "verif": "1486,6 − 1253,6 = 233,0 eV (Python)."
+    }
+   ]
+  },
+  {
+   "id": "xps-ex2",
+   "titre": "TD XPS : de quel élément s'agit-il ?",
+   "doc": "td_xps",
+   "pages": [
+    3
+   ],
+   "corrige_prof": false,
+   "enonce_texte": "Spectre en énergie cinétique obtenu avec une source Al Kα. De quel élément s'agit-il ?",
+   "alertes": [
+    "Positions lues à l'œil sur la figure (± 5 eV)."
+   ],
+   "slides_lies": [
+    "[XPS slide 22](#/cours/ch07/22)",
+    "[XPS slide 10 : doublets](#/cours/ch07/10)",
+    "[XPS slide 6](#/cours/ch07/6)"
+   ],
+   "questions": [
+    {
+     "num": "1",
+     "texte": "Identifier l'élément.",
+     "etapes": [
+      "Pics lus : 382, 530, 545, 759, 832, 911, 1353, 1398, 1469 eV (énergie cinétique).",
+      "Énergies de liaison $E_L$ ≈ 1486,6 − $E_c$ : 1105 ; 957 ; 942 ; — ; — ; — ; 134 ; 89 ; 18 eV.",
+      "Comparaison avec le cuivre (table) : 2s 1096 ; 2p1/2 951 ; 2p3/2 931 ; 3s 120 ; 3p 74 ; 3d (valence) : les écarts sont tous de ≈ 10-15 eV dans le même sens (décalage systématique : Φ, étalonnage).",
+      "Le doublet 530/545 eV a un rapport d'intensité ≈ 1 : 2 et un écart ≈ 15-20 eV (Cu 2p : 19,8 eV) : doublet 2p.",
+      "Les pics 759, 832 et 911 eV sont plus larges : ce sont les **Auger Cu LMM** (calculés 783, 855, 927 eV), qui ne bougeraient pas avec une source Mg."
+     ],
+     "resultat": "Cuivre.",
+     "verif": "énergies recalculées avec Python."
+    }
+   ]
+  }
+ ]
+}

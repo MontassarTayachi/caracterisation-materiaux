@@ -1,0 +1,91 @@
+{
+ "essentiel": [
+  "Un faisceau primaire (électrons, photons, ions) frappe la cible : il en sort des faisceaux réfléchi, transmis, diffusé, diffracté et des particules secondaires.",
+  "Interactions **élastiques** (ERD, diffraction : pas de perte d'énergie) ou **inélastiques** (ionisation, ES, X, Auger).",
+  "Après ionisation K : **photon X** (ω) ou **électron Auger** (a), avec **a + ω = 1** ; durée de vie ≈ 10⁻¹⁵ s.",
+  "**ES** : 5-50 eV, quelques nm, **topographie** ; **ERD** : ≈ E₀, 0,1-0,5 µm, **contraste de Z** ; Auger ≈ nm ; X ≈ 1 µm.",
+  "Diffusion cohérente par un cristal = **diffraction** : $2d\\sin\\theta = n\\lambda$."
+ ],
+ "definitions": [
+  {
+   "terme": "Élastique / inélastique",
+   "def": "sans / avec perte d'énergie."
+  },
+  {
+   "terme": "Électrons secondaires",
+   "def": "électrons de la cible, 5-50 eV (le plus probable 20 eV)."
+  },
+  {
+   "terme": "Électrons rétrodiffusés",
+   "def": "électrons primaires renvoyés après interaction élastique avec le noyau (≈ E₀)."
+  },
+  {
+   "terme": "Rendement de fluorescence ω",
+   "def": "probabilité d'émettre un photon X ; a = 1 − ω pour l'Auger."
+  },
+  {
+   "terme": "Fond continu",
+   "def": "rayonnement X de freinage (0 à E₀)."
+  },
+  {
+   "terme": "Notation de Siegbahn",
+   "def": "Kα1 = L3→K ; Kα2 = L2→K ; Kβ1 = M3→K ; Lα1 = M5→L3."
+  }
+ ],
+ "formules": [
+  {
+   "tex": "E = k_BT \\qquad 1\\ \\text{eV} \\leftrightarrow 11\\,605\\ \\text{K}",
+   "symboles": [
+    "$k_B$ = 8,617·10⁻⁵ eV/K (le slide écrit 11 400 K : coquille)"
+   ]
+  },
+  {
+   "tex": "h\\nu = E_K - E_{L3} \\qquad E_{Auger} = E_K - E_{L1} - E_{L3}",
+   "symboles": [
+    "énergies de liaison en eV"
+   ]
+  },
+  {
+   "tex": "a + \\omega = 1",
+   "symboles": [
+    "probabilités Auger et fluorescence"
+   ]
+  },
+  {
+   "tex": "2\\,d\\,\\sin\\theta = n\\,\\lambda",
+   "symboles": [
+    "d (Å), θ angle depuis le plan, n ordre, λ (Å)"
+   ]
+  },
+  {
+   "tex": "E(\\text{eV}) = 12400/\\lambda(\\text{Å})",
+   "symboles": [
+    "photon"
+   ]
+  }
+ ],
+ "methode": [
+  "Relief → électrons secondaires.",
+  "Phases de Z différents → électrons rétrodiffusés.",
+  "Éléments en volume (µm) → photons X (EDX/WDX).",
+  "Éléments en surface (nm) → électrons Auger, ou photoélectrons si la sonde est un faisceau X (XPS).",
+  "Structure cristalline → diffraction (DRX, électrons en MET)."
+ ],
+ "pieges": [
+  "Dire que les ES donnent un contraste chimique (c'est le relief).",
+  "Dire que les ERD sont inélastiques (ils sont élastiques).",
+  "Oublier a + ω = 1 et que l'Auger domine pour Z faible.",
+  "Confondre résolution de l'image (nm) et de l'analyse X (µm).",
+  "Utiliser 11 400 K au lieu de 11 605 K."
+ ],
+ "a_apprendre": [
+  "Le schéma faisceau primaire → cible → faisceaux émis (slide 3).",
+  "Le tableau énergie ↔ phénomène (slides 15-16).",
+  "Rayonnement primaire ↔ techniques (slide 20).",
+  "Le schéma ionisation → X ou Auger, avec formules (slide 24).",
+  "ES / ERD : énergie, profondeur, contraste (slides 26-28).",
+  "La poire et les résolutions de chaque signal (slide 30).",
+  "La loi de Bragg et qui diffuse quoi (slide 34)."
+ ],
+ "sources": "Chap 2 (Interaction rayonnement-matière), slides 1-3, 14-16, 20-34."
+}

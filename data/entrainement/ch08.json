@@ -1,0 +1,156 @@
+{
+ "quiz": [
+  {
+   "q": "Indices de Miller du plan coupant les axes en a/2, b, 3c/4 :",
+   "choix": [
+    "(2 1 4/3)",
+    "(6 3 4)",
+    "(1 2 3)",
+    "(4 3 6)"
+   ],
+   "bonne": 1,
+   "explication": "Slide 9."
+  },
+  {
+   "q": "Dans un cristal cubique, $d_{hkl}$ =",
+   "choix": [
+    "a(h + k + l)",
+    "$a/\\sqrt{h^2+k^2+l^2}$",
+    "$a\\sqrt{h^2+k^2+l^2}$",
+    "a/(h + k + l)"
+   ],
+   "bonne": 1,
+   "explication": "Slide 10."
+  },
+  {
+   "q": "Loi de Bragg :",
+   "choix": [
+    "nλ = d sin θ",
+    "nλ = 2d sin θ",
+    "nλ = 2d cos θ",
+    "λ = 2nd sin θ"
+   ],
+   "bonne": 1,
+   "explication": "Slide 12."
+  },
+  {
+   "q": "Pic de l'Al à 2θ = 38,47° (Cu Kα) : indices ?",
+   "choix": [
+    "(100)",
+    "(110)",
+    "(111)",
+    "(200)"
+   ],
+   "bonne": 2,
+   "explication": "Slide 17 : d = 2,338 Å."
+  },
+  {
+   "q": "Paramètre de maille de l'aluminium :",
+   "choix": [
+    "2,338 Å",
+    "3,61 Å",
+    "4,05 Å",
+    "5,43 Å"
+   ],
+   "bonne": 2,
+   "explication": "Slide 16-18."
+  },
+  {
+   "q": "Dans la formule de Scherrer, β doit être exprimé :",
+   "choix": [
+    "en degrés",
+    "en radians",
+    "en Å",
+    "en 2θ"
+   ],
+   "bonne": 1,
+   "explication": "Slide 21."
+  },
+  {
+   "q": "Un matériau amorphe donne :",
+   "choix": [
+    "des raies très fines",
+    "une large bosse",
+    "aucun signal",
+    "des raies dédoublées"
+   ],
+   "bonne": 1,
+   "explication": "Slide 19."
+  },
+  {
+   "q": "Correction de largeur pour un profil gaussien :",
+   "choix": [
+    "β_exp − β_inst",
+    "√(β_exp² − β_inst²)",
+    "β_exp + β_inst",
+    "β_exp/β_inst"
+   ],
+   "bonne": 1,
+   "explication": "Slide 23."
+  },
+  {
+   "q": "Dans le diagramme de Williamson-Hall, la pente donne :",
+   "choix": [
+    "la taille des cristallites",
+    "4 fois la microdéformation",
+    "le paramètre de maille",
+    "la longueur d'onde"
+   ],
+   "bonne": 1,
+   "explication": "Slide 26 : pente = 4ε."
+  },
+  {
+   "q": "Les fiches de référence pour identifier les phases sont les fiches :",
+   "choix": [
+    "JCPDS (ICDD)",
+    "Siegbahn",
+    "Moseley",
+    "Kanaya"
+   ],
+   "bonne": 0,
+   "explication": "Slide 14."
+  }
+ ],
+ "cartes": [
+  {
+   "recto": "Structure cristalline ?",
+   "verso": "Réseau (nœuds) + motif ; maille élémentaire."
+  },
+  {
+   "recto": "7 systèmes, combien de réseaux de Bravais ?",
+   "verso": "14."
+  },
+  {
+   "recto": "Indices de Miller : méthode ?",
+   "verso": "Intersections en fractions de maille → inverses → entiers."
+  },
+  {
+   "recto": "$d_{hkl}$ cubique ?",
+   "verso": "$a/\\sqrt{h^2+k^2+l^2}$."
+  },
+  {
+   "recto": "Loi de Bragg ?",
+   "verso": "nλ = 2d sin θ (δ = 2d sin θ)."
+  },
+  {
+   "recto": "Informations d'un diffractogramme ?",
+   "verso": "Position → d, maille, phases ; intensité → phases, texture ; profil → taille, déformations."
+  },
+  {
+   "recto": "Scherrer ?",
+   "verso": "$L = K\\lambda/(\\beta\\cos\\theta)$, K ≈ 0,9, β en rad."
+  },
+  {
+   "recto": "Correction instrumentale ?",
+   "verso": "Gauss : √(β_exp² − β_inst²) ; Lorentz : β_exp − β_inst."
+  },
+  {
+   "recto": "Williamson-Hall ?",
+   "verso": "β cos θ = 4ε sin θ + Kλ/L : pente 4ε, ordonnée Kλ/L."
+  },
+  {
+   "recto": "Al indexé ?",
+   "verso": "38,47° (111) ; 44,74° (200) ; 82,43° (222) ; a = 4,049 Å."
+  }
+ ]
+}

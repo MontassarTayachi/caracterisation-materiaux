@@ -1,0 +1,156 @@
+{
+ "quiz": [
+  {
+   "q": "Énergie de l'électron Auger KL1L2 :",
+   "choix": [
+    "$E_K - E_{L1}$",
+    "$E_K - E_{L1} - E^*_{L2}$",
+    "$E_0 - E_K$",
+    "$h\\nu - E_K$"
+   ],
+   "bonne": 1,
+   "explication": "Slide 3."
+  },
+  {
+   "q": "L'énergie d'un électron Auger dépend :",
+   "choix": [
+    "de l'énergie du faisceau",
+    "des niveaux de l'atome émetteur",
+    "de l'angle de détection",
+    "du courant de sonde"
+   ],
+   "bonne": 1,
+   "explication": "Elle est caractéristique de l'élément."
+  },
+  {
+   "q": "Pour le fer, on utilise surtout les transitions :",
+   "choix": [
+    "KLL",
+    "LMM",
+    "MNN",
+    "KVV"
+   ],
+   "bonne": 1,
+   "explication": "Slides 4 et 13."
+  },
+  {
+   "q": "95 % des électrons détectés viennent d'une épaisseur de :",
+   "choix": [
+    "λ",
+    "2λ",
+    "3λ",
+    "1 µm"
+   ],
+   "bonne": 2,
+   "explication": "Slide 9 : 1 − e⁻³ = 0,95."
+  },
+  {
+   "q": "Pourquoi utilise-t-on le spectre dérivé ?",
+   "choix": [
+    "pour augmenter la résolution latérale",
+    "pour supprimer le fond et faire ressortir les pics",
+    "pour mesurer la profondeur",
+    "pour éviter l'ultravide"
+   ],
+   "bonne": 1,
+   "explication": "Slide 7."
+  },
+  {
+   "q": "Pics LMM à 529, 703 et 848 eV :",
+   "choix": [
+    "Ti, V, Mn",
+    "Cr, Fe, Ni",
+    "Cu, Zn, Ga",
+    "C, N, O"
+   ],
+   "bonne": 1,
+   "explication": "Slide 13 et TD AES."
+  },
+  {
+   "q": "Le principal pic de l'oxygène (≈ 503 eV) est la transition :",
+   "choix": [
+    "KL1L1",
+    "KL2,3L2,3",
+    "LMM",
+    "MNN"
+   ],
+   "bonne": 1,
+   "explication": "TD AES, question 2."
+  },
+  {
+   "q": "Quel élément l'AES ne peut-il pas détecter ?",
+   "choix": [
+    "Li",
+    "C",
+    "He",
+    "O"
+   ],
+   "bonne": 2,
+   "explication": "Il faut au moins 3 électrons (H et He exclus) ; ajout IA."
+  },
+  {
+   "q": "L'analyseur à miroirs cylindriques (CMA) sert à :",
+   "choix": [
+    "accélérer les électrons",
+    "trier les électrons selon leur énergie",
+    "décaper la surface",
+    "détecter les X"
+   ],
+   "bonne": 1,
+   "explication": "Slide 11."
+  },
+  {
+   "q": "Un inconvénient de la quantification par témoins :",
+   "choix": [
+    "il faut connaître la section d'ionisation",
+    "valable seulement pour des échantillons homogènes",
+    "elle est très précise",
+    "elle ne demande aucun étalon"
+   ],
+   "bonne": 1,
+   "explication": "Slide 17."
+  }
+ ],
+ "cartes": [
+  {
+   "recto": "Les 4 étapes de l'effet Auger ?",
+   "verso": "Lacune ; comblée par un électron supérieur ; énergie donnée à un 3ᵉ électron (Auger) ; atome doublement ionisé + 2 électrons émis."
+  },
+  {
+   "recto": "Énergie XYY' ?",
+   "verso": "$E_X - E_Y - E^*_{Y'}$ (− φ)."
+  },
+  {
+   "recto": "Familles de transitions selon Z ?",
+   "verso": "KLL (légers), LMM (moyens), MNN (lourds)."
+  },
+  {
+   "recto": "Facteurs influençant les pics Auger ?",
+   "verso": "Section efficace d'ionisation, rendement Auger, rétrodiffusion."
+  },
+  {
+   "recto": "Profondeur d'analyse AES ?",
+   "verso": "≈ 3λ (95 % du signal), quelques nm."
+  },
+  {
+   "recto": "Spectre direct vs dérivé ?",
+   "verso": "N(E) : petits pics sur un gros fond ; dN/dE : fond supprimé, on lit le minimum."
+  },
+  {
+   "recto": "Instrumentation AES ?",
+   "verso": "Ultravide, canon à électrons, analyseur CMA ou HSA, détecteur, canon à ions (décapage)."
+  },
+  {
+   "recto": "TD AES, figure 2 (LMM) ?",
+   "verso": "529 eV Cr ; 703 eV Fe ; 848 eV Ni : acier inox."
+  },
+  {
+   "recto": "Si KL1L2 ?",
+   "verso": "1839 − 149 − 100 = 1590 eV ≈ 1600 eV."
+  },
+  {
+   "recto": "Témoins : avantages / inconvénients ?",
+   "verso": "Pas besoin de σ, a, R_B, λ / préparer des témoins, échantillons homogènes, précision faible."
+  }
+ ]
+}
